@@ -1,0 +1,449 @@
+{
+  "slug": "fort-worth-aviation-museum",
+  "title": "Fort Worth Aviation Museum",
+  "location": "Fort Worth, Texas",
+  "visitDate": "2024-06-29",
+  "visitDateDisplay": "June 29, 2024",
+  "categories": [
+    "Museums",
+    "Aviation",
+    "Military History"
+  ],
+  "summary": "An open-air warbird park and North Texas aerospace heritage museum at Meacham International Airport—home to the freshly restored Fort Worth-built YF-16 Prototype #2, Blue Angels #3 F/A-18A Hornet, F-14D Tomcat, locally built Bell Cobras and LTV Corsair II, and the national OV-10 Bronco collection.",
+  "coverImage": "photos/fa18a-blue-angels-hornet-3-port.webp",
+  "items": [
+    {
+      "id": "general-dynamics-yf16-prototype-2",
+      "title": "General Dynamics YF-16 Prototype #2 (72-01568)",
+      "subtitle": "Historic Fort Worth-Built Lightweight Fighter Prototype (50th Anniversary Restoration)",
+      "category": "Aircraft",
+      "era": "1974",
+      "photos": [
+        {
+          "src": "photos/yf16-prototype-2-texas-flag-hangar.webp",
+          "alt": "General Dynamics YF-16 Prototype #2 (72-01568) in red, white, and blue test livery parked in front of a giant Texas flag",
+          "caption": "YF-16 Prototype #2 (72-01568) freshly unveiled in June 2024 in its original 1974 red, white, and blue maiden-flight livery directly in front of the Texas flag—flanked by an OH-58 Kiowa on a trailer."
+        },
+        {
+          "src": "photos/yf16-prototype-2-tail-01568.webp",
+          "alt": "Close-up of the bold red, white, and blue General Dynamics YF-16 01568 vertical tail fin and rear fuselage",
+          "caption": "Rear-right detail highlighting the iconic 'GENERAL DYNAMICS / YF-16 / 01568' vertical stabilizer and blended wing-body fuselage."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Serial Number",
+          "value": "USAF 72-01568 (Prototype #2 of 2 built)"
+        },
+        {
+          "label": "Builder",
+          "value": "General Dynamics, Air Force Plant 4 (Fort Worth, TX)"
+        },
+        {
+          "label": "First Flight",
+          "value": "May 9, 1974 (Edwards AFB)"
+        },
+        {
+          "label": "Engine",
+          "value": "Pratt & Whitney F100-PW-100 afterburning turbofan"
+        },
+        {
+          "label": "Restoration",
+          "value": "4-year, 10,000+ volunteer-hour restoration unveiled June 2024"
+        }
+      ],
+      "story": "Built right across town at Air Force Plant 4 in Fort Worth, General Dynamics YF-16 Prototype #2 (72-01568) was the second of just two fly-by-wire Lightweight Fighter prototypes that beat the Northrop YF-17 and launched one of the most successful jet fighters in history (4,600+ F-16s built). After its May 1974 maiden flight, 01568 starred in international airshows, tested AIM-7 Sparrow missiles, and survived a famous May 1975 gear-up belly landing at Carswell AFB before retiring in 1980. Photographed just weeks after museum volunteers unveiled a 10,000-hour, four-year restoration in June 2024 for the F-16's 50th anniversary, it gleams once more in its original 1974 colors.",
+      "funFacts": [
+        "The YF-16 pioneered relaxed static stability and full digital-era fly-by-wire flight controls with a 30-degree reclined ejection seat and side-mounted force-sensing stick.",
+        "In May 1975, when a main landing gear leg refused to extend at Carswell AFB, test pilot Neil Anderson executed a textbook grass belly landing in 01568—leaving the prototype so lightly damaged it flew again within weeks.",
+        "This visit captured 72-01568 immediately following its June 2024 public unveiling for the 50th anniversary of the YF-16's first flight."
+      ]
+    },
+    {
+      "id": "fa18a-hornet-blue-angels-3",
+      "title": "McDonnell Douglas F/A-18A Hornet — Blue Angels #3",
+      "subtitle": "Combat-Veteran U.S. Navy Flight Demonstration Jet (BuNo 162826)",
+      "category": "Aircraft",
+      "era": "1985–2009",
+      "photos": [
+        {
+          "src": "photos/fa18a-blue-angels-hornet-3-port.webp",
+          "alt": "Full port-side three-quarter view of Blue Angels #3 F/A-18A Hornet under blue Texas skies with museum hangar and flags behind",
+          "caption": "Blue Angels #3 (BuNo 162826, Maj. Chris Collins) gleaming in signature Blue Angels blue and gold beneath U.S. and Texas flags at the Fort Worth Aviation Museum."
+        },
+        {
+          "src": "photos/fa18a-blue-angels-hornet-3-rear.webp",
+          "alt": "Rear-left three-quarter view of Blue Angels #3 F/A-18A Hornet showing twin canted vertical tails and twin F404 exhaust nozzles",
+          "caption": "Rear-left profile highlighting the canted twin vertical tails, twin General Electric F404 exhaust nozzles, and a MiG-21 tail peeking behind."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Bureau Number",
+          "value": "BuNo 162826 (c/n 342 / A285)"
+        },
+        {
+          "label": "Role",
+          "value": "Blue Angels #3 (Left Wing) — U.S. Navy Flight Demonstration Squadron"
+        },
+        {
+          "label": "Engines",
+          "value": "2 × General Electric F404-GE-400 afterburning turbofans"
+        },
+        {
+          "label": "Max Speed",
+          "value": "Mach 1.8 (~1,190 mph)"
+        },
+        {
+          "label": "Local Milestone",
+          "value": "Flew at the 2009 Fort Worth Alliance Air Show before retirement"
+        }
+      ],
+      "story": "Like all aircraft assigned to the U.S. Navy's elite Blue Angels Flight Demonstration Squadron, F/A-18A Hornet BuNo 162826 began its career as a frontline fleet combat jet before receiving its unmistakable deep-blue-and-gold livery and modifications for close-formation aerobatics (removing the nose cannon to install a smoke-oil tank and adding a 40-pound nose-down control spring). Flying as Jet #3 (Left Wing) including a hometown appearance at the 2009 Fort Worth Alliance Air Show, 162826 now greets visitors right inside the museum's outdoor air park.",
+      "funFacts": [
+        "Blue Angels demonstration pilots fly without G-suits—using a weighted control-stick spring instead—because inflating G-suit bladders could bump the pilot's arm during 18-inch wingtip-to-canopy diamond formations.",
+        "Blue Angels Hornets remain combat-capable: within roughly 72 hours, maintenance crews could strip the smoke system, reinstall the 20mm Vulcan cannon, and return the jet to fleet duty.",
+        "The distinctive Blue Angels insignia blue and gold paint scheme is specially formulated and not commercially available."
+      ]
+    },
+    {
+      "id": "grumman-f14d-tomcat-111",
+      "title": "Grumman F-14D Tomcat (BuNo 159600 / \"111\")",
+      "subtitle": "U.S. Navy Variable-Sweep Fleet Defense Fighter (VF-211 Markings)",
+      "category": "Aircraft",
+      "era": "1975–2006",
+      "photos": [
+        {
+          "src": "photos/f14d-tomcat-111-air-park.webp",
+          "alt": "Front-right three-quarter view of Grumman F-14D Tomcat 111 on the lawn beside a vintage Fort Worth Army Airfield truck",
+          "caption": "Grumman F-14D Tomcat (BuNo 159600, modex 111) displaying its variable-sweep wings, chin sensor pod, and VF-211 markings beside a vintage Fort Worth Army Airfield truck."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Bureau Number",
+          "value": "BuNo 159600 (upgraded to F-14D Super Tomcat standard)"
+        },
+        {
+          "label": "Engines",
+          "value": "2 × General Electric F110-GE-400 afterburning turbofans"
+        },
+        {
+          "label": "Max Speed",
+          "value": "Mach 2.34 (~1,544 mph)"
+        },
+        {
+          "label": "Wing Design",
+          "value": "Variable-sweep wings (20° to 68° in flight; 75° carrier stowage)"
+        },
+        {
+          "label": "Signature Weapon",
+          "value": "AIM-54 Phoenix long-range air-to-air missile (100+ mi range)"
+        }
+      ],
+      "story": "Born after the navalized version of Fort Worth's own General Dynamics F-111 (the F-111B) proved too heavy for aircraft carriers, the Grumman F-14 Tomcat became the iconic U.S. Navy fleet-defense interceptor of the Cold War and Top Gun fame. Its computer-controlled swing wings swept forward for slow carrier landings and pinned back to 68 degrees for Mach 2+ sprints. Fort Worth Aviation Museum's Super Tomcat (BuNo 159600, wearing modex 111 and VF-211 Fighting Checkmates tail art) is a centerpiece of the outdoor air park.",
+      "funFacts": [
+        "The F-14's direct connection to Fort Worth runs deep: it was commissioned specifically to replace the canceled Fort Worth-built F-111B naval fighter.",
+        "Equipped with its AN/AWG-9 radar (upgraded to AN/APG-71 on the F-14D), a single Tomcat could track up to 24 hostile targets simultaneously and engage six at once from over 100 miles away.",
+        "Upgrading early F-14As to the F-14D 'Super Tomcat' swapped notoriously stall-prone TF30 engines for vastly more powerful General Electric F110 turbofans."
+      ],
+      "archival": {
+        "src": "archival/f14d-tomcat-persian-gulf-2005.webp",
+        "caption": "A U.S. Navy F-14D Tomcat of VF-31 ('Tomcatters') operating from USS Theodore Roosevelt over the Persian Gulf, November 5, 2005.",
+        "year": "2005",
+        "source": "Wikimedia Commons (U.S. Navy / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_051105-F-5480T-005_An_F-14D_Tomcat_conducts_a_mission_over_the_Persian_Gulf-region.jpg"
+      }
+    },
+    {
+      "id": "ov10a-broncos-825-and-517",
+      "title": "North American Rockwell OV-10A Broncos (\"825\" & \"517\")",
+      "subtitle": "Foundational Twin-Boom Forward Air Control Aircraft of the Museum",
+      "category": "Aircraft",
+      "era": "1968",
+      "photos": [
+        {
+          "src": "photos/ov10a-broncos-825-and-517.webp",
+          "alt": "Pair of North American Rockwell OV-10A Broncos (USAF 825 and USMC 517) flanking a memorial bench on the museum lawn",
+          "caption": "Twin North American Rockwell OV-10A Broncos—USAF '825' (Lt. Col. Howard Peckham) on the left and camouflaged '517' (PFC Anna Ricco) on the right—framing a memorial bench."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Role",
+          "value": "Forward Air Control (FAC), Light Armed Reconnaissance & Observation"
+        },
+        {
+          "label": "Crew",
+          "value": "2 (tandem bubble canopy with 360° visibility)"
+        },
+        {
+          "label": "Engines",
+          "value": "2 × Garrett T76-G-410/-412 turboprops (715 shp each)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "~281 mph"
+        },
+        {
+          "label": "Museum Roots",
+          "value": "Chartered under the OV-10 Bronco Association, Inc."
+        }
+      ],
+      "story": "The rugged, twin-boom North American Rockwell OV-10 Bronco isn't just an exhibit at the Fort Worth Aviation Museum—it is the reason the museum exists, operating under the charter of the OV-10 Bronco Association, Inc. Designed as a rough-field Light Armed Reconnaissance Aircraft (LARA) for Vietnam War Forward Air Controllers (FACs) flying low over enemy lines to mark targets with smoke rockets, the museum's paired USAF ('825') and USMC ('517') Broncos stand as the national heart of FAC heritage and host the annual BroncoFest.",
+      "funFacts": [
+        "The OV-10's rear fuselage bay could carry up to five paratroopers, two stretchers, or 3,200 pounds of cargo—and it could take off from rough dirt strips in less than 750 feet.",
+        "Its huge goldfish-bowl greenhouse canopy gave Forward Air Controllers unobstructed downward visibility while loitering slowly over jungle tree lines.",
+        "Long after U.S. military retirement, rugged OV-10 Broncos continued serving on the front lines as aerial wildfire lead planes for CAL FIRE."
+      ],
+      "archival": {
+        "src": "archival/ov10-bronco-nasa.webp",
+        "caption": "A NASA OV-10 Bronco research aircraft parked on the ramp outside NASA Lewis Research Center.",
+        "year": "1980s–90s",
+        "source": "Wikimedia Commons (NASA / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA_OV-10.jpg"
+      }
+    },
+    {
+      "id": "bell-ah1-cobra-attack-helicopters",
+      "title": "Bell AH-1 Cobra Attack Helicopters",
+      "subtitle": "Locally Built Fort Worth Gunships (U.S. Army AH-1F & Shark-Mouth Cobra)",
+      "category": "Aircraft",
+      "era": "1967–1980s",
+      "photos": [
+        {
+          "src": "photos/ah1f-cobra-tow-launchers-side.webp",
+          "alt": "Side close-up of olive-drab U.S. Army Bell AH-1F Cobra attack helicopter fitted with twin TOW missile pods",
+          "caption": "U.S. Army Bell AH-1F Cobra showing its flat-plate anti-glint canopy structure, stub wing, and quad TOW anti-tank missile launchers."
+        },
+        {
+          "src": "photos/ah1-cobra-shark-mouth-trailer.webp",
+          "alt": "Olive-drab Bell AH-1 Cobra with bold shark-mouth nose art mounted on a tandem-axle transport trailer",
+          "caption": "Second Bell AH-1 Cobra wearing dramatic shark-mouth nose art mounted on a display trailer."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Manufacturer",
+          "value": "Bell Helicopter (built locally in Fort Worth / Hurst, TX)"
+        },
+        {
+          "label": "Role",
+          "value": "World's first purpose-built dedicated attack helicopter"
+        },
+        {
+          "label": "Crew",
+          "value": "2 (tandem gunner in front, pilot elevated behind)"
+        },
+        {
+          "label": "Armament",
+          "value": "20mm M197 3-barrel rotary cannon, 8 × TOW missiles & 2.75-in rockets"
+        },
+        {
+          "label": "Fuselage Width",
+          "value": "Just 38 inches wide head-on to shrink target profile"
+        }
+      ],
+      "story": "Engineered right in the Fort Worth area by Bell Helicopter in just six months using the proven rotor, transmission, and engine of the UH-1 Huey, the Bell AH-1 Cobra debuted in Vietnam in 1967 as the world's first dedicated attack helicopter. Narrowing the fuselage to a razor-thin 38 inches by seating the gunner and pilot in tandem drastically reduced its silhouette against enemy ground fire. Fort Worth Aviation Museum preserves multiple hometown Cobras—including an Army AH-1F armed with TOW anti-tank pods and a shark-mouth display airframe.",
+      "funFacts": [
+        "Bell designed and flew the original Model 209 Cobra prototype as a private venture in just six months in 1965 because U.S. Army troops urgently needed faster, better-armored gunships in Vietnam.",
+        "The AH-1F's angular flat-panel canopy glass was engineered specifically to reduce sunlight glint that could betray a hovering ambush helicopter from miles away.",
+        "While the U.S. Army retired the AH-1 in favor of the Apache, twin-engine descendants (the Bell AH-1Z Viper) are still built by Bell in Texas for the U.S. Marine Corps today."
+      ],
+      "archival": {
+        "src": "archival/ah1-cobra-flight.webp",
+        "caption": "An AH-1S Cobra attack helicopter in flight, demonstrating the narrow tandem profile pioneered by Bell Helicopter in Fort Worth.",
+        "year": "2021",
+        "source": "Wikimedia Commons (Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-11-19_Cobra_Sangley_003.jpg"
+      }
+    },
+    {
+      "id": "grumman-ov1d-mohawk-alq147a",
+      "title": "Grumman OV-1D Mohawk & AN/ALQ-147A \"Hot Brick\"",
+      "subtitle": "U.S. Army Battlefield Surveillance Wing, Pods & IR Jammer",
+      "category": "Aircraft",
+      "era": "1970s–1990s",
+      "photos": [
+        {
+          "src": "photos/ov1d-mohawk-wing-and-alq147a-pod.webp",
+          "alt": "Close-up of Grumman OV-1D Mohawk port wing under restoration carrying external tank, flare/chaff pod, and AN/ALQ-147A infrared jammer",
+          "caption": "Port wing of FWAM's Grumman OV-1D Mohawk loaded with an underwing auxiliary tank, countermeasure pod, and the kerosene-burning AN/ALQ-147A 'Hot Brick' infrared jammer (outer pylon)."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Role",
+          "value": "U.S. Army Tactical Battlefield Observation & Electronic Surveillance"
+        },
+        {
+          "label": "Crew / Engines",
+          "value": "2 (side-by-side) / 2 × Lycoming T53 turboprops"
+        },
+        {
+          "label": "Outer Pod",
+          "value": "AN/ALQ-147A 'Hot Brick' kerosene-fueled infrared countermeasure jammer"
+        },
+        {
+          "label": "Special Sensors",
+          "value": "Side-Looking Airborne Radar (SLAR), infrared line scanner & cameras"
+        }
+      ],
+      "story": "Grumman's distinctive bug-eyed, triple-tailed OV-1 Mohawk served as the U.S. Army's primary fixed-wing battlefield reconnaissance aircraft from Vietnam through Desert Storm and the Korean DMZ—peering deep behind enemy lines with side-looking radar and infrared sensors. Seen during restoration on the museum ramp, its loaded port wing provides a rare close-up of Cold War survival gear, including the unmistakable reddish-capped AN/ALQ-147A 'Hot Brick' infrared jammer pod mounted on the outboard pylon.",
+      "funFacts": [
+        "The AN/ALQ-147A earned the nickname 'Hot Brick' because it literally burned jet fuel inside an internal ceramic block to glow intensely in the infrared spectrum, then used mechanical shutters to pulse deceptive heat signals at incoming SAM missiles.",
+        "Although built by Grumman—famous for Navy carrier fighters—the Mohawk was the largest and fastest fixed-wing tactical airplane operated by the U.S. Army after the Air Force split off in 1947.",
+        "Its side-by-side cockpit featured Martin-Baker Mk J5 ejection seats and bulging side windows so pilots could look straight down beneath the nose."
+      ],
+      "archival": {
+        "src": "archival/ov1-mohawk-army.webp",
+        "caption": "A U.S. Army Grumman OV-1 Mohawk reconnaissance turboprop in flight.",
+        "year": "Cold War",
+        "source": "Wikimedia Commons (U.S. Army / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohawk_OV-1_Factsheet_(cropped).jpg"
+      }
+    },
+    {
+      "id": "ltv-a7b-corsair-ii-snakeye-rack",
+      "title": "LTV A-7B Corsair II — Mk 82 Snakeye Bomb Rack",
+      "subtitle": "Grand Prairie-Built Carrier Attack Jet with Multiple Ejector Rack (BuNo 154479)",
+      "category": "Ordnance & Armament",
+      "era": "1968",
+      "photos": [
+        {
+          "src": "photos/a7b-corsair-ii-mk82-snakeye-rack.webp",
+          "alt": "Close-up beneath the high wing of LTV A-7B Corsair II showing a Multiple Ejector Rack loaded with Mk 82 Snakeye retarded bombs",
+          "caption": "Beneath the port wing of locally built LTV A-7B Corsair II (BuNo 154479): a Multiple Ejector Rack (MER) packed with 500-pound Mk 82 Snakeye high-drag retarded bombs."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Aircraft",
+          "value": "Ling-Temco-Vought (LTV) A-7B Corsair II (BuNo 154479)"
+        },
+        {
+          "label": "Builder",
+          "value": "Chance Vought / LTV — built nearby in Grand Prairie, Texas"
+        },
+        {
+          "label": "Ordnance Shown",
+          "value": "Mk 82 500-lb bombs with Mk 15 'Snakeye' folding retarder fins on MER"
+        },
+        {
+          "label": "Max Payload",
+          "value": "Up to 15,000 lbs of bombs, rockets & missiles"
+        }
+      ],
+      "story": "Built right down I-30 in Grand Prairie, Texas by Ling-Temco-Vought (LTV), the stubby subsonic A-7 Corsair II earned the affectionate nickname 'SLUF' ('Short Little Ugly Feller') from Navy and Air Force pilots who loved its computerized bomb-aiming accuracy and massive payload. Looking under the port wing of FWAM's A-7B (BuNo 154479) showcases a Multiple Ejector Rack loaded with Mk 82 'Snakeye' 500-pound bombs—whose four spring-loaded steel tail petals snapped open like an umbrella upon release to brake the bomb in mid-air so low-flying attack jets wouldn't get caught in their own blast.",
+      "funFacts": [
+        "The A-7 Corsair II was the first operational U.S. combat aircraft equipped with a modern computerized Head-Up Display (HUD), dramatically improving bombing precision.",
+        "Each cruciform Mk 15 'Snakeye' tail assembly stayed folded neatly in flight for low drag, then flared wide open instantly after release during treetop-level bombing runs.",
+        "During the 1991 Gulf War, U.S. Navy A-7Es flew their final combat missions from carriers in the Red Sea and Persian Gulf before retiring in favor of the F/A-18 Hornet."
+      ],
+      "archival": {
+        "src": "archival/a7e-corsair-ii-1974.webp",
+        "caption": "A U.S. Navy LTV A-7E Corsair II of VA-146 ('Blue Diamonds') from USS Constellation in flight on November 16, 1974.",
+        "year": "1974",
+        "source": "Wikimedia Commons (U.S. Navy / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A-7E_Corsair_II_of_VA-146_in_flight_on_16_November_1974_(NNAM.1996.253.7100.039).jpg"
+      }
+    },
+    {
+      "id": "aim9d-sidewinder-and-f105d-thunderchief",
+      "title": "AIM-9D Sidewinder & Republic F-105D Thunderchief",
+      "subtitle": "Vietnam-Era Heat-Seeking Missile Display & 'Thud' Fighter-Bomber",
+      "category": "Ordnance & Armament",
+      "era": "1968",
+      "photos": [
+        {
+          "src": "photos/aim9d-sidewinder-and-f105d-thunderchief.webp",
+          "alt": "AIM-9D Sidewinder missile display trailer and plaque in front of camouflaged Republic F-105D Thunderchief Col. Larry Pick Pickett",
+          "caption": "AIM-9D Sidewinder heat-seeking missile replica and history plaque displayed directly before FWAM's Vietnam-camouflaged Republic F-105D Thunderchief dedicated to Col. Larry 'Pick' Pickett."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Missile",
+          "value": "AIM-9D Sidewinder supersonic infrared air-to-air missile (1968)"
+        },
+        {
+          "label": "Combat Record",
+          "value": "Accounted for 21 of 46 Navy/USMC aerial victories in Vietnam"
+        },
+        {
+          "label": "Background Aircraft",
+          "value": "Republic F-105D-10-RE Thunderchief ('Thud')"
+        },
+        {
+          "label": "Dedication",
+          "value": "Col. Larry 'Pick' Pickett (Red River Valley Fighter Pilots Assoc. co-founder)"
+        }
+      ],
+      "story": "Developed in the 1950s at China Lake for U.S. Navy fleet defense and named after the heat-sensing desert rattlesnake, the AIM-9 Sidewinder scored the world's first air-to-air missile kill on September 24, 1958 (an F-86 downing a MiG-17). Entering Navy and Marine Corps service in 1968 with nitrogen-cooled infrared guidance, the AIM-9D variant shown here claimed 21 of the 46 Navy/USMC Vietnam War kills. Towering directly behind it sits FWAM's Vietnam-camouflaged Republic F-105D Thunderchief—dedicated in honor of Red River Valley Fighter Pilots Association co-founder Col. Larry 'Pick' Pickett.",
+      "funFacts": [
+        "Only the U.S. Navy and Marine Corps flew the nitrogen-cooled AIM-9D variant in Vietnam; the U.S. Air Force fielded its own separate Sidewinder lineage (AIM-9B/E/J).",
+        "Notice the clever toothed 'rolleron' wheels on the trailing edge of the Sidewinder's rear fins: spun by rushing airflow at Mach 2, they acted as tiny mechanical gyroscopes to stabilize the missile's roll without electronics.",
+        "Nicknamed the 'Thud,' the colossal single-engine F-105D flew roughly 75% of all U.S. Air Force strike missions over North Vietnam during Operation Rolling Thunder."
+      ],
+      "archival": {
+        "src": "archival/f105d-thunderchief-vietnam.webp",
+        "caption": "A USAF Republic F-105D-30-RE Thunderchief (62-4234) of the 355th Tactical Fighter Wing flying with a full load of 750-lb M117 bombs during the Vietnam War.",
+        "year": "1960s",
+        "source": "Wikimedia Commons (U.S. Air Force / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Republic_F-105D-30-RE_(SN_62-4234)_in_flight_with_full_bomb_load_060901-F-1234S-013.jpg"
+      }
+    },
+    {
+      "id": "an-m56-4000lb-bomb-and-ta4j-skyhawk",
+      "title": "AN-M56 4,000-lb Bomb & Douglas TA-4J Skyhawk",
+      "subtitle": "WWII–Cold War Heavy Bomber 'Blockbuster' & USS Lexington Jet Trainer",
+      "category": "Ordnance & Armament",
+      "era": "1940s–1972",
+      "photos": [
+        {
+          "src": "photos/an-m56-4000lb-bomb-and-ta4j-skyhawk.webp",
+          "alt": "Massive AN-M56 4,000-pound general purpose bomb on blue dolly in front of orange-and-white Douglas TA-4J Skyhawk BuNo 158073",
+          "caption": "AN-M56 4,000-pound light-case bomb (modified with an Mk-65 conical tail fin) resting before Douglas TA-4J Skyhawk trainer BuNo 158073 (USS Lexington / VT-22)."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Ordnance",
+          "value": "AN-M56 4,000-lb Light-Case General Purpose Bomb (1940s–1960s)"
+        },
+        {
+          "label": "Explosive Fill",
+          "value": "3,244 lbs of Amatol or 3,315 lbs of Tritonal (~80% explosive by weight)"
+        },
+        {
+          "label": "Bombers Used",
+          "value": "B-17 Flying Fortress, B-29 Superfortress, Fort Worth-built B-36 Peacemaker"
+        },
+        {
+          "label": "Background Jet",
+          "value": "Douglas TA-4J Skyhawk (BuNo 158073, built ~1972; USS Lexington VT-22)"
+        }
+      ],
+      "story": "Resting on a heavy blue MA-10335-1 munitions dolly right outside the fence, the massive AN-M56 4,000-pound 'light-case' blast bomb packed over 3,200 pounds of Amatol or Tritonal high explosive inside a thin steel shell to maximize blast wave force—carried from the 1940s through the 1960s by B-17s, B-29s, and Fort Worth's own giant Convair B-36 Peacemaker. Rising behind it is Douglas TA-4J Skyhawk BuNo 158073, a two-seat Navy jet trainer built around 1972 that qualified generations of naval aviators in carrier landings aboard USS Lexington.",
+      "funFacts": [
+        "Whereas standard general-purpose bombs were about 50% explosive by weight, thin-walled 'light-case' blockbuster bombs like the AN-M56 pushed explosive content past 80%.",
+        "This AN-M56 display casing is fitted with a post-war Mk-65 conical fin assembly and loaned to the museum by Don Landreth ('Nail 66'—a Vietnam Forward Air Controller callsign).",
+        "Nicknamed 'Heinemann's Hot Rod' after Douglas designer Ed Heinemann, the nimble A-4 Skyhawk was so compact it didn't even need folding wings to fit on aircraft-carrier elevators."
+      ],
+      "archival": {
+        "src": "archival/a4e-skyhawk-vietnam-1967.webp",
+        "caption": "A U.S. Navy Douglas A-4E Skyhawk of VA-164 ('Ghost Riders') from USS Oriskany flying a strike mission over Vietnam on November 21, 1967.",
+        "year": "1967",
+        "source": "Wikimedia Commons (U.S. Navy / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Douglas_A-4E_Skyhawk_of_VA-164_in_flight_over_Vietnam_on_21_November_1967_(6430101).jpg"
+      }
+    }
+  ],
+  "atmosphere": [
+    {
+      "src": "photos/north-texas-aviation-heritage-gallery.webp",
+      "alt": "Indoor heritage gallery displaying a large Convair B-58 Hustler 92458 model, wooden B-36 Peacemaker model, and North Texas Aircraft Production cylinder",
+      "caption": "Inside the museum's North Texas Aviation Heritage Gallery: a gleaming Convair B-58 Hustler ('92458' Bendix Trophy Winner) model, wooden B-36 Peacemaker, Air Force Plant 4 timeline, and the color-coded cylinder tallying tens of thousands of aircraft built in North Texas since 1941."
+    }
+  ]
+}

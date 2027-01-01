@@ -29,6 +29,21 @@
       "coverImage": "places/the-museum-of-flight-seattle/photos/great-gallery-twilight-panorama.webp",
       "itemCount": 23,
       "photoCount": 41
+    },
+    {
+      "slug": "fort-worth-aviation-museum",
+      "title": "Fort Worth Aviation Museum",
+      "location": "Fort Worth, Texas",
+      "visitDate": "2024-06-29",
+      "categories": [
+        "Museums",
+        "Aviation",
+        "Military History"
+      ],
+      "summary": "An open-air warbird park and North Texas aerospace heritage museum at Meacham International Airport—home to the freshly restored Fort Worth-built YF-16 Prototype #2, Blue Angels #3 F/A-18A Hornet, F-14D Tomcat, locally built Bell Cobras and LTV Corsair II, and the national OV-10 Bronco collection.",
+      "coverImage": "places/fort-worth-aviation-museum/photos/fa18a-blue-angels-hornet-3-port.webp",
+      "itemCount": 9,
+      "photoCount": 13
     }
   ]
 }
