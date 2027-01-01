@@ -1,0 +1,2828 @@
+{
+  "slug": "flying-heritage-and-combat-armor-museum",
+  "title": "Flying Heritage & Combat Armor Museum",
+  "location": "Everett, Washington",
+  "visitDate": "2026-12-31",
+  "visitDateDisplay": "December 31, 2026",
+  "categories": [
+    "Museums",
+    "Aviation",
+    "Military History"
+  ],
+  "summary": "An extraordinary hangar collection at Paine Field preserving rare, meticulously restored WWII and Cold War aircraft, operational combat armor, historic ordnance, and deeply moving artifacts of the Atomic Age.",
+  "coverImage": "photos/fg1d-corsair-hangar-showcase.webp",
+  "items": [
+    {
+      "id": "goodyear-fg1d-corsair",
+      "title": "Goodyear FG-1D Corsair",
+      "subtitle": "WWII Inverted Gull-Wing Naval Fighter-Bomber",
+      "category": "Aircraft",
+      "era": "1945",
+      "photos": [
+        {
+          "src": "photos/fg1d-corsair-hangar-showcase.webp",
+          "alt": "Goodyear FG-1D Corsair with folded gull wings beside a U.S. Navy Harley-Davidson WLA and SpaceShipOne overhead",
+          "caption": "Goodyear FG-1D Corsair (523) in carrier-storage folded-wing configuration alongside a U.S. Navy Harley-Davidson WLA, the F6F-5 Hellcat, and SpaceShipOne suspended above."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "Pratt & Whitney R-2800-8W 18-cyl radial (2,250 hp)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "415 mph"
+        },
+        {
+          "label": "Range",
+          "value": "1,015 miles"
+        },
+        {
+          "label": "Ceiling",
+          "value": "37,000 ft"
+        },
+        {
+          "label": "Armament",
+          "value": "6 × .50-cal M2 MGs; up to 2,000 lbs bombs or 8 × 5-in rockets"
+        },
+        {
+          "label": "Origin",
+          "value": "United States (Goodyear, Akron, OH)"
+        }
+      ],
+      "story": "Designed by Chance Vought and also built under license by Goodyear (4,017 FG-series aircraft), the Corsair combined a massive radial engine and huge propeller with an iconic inverted gull wing that kept landing gear legs short and carrier-compatible. This specific FG-1D was built in Akron, Ohio in April 1945 and flew combat air patrols and close air support with Marine squadron VMF-115 in the southern Philippines during July–August 1945. After riding out Typhoon Louise on Okinawa in October 1945 and rotating through Navy training commands until 1958, it flew off the USS Carl Vinson in August 1995 for the 50th anniversary of WWII's end before joining FHCAM in September 1998.",
+      "funFacts": [
+        "The Corsair earned the nicknames 'Bent Wing Bird' and 'Sweetheart of Okinawa' among Marine and Navy aviators.",
+        "The -1D was the first true fighter-bomber variant of the Corsair, engineered to carry bombs and rockets in support of ground troops.",
+        "Before joining FHCAM, this veteran airframe flew from a Western-themed airpark in New Jersey known as the Flying W."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/fg1d-corsair-plaque.webp",
+          "alt": "Original museum info board for the Goodyear FG-1D Corsair",
+          "caption": "FHCAM exhibit plaque for the Goodyear FG-1D Corsair."
+        }
+      ],
+      "archival": {
+        "src": "archival/f4u-corsair-1952.webp",
+        "caption": "A U.S. Marine Corps Corsair (AU-1 attack variant) in flight during active service in 1952.",
+        "year": "1952",
+        "source": "Wikimedia Commons (U.S. Marine Corps / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AU-1_Corsair_in_flight_1952.jpg"
+      }
+    },
+    {
+      "id": "p51d-mustang-upupa-epops",
+      "title": "North American P-51D Mustang \"Upupa Epops\"",
+      "subtitle": "WWII Long-Range Escort Fighter (353rd Fighter Group)",
+      "category": "Aircraft",
+      "era": "1945",
+      "photos": [
+        {
+          "src": "photos/p51d-mustang-low-angle-hangar.webp",
+          "alt": "Low-angle front-left view of North American P-51D Mustang Upupa Epops with yellow-and-black checkered nose",
+          "caption": "Front-left view of P-51D-20-NA 'Upupa Epops' displaying the yellow-and-black checkered nose of the 8th Air Force's 353rd Fighter Group."
+        },
+        {
+          "src": "photos/p51d-mustang-front-left.webp",
+          "alt": "Front-left three-quarter view of the P-51D Mustang alongside a cutaway Rolls-Royce Merlin engine",
+          "caption": "P-51D Mustang positioned next to a cutaway Rolls-Royce Merlin V-12 engine."
+        },
+        {
+          "src": "photos/p51d-mustang-nose-and-merlin-engine.webp",
+          "alt": "Close-up of P-51D Upupa Epops nose art, victory swastikas, and cutaway Merlin engine",
+          "caption": "Port nose art, victory scoreboard, and fuselage code 'SX' directly behind the sectioned Merlin V-12."
+        },
+        {
+          "src": "photos/p51d-mustang-starboard-fuselage.webp",
+          "alt": "Starboard fuselage of P-51D Mustang Upupa Epops showing cockpit canopy and SX markings",
+          "caption": "Starboard profile showing the bubble canopy, checkered cowling, and 'SX' squadron markings."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "Packard V-1650 Merlin V-12 (license-built Rolls-Royce)"
+        },
+        {
+          "label": "Role",
+          "value": "Long-Range Escort Fighter"
+        },
+        {
+          "label": "Production",
+          "value": "15,587 Mustangs built across all variants"
+        },
+        {
+          "label": "Unit",
+          "value": "8th Air Force, 353rd Fighter Group"
+        },
+        {
+          "label": "Pilot",
+          "value": "Capt. Harrison 'Bud' Tordoff"
+        },
+        {
+          "label": "Origin",
+          "value": "United States"
+        }
+      ],
+      "story": "Developed in just 117 days after British officials urgently sought additional fighters in 1939, the P-51 Mustang transformed into the war's premier long-range escort fighter once paired with the Packard-built Rolls-Royce Merlin engine. This combat veteran served with the 8th Air Force's 353rd Fighter Group under Captain Harrison 'Bud' Tordoff, who flew it on most of his missions—including the day he downed a German Me 262 jet fighter. After WWII it flew for the Royal Swedish Air Force and spent over 30 years in the Dominican Republic before FHCAM acquired it in 1998 and reunited Tordoff with his aircraft in summer 2003.",
+      "funFacts": [
+        "The P-51's revolutionary laminar-flow wing dramatically reduced drag, enabling it to escort heavy bombers deep into Germany and back.",
+        "Mustangs destroyed nearly 5,000 enemy aircraft in combat, making the type the deadliest Allied fighter of WWII.",
+        "The Latin nose art 'Upupa Epops' is the scientific name of the Eurasian hoopoe bird—a playful nod from Tordoff, who became a renowned ornithologist after the war."
+      ],
+      "archival": {
+        "src": "archival/p51d-mustang-1944.webp",
+        "caption": "'The Bottisham Four' — 8th Air Force P-51D Mustangs of the 361st Fighter Group in flight over England, July 26, 1944.",
+        "year": "1944",
+        "source": "Wikimedia Commons (USAAF / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_American_P-51_Mustang.JPG"
+      }
+    },
+    {
+      "id": "p47d-thunderbolt-tallahassee-lassie",
+      "title": "Republic P-47D Thunderbolt \"Tallahassee Lassie\"",
+      "subtitle": "WWII High-Altitude Fighter & Ground-Attack 'Jug'",
+      "category": "Aircraft",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/p47d-thunderbolt-front-left.webp",
+          "alt": "Front-left three-quarter view of Republic P-47D Thunderbolt Tallahassee Lassie with blue checkered cowl",
+          "caption": "Republic P-47D Thunderbolt wearing blue-and-white checkered cowling bands and 'Tallahassee Lassie' pin-up nose art."
+        },
+        {
+          "src": "photos/p47d-thunderbolt-port-fuselage-detail.webp",
+          "alt": "Port fuselage close-up of Tallahassee Lassie nose art, pilot name, and 2Z squadron code",
+          "caption": "Port fuselage detailing the pin-up art, victory tallies, and '2Z' code of the 510th Fighter Squadron, 405th Fighter Group."
+        },
+        {
+          "src": "photos/p47d-thunderbolt-cockpit-kill-markings.webp",
+          "alt": "Close-up of P-47D cockpit canopy, Pilot Major Ralph Jenkins lettering, and wing machine gun barrels",
+          "caption": "Bubble canopy, Major Ralph Jenkins's name and victory scoreboard, and four protruding .50-caliber wing guns."
+        },
+        {
+          "src": "photos/p47d-thunderbolt-nose-art-and-ordnance.webp",
+          "alt": "Low-angle detail of P-47D wing guns, underwing bomb, and Tallahassee Lassie fuselage script",
+          "caption": "Close-up of the underwing bomb pylon and quartet of .50-caliber machine guns on the port wing."
+        },
+        {
+          "src": "photos/p47d-thunderbolt-front-head-on.webp",
+          "alt": "Symmetrical head-on view of the Republic P-47D Thunderbolt silhouette against hangar windows",
+          "caption": "Head-on view highlighting the Thunderbolt's massive four-blade propeller and wide radial cowling."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "Pratt & Whitney R-2800 Double Wasp 18-cyl radial (~2,000+ hp)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "~426 mph at 30,000 ft"
+        },
+        {
+          "label": "Armament",
+          "value": "8 × .50-cal Browning M2 MGs; up to 2,500 lbs bombs & rockets"
+        },
+        {
+          "label": "Markings",
+          "value": "510th FS / 405th FG ('2Z', Maj. Ralph Jenkins)"
+        },
+        {
+          "label": "Origin",
+          "value": "United States"
+        }
+      ],
+      "story": "Originally conceived as a high-altitude interceptor wrapped around an enormous turbosupercharged Pratt & Whitney R-2800 radial engine, the Republic P-47D Thunderbolt grew into one of the heaviest and toughest single-engine fighters of World War II. Painted as 'Tallahassee Lassie'—the mount of Major Ralph Jenkins of the 510th Fighter Squadron, 405th Fighter Group—this razor-sharp bubble-canopy D-model showcases the thunderous eight-gun wing battery and underwing ordnance that made the 'Jug' legendary in both bomber escort and low-level ground attack.",
+      "funFacts": [
+        "Because its massive fuselage resembled a milk bottle, pilots affectionately nicknamed the P-47 the 'Jug'—also short for Juggernaut.",
+        "The P-47's turbosupercharger sat behind the cockpit, fed by vast exhaust ducting running the length of the lower fuselage.",
+        "More P-47 Thunderbolts (15,636) were built than any other American fighter aircraft in World War II."
+      ],
+      "archival": {
+        "src": "archival/p47d-thunderbolt-1944.webp",
+        "caption": "USAAF Republic P-47D-22-RE Thunderbolt (s/n 42-25969) of the 8th Air Force in flight over Europe, 1944.",
+        "year": "1944",
+        "source": "Wikimedia Commons (USAAF / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Republic_P-47D-22-RE_Thunderbolt_(sn_42-25969).jpg"
+      }
+    },
+    {
+      "id": "p38j-lightning-jandina-iii",
+      "title": "Lockheed P-38J Lightning \"Jandina III\"",
+      "subtitle": "WWII Twin-Boom Fighter Flown by Ace Capt. Jay T. Robbins",
+      "category": "Aircraft",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/p38j-lightning-jandina-front-left.webp",
+          "alt": "Front-left view of Lockheed P-38J Lightning Jandina III with open nose gun bay and uncowled Allison engine",
+          "caption": "Lockheed P-38J 'Jandina III' displayed with open gun bay and port engine cowling removed—restored to flight status in June 2025."
+        },
+        {
+          "src": "photos/p38j-lightning-nose-gun-bay.webp",
+          "alt": "Close-up of the Lockheed P-38J Lightning open nose armament bay showing four .50-cal MGs and 20mm cannon",
+          "caption": "Concentrated nose armament bay housing four .50-caliber M2 Browning machine guns and a central 20mm Hispano cannon."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engines",
+          "value": "2 × Allison V-1710 V-12 turbosupercharged (1,600 hp each)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "413 mph at 25,000 ft"
+        },
+        {
+          "label": "Combat / Ferry Range",
+          "value": "1,300 mi / 2,000 mi"
+        },
+        {
+          "label": "Ceiling",
+          "value": "44,000 ft"
+        },
+        {
+          "label": "Armament",
+          "value": "4 × .50-cal M2 MGs + 1 × 20mm Hispano M2(C) cannon"
+        },
+        {
+          "label": "Origin",
+          "value": "United States"
+        }
+      ],
+      "story": "America's highest-scoring WWII aces—including Richard Bong (40 victories), Thomas McGuire (38), Charles MacDonald (27), and Jay T. Robbins (22)—all flew Lockheed's twin-boom P-38 Lightning in the Pacific. Delivered to Papua New Guinea in February 1944, this exact aircraft—'Jandina III' (combining Jay and his wife Ina)—was flown by Capt. Jay T. Robbins of the 80th Fighter Squadron ('The Headhunters'), who scored five of his 22 kills in it. Forced into a belly landing after enemy fire damaged its nose gear in May 1944, the abandoned airframe was recovered decades later and restored to flight status on June 25, 2025.",
+      "funFacts": [
+        "The P-38's twin Allison engines rotate in opposite directions, canceling out torque and giving the fighter crisp, balanced handling.",
+        "Mounting all five guns tightly in the central nose eliminated wing-gun convergence issues, firing a deadly straight stream of lead.",
+        "Its boom-mounted turbosuperchargers muffled the exhaust so effectively that the Lightning was famously quiet compared to contemporary fighters."
+      ],
+      "archival": {
+        "src": "archival/p38j-lightning-1944.webp",
+        "caption": "USAAF Lockheed P-38J-10-LO Lightning (s/n 42-68008) cruising over California, circa 1944.",
+        "year": "1944",
+        "source": "Wikimedia Commons (USAAF / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lockheed_P-38J_Lightning_in_flight_over_California,_circa_in_1944.jpg"
+      }
+    },
+    {
+      "id": "b25j-mitchell",
+      "title": "North American B-25J Mitchell",
+      "subtitle": "WWII Twin-Engine Medium Bomber",
+      "category": "Aircraft",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/b25j-mitchell-nose-emblem-and-guns.webp",
+          "alt": "Front-left close-up of North American B-25J Mitchell glazed nose, winged skull emblem, and bomb mission tallies",
+          "caption": "Glazed bombardier nose, winged-skull insignia, cheek .50-caliber gun blisters, and yellow mission scoreboard on the B-25J."
+        },
+        {
+          "src": "photos/b25j-mitchell-port-nose-and-prop.webp",
+          "alt": "Port profile of B-25J Mitchell forward fuselage, mission tallies, dorsal turret, and propeller",
+          "caption": "Port forward fuselage showing the full yellow mission tally grid, cockpit glazing, and three-blade propeller."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew",
+          "value": "6"
+        },
+        {
+          "label": "Engines",
+          "value": "2 × Wright Cyclone R-2600-29 14-cyl radials (1,700 hp each)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "272 mph at 13,000 ft"
+        },
+        {
+          "label": "Range",
+          "value": "1,350 miles (with 3,000 lb bomb load)"
+        },
+        {
+          "label": "Armament",
+          "value": "12 × .50-cal MGs; up to 3,200 lbs bombs or 8 depth charges"
+        },
+        {
+          "label": "Origin",
+          "value": "United States"
+        }
+      ],
+      "story": "Famed for launching off USS Hornet on the April 1942 Doolittle Raid over Tokyo, the versatile B-25 Mitchell served with nearly every Allied air force across every theater of World War II. Built in Kansas City in late 1944, FHCAM's B-25J was one of 117 Mitchells modified to carry a Hughes E1 fire-control radar for training. It flew for the Royal Canadian Air Force for a decade until 1961, then fought forest fires as a 'fire bomber' for Cascade Drilling Company of Calgary before Aero Trader in Chino, California restored it to wartime configuration for FHCAM.",
+      "funFacts": [
+        "The B-25 was named in honor of air-power pioneer General William 'Billy' Mitchell; crews sometimes nicknamed them 'Billy Bombers.'",
+        "Heavy-attack strafer variants carried up to 14 forward-firing .50-caliber machine guns plus a 75mm cannon in the nose—enough firepower to sink small ships.",
+        "This aircraft spent part of its post-war career dropping water on Canadian wildfires before returning to olive-drab combat trim."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/b25j-mitchell-plaque.webp",
+          "alt": "Original museum info board for the North American B-25J Mitchell",
+          "caption": "FHCAM exhibit plaque beneath the B-25J nose."
+        }
+      ],
+      "archival": {
+        "src": "archival/b25-mitchell-1943.webp",
+        "caption": "Eight North American B-25 Mitchells of No. 18 (NEI) Squadron flying over the coast near Darwin, Australia, circa 1943.",
+        "year": "1943",
+        "source": "Wikimedia Commons (Australian War Memorial / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:18_Sqn_(AWM_P02769-001).jpg"
+      }
+    },
+    {
+      "id": "fw190-d13-dora",
+      "title": "Focke-Wulf Fw 190 D-13 \"Dora\" (Yellow 10)",
+      "subtitle": "Sole Surviving Fw 190 D-13 High-Altitude Fighter (W.Nr. 836017)",
+      "category": "Aircraft",
+      "era": "1945",
+      "photos": [
+        {
+          "src": "photos/fw190-d13-dora-front-left.webp",
+          "alt": "Front-left view of Focke-Wulf Fw 190 D-13 Dora showing spiral spinner and long inline nose",
+          "caption": "Werknummer 836017—the sole surviving Fw 190 D-13 in existence—showing its stretched inline-engine nose and spiral-painted spinner."
+        },
+        {
+          "src": "photos/fw190-d13-dora-rear-left-tail.webp",
+          "alt": "Rear-left three-quarter view of Fw 190 D-13 Dora showing Yellow 10, JG 26 band, and serial 836017",
+          "caption": "Rear-left angle displaying the black-and-white JG 26 Reich Defense fuselage band, 'Yellow 10', and tail serial 836017."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "Junkers Jumo 213F inverted V-12 (1,725 hp; 2,070 hp boosted)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "440 mph at 37,000 ft"
+        },
+        {
+          "label": "Range / Ceiling",
+          "value": "519 miles / 39,370 ft"
+        },
+        {
+          "label": "Rate of Climb",
+          "value": "3,300 ft/min"
+        },
+        {
+          "label": "Armament",
+          "value": "3 × 20mm MG 151 cannons"
+        },
+        {
+          "label": "Origin",
+          "value": "Germany"
+        }
+      ],
+      "story": "Replacing the earlier BMW radial with a liquid-cooled Junkers Jumo 213F V-12 and stretching the aft fuselage for balance created the 'long-nosed' Fw 190 D ('Dora')—one of the most formidable piston fighters ever built, capable of matching late-war Mustangs and Spitfires on even terms. Entered into service in March 1945 as the commander's mount of Jagdgeschwader 26, Werknummer 836017 surrendered to the Allies in May 1945 and was evaluated at Freeman Field, Indiana. After years at Georgia Tech and in Doug Champlin's collection, it was restored by Gosshawk Unlimited and joined FHCAM in 2007—permanently grounded as the last D-13 on Earth.",
+      "funFacts": [
+        "Although its circular annular radiator gives it a radial-engine silhouette, the Dora actually conceals a liquid-cooled inverted V-12 inside.",
+        "Werknummer 836017 is the only Fw 190 D-13 to survive World War II, which is why FHCAM preserves it in non-flying static condition.",
+        "It was flown by Major Franz Götz, the last Geschwaderkommodore of famed Luftwaffe wing JG 26 ('Schlageter')."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/fw190-d13-dora-plaque.webp",
+          "alt": "Original museum info board for the Focke-Wulf Fw 190 D-13 Dora",
+          "caption": "FHCAM exhibit plaque for the Fw 190 D-13 (Dora)."
+        }
+      ]
+    },
+    {
+      "id": "fw190-a5",
+      "title": "Focke-Wulf Fw 190 A-5 \"Würger\"",
+      "subtitle": "WWII Radial-Engine Luftwaffe Fighter (Original BMW 801)",
+      "category": "Aircraft",
+      "era": "1943",
+      "photos": [
+        {
+          "src": "photos/fw190-a5-front-left.webp",
+          "alt": "Clean front-left three-quarter view of Focke-Wulf Fw 190 A-5 with yellow lower cowling and wing tips",
+          "caption": "Focke-Wulf Fw 190 A-5 (W.Nr. 151227) in Eastern Front JG 54 'Grünherz' camouflage with yellow tactical cowling and wingtip bands."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "BMW 801D-2 14-cyl twin-row radial (~1,700 hp)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "~408 mph at 19,000 ft"
+        },
+        {
+          "label": "Armament",
+          "value": "2 × 7.92mm MG 17 MGs + 4 × 20mm wing cannons"
+        },
+        {
+          "label": "Unit",
+          "value": "Jagdgeschwader 54 ('Grünherz'), Eastern Front"
+        },
+        {
+          "label": "Origin",
+          "value": "Germany"
+        }
+      ],
+      "story": "Designed by Kurt Tank as a rugged 'cavalry horse' alongside the thoroughbred Bf 109, the radial-engine Fw 190 shocked RAF Spitfire pilots when it debuted over France in 1941 with superior roll rate, heavy firepower, and wide-track landing gear. FHCAM's A-5 (Werknummer 151227) flew on the Eastern Front with JG 54 until July 1943, when sabotaged oil lines forced its pilot down into a remote Soviet forest near Leningrad. Recovered intact from the woods in 1989 and painstakingly restored with its original BMW 801 radial engine, it returned to flight in December 2010 as one of the world's only original flying Fw 190s.",
+      "funFacts": [
+        "The Fw 190 introduced the 'Kommandogerät'—an innovative electro-mechanical analog computer that automatically synchronized propeller pitch, mixture, boost, and ignition on a single throttle lever.",
+        "This specific airframe sat hidden in a Russian forest for 46 years after its 1943 forced landing before recovery in 1989.",
+        "Unlike most flying Fw 190 reproductions powered by Russian Ash-82 radials, FHCAM's A-5 retains its authentic German BMW 801 engine."
+      ],
+      "archival": {
+        "src": "archival/fw190-a-1942.webp",
+        "caption": "A Luftwaffe Focke-Wulf Fw 190 A-3 of JG 2 after landing intact in Wales by navigational error in June 1942—giving the RAF its first complete example to evaluate.",
+        "year": "1942",
+        "source": "Wikimedia Commons (RAF / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fw_190A-3_JG_2_in_Britain_1942.jpg"
+      }
+    },
+    {
+      "id": "me262-a1a-u3-schwalbe",
+      "title": "Messerschmitt Me 262A-1a/U3 Schwalbe",
+      "subtitle": "World's First Operational Jet Fighter (Operation Lusty)",
+      "category": "Aircraft",
+      "era": "1945",
+      "photos": [
+        {
+          "src": "photos/me262-schwalbe-front-left-wide.webp",
+          "alt": "Front-left three-quarter view of Messerschmitt Me 262A-1a/U3 Schwalbe with exposed Jumo 004 turbojets and open nose bay",
+          "caption": "Messerschmitt Me 262A-1a/U3 'White 25' displaying its swept wings, exposed Junkers Jumo 004 turbojets, and open nose bay."
+        },
+        {
+          "src": "photos/me262-schwalbe-open-nose-bay.webp",
+          "alt": "Closer front-left view of the Me 262 open nose bay and port Jumo 004 jet engine",
+          "caption": "Close-up of the wave-mirror green camouflage, open forward bay, and exposed axial-flow Jumo 004 engine nacelle."
+        },
+        {
+          "src": "photos/me262-schwalbe-tail-camouflage-detail.webp",
+          "alt": "Telephoto detail of the Me 262 vertical stabilizer, horizontal tailplane, and green squiggle camouflage",
+          "caption": "Detail of the vertical fin, adjustable tailplane trim scale, and intricate late-war Luftwaffe wave-mirror paintwork."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engines",
+          "value": "2 × Junkers Jumo 004B-1 axial-flow turbojets (1,980 lbf thrust each)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "560 mph"
+        },
+        {
+          "label": "Range / Ceiling",
+          "value": "650 miles / 37,570 ft"
+        },
+        {
+          "label": "Rate of Climb",
+          "value": "3,900 ft/min"
+        },
+        {
+          "label": "Armament",
+          "value": "4 × 30mm MK 108 cannons; 24 × R4M rockets or up to 2,200 lbs bombs"
+        },
+        {
+          "label": "Origin",
+          "value": "Germany"
+        }
+      ],
+      "story": "Entering combat in mid-1944, the twin-jet Messerschmitt Me 262 Schwalbe ('Swallow') outpaced every Allied piston fighter by over 100 mph and claimed more than 500 aircraft despite chronic engine-life shortages. Originally built as a camera-equipped reconnaissance variant, this Me 262 was captured at Lechfeld, Bavaria on April 27, 1945 and shipped to the U.S. under Operation Lusty (LUftwaffe Secret TechnologY). After USAAF flight tests (with a contoured fighter nose installed) and a brief loan to Howard Hughes for the film Jet Pilot, FHCAM acquired it from Planes of Fame and spent 15 years making two original Jumo 004 engines operational—allowing it to taxi under its own authentic jet power.",
+      "funFacts": [
+        "Although the RAF also fielded operational Gloster Meteor jets during WWII, British commanders kept them away from German territory so none would be captured, meaning a Meteor and Me 262 never fought.",
+        "Shortages of heat-resistant strategic metals restricted early Jumo 004 turbojets to an operational lifespan of roughly 10 to 25 hours before overhaul.",
+        "Howard Hughes borrowed this very aircraft intending to feature it in his Cold War aviation movie Jet Pilot, though it never appeared on screen."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/me262-schwalbe-plaque.webp",
+          "alt": "Original museum info board for the Messerschmitt Me 262A-1a/U3 Schwalbe",
+          "caption": "FHCAM exhibit plaque for the Messerschmitt Me 262A-1a/U3."
+        }
+      ],
+      "archival": {
+        "src": "archival/me262-schwalbe-1945.webp",
+        "caption": "A captured Luftwaffe Me 262 (FE-610, radar-equipped night-fighter variant) photographed in color during U.S. Army Air Forces evaluation, circa 1945.",
+        "year": "1945",
+        "source": "Wikimedia Commons (USAAF / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ME_262_2.jpg"
+      }
+    },
+    {
+      "id": "me163b-komet",
+      "title": "Messerschmitt Me 163 B Komet",
+      "subtitle": "World's First Operational Rocket-Powered Interceptor",
+      "category": "Aircraft",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/me163b-komet-front-right.webp",
+          "alt": "Front-right three-quarter view of Messerschmitt Me 163 B Komet with yellow nose cone and open canopy",
+          "caption": "Tailless Messerschmitt Me 163 B Komet showing its swept wooden wings, yellow nose generator propeller, and open canopy."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "Walter HWK 109-509 A bifuel liquid rocket (3,307 lbs thrust)"
+        },
+        {
+          "label": "Fuels",
+          "value": "T-Stoff (hydrogen peroxide) & C-Stoff (hydrazine/methanol)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "559 mph (prototype reached 624 mph in 1941)"
+        },
+        {
+          "label": "Rate of Climb",
+          "value": "10,500 ft/min (ceiling 49,543 ft)"
+        },
+        {
+          "label": "Powered Endurance",
+          "value": "~8 minutes before gliding back to base"
+        },
+        {
+          "label": "Armament",
+          "value": "2 × 30mm MK 108 cannons"
+        }
+      ],
+      "story": "The tailless Messerschmitt Me 163 B Komet was the world's first operational rocket-powered fighter—capable of rocketing through Allied bomber formations at over 550 mph, yet notoriously lethal to its own pilots due to hypergolic T-Stoff and C-Stoff fuels that exploded on contact. After an eight-minute powered burn, pilots glided home to land on a retractable skid. This Komet first flew as a towed glider on December 18, 1944, went to Jagdgeschwader 400, and was captured by British forces on May 8, 1945. After evaluation at Farnborough and decades with the RAF College Cranwell and Imperial War Museum Duxford, it joined FHCAM.",
+      "funFacts": [
+        "An Me 163 prototype shattered aviation records by hitting 624 mph in 1941—more than a decade before supersonic fighters became routine.",
+        "Allied escort pilots learned they could not catch a Komet under rocket power, so they orbited above German airfields and waited for it to glide down out of fuel.",
+        "Its Walter HWK 109-509 A-1 rocket motor weighed only 374 lbs yet produced 3,307 lbs of variable thrust—pushing the plane straight over three-inch wooden wheel chocks at full throttle."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/me163b-komet-plaque.webp",
+          "alt": "Original museum info board for the Messerschmitt Me 163 B Komet",
+          "caption": "FHCAM exhibit plaque for the Messerschmitt Me 163 B Komet."
+        },
+        {
+          "src": "photos/walter-hwk-509-rocket-engine-plaque.webp",
+          "alt": "Original museum info board for the Walter HWK 109-509 A-1 Rocket Engine",
+          "caption": "Companion plaque detailing the Komet's Walter HWK 109-509 A-1 bifuel rocket motor."
+        }
+      ]
+    },
+    {
+      "id": "bf109-e3-emil",
+      "title": "Messerschmitt Bf 109 E-3 \"Emil\"",
+      "subtitle": "Battle of Britain Luftwaffe Fighter (Recovered from Calais Beach)",
+      "category": "Aircraft",
+      "era": "1940",
+      "photos": [
+        {
+          "src": "photos/bf109-e3-emil-starboard-profile.webp",
+          "alt": "Starboard profile of Messerschmitt Bf 109 E-3 Emil with JG 51 emblem and open canopy",
+          "caption": "Messerschmitt Bf 109 E-3 (W.Nr. 1342) in mottled 1940 Luftwaffe camouflage wearing the yellow JG 51 woodpecker shield."
+        },
+        {
+          "src": "photos/bf109-e3-emil-front-right.webp",
+          "alt": "Front-right three-quarter view of Messerschmitt Bf 109 E-3 Emil showing nose cowling and wing cannon",
+          "caption": "Front-right angle highlighting the compact inverted V-12 cowling, wing-mounted 20mm cannon barrel, and side-hinged canopy."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "Daimler-Benz DB 601Aa inverted V-12 (1,100 hp)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "354 mph at 19,700 ft"
+        },
+        {
+          "label": "Range / Ceiling",
+          "value": "410 miles / 36,000 ft"
+        },
+        {
+          "label": "Rate of Climb",
+          "value": "3,280 ft/min"
+        },
+        {
+          "label": "Armament",
+          "value": "2 × 7.92mm MG 17 MGs + 3 × 20mm MG FF cannons"
+        },
+        {
+          "label": "Origin",
+          "value": "Germany"
+        }
+      ],
+      "story": "With its all-metal stressed-skin monoplane airframe, enclosed cockpit, and retractable gear, the Bf 109 ushered in the era of modern fighters and became the most-produced fighter aircraft in history (~35,000 built). Assigned to JG 51 in summer 1940, this exact E-3 was flown by veteran pilot Eduard Hemmerling, who scored three aerial victories over Dover and Calais in July 1940 before his damaged aircraft crashed off Cap Blanc Nez on July 29, 1940. In 1988, a beachcomber near Calais spotted a wingtip jutting out of the sand—leading to its excavation, full restoration to airworthy condition, and arrival at FHCAM in 2007.",
+      "funFacts": [
+        "The Bf 109 is the most-produced fighter aircraft in aviation history, with approximately 35,000 examples delivered over ten years.",
+        "This actual airframe lay buried under French beach sand for 48 years until a walker noticed a metal wingtip poking out near Calais in 1988.",
+        "Three yellow victory bars painted on the tail fin commemorate pilot Eduard Hemmerling's July 1940 aerial victories."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/bf109-e3-emil-plaque.webp",
+          "alt": "Original museum info board for the Messerschmitt Bf 109 E-3 Emil",
+          "caption": "FHCAM exhibit plaque for the Messerschmitt Bf 109 E-3 (Emil)."
+        }
+      ],
+      "archival": {
+        "src": "archival/bf109-e-1940.webp",
+        "caption": "A Luftwaffe Messerschmitt Bf 109E in early-war RLM 70/71 splinter camouflage being refueled on a German airfield, circa 1939–1940.",
+        "year": "1939–40",
+        "source": "Wikimedia Commons (Public Domain Mark)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messerschmitt_Bf_109E_with_early_RLM_70_71_splinter_scheme_1939-40,_Note_the_rear_view_mirror_on_the_top_of_the_windscreen_._(51316343555).jpg"
+      }
+    },
+    {
+      "id": "supermarine-spitfire-mk5c",
+      "title": "Supermarine Spitfire Mk.Vc (AR614)",
+      "subtitle": "WWII RAF No. 312 (Czechoslovak) Squadron Fighter",
+      "category": "Aircraft",
+      "era": "1942",
+      "photos": [
+        {
+          "src": "photos/spitfire-mk5c-starboard-profile.webp",
+          "alt": "Starboard three-quarter profile of Supermarine Spitfire Mk.Vc AR614 in RAF No. 312 Squadron markings",
+          "caption": "Supermarine Spitfire Mk.Vc (serial AR614, code DU-Z) wearing the markings of RAF No. 312 Czechoslovak Squadron."
+        },
+        {
+          "src": "photos/spitfire-mk5c-port-profile.webp",
+          "alt": "Full port-side profile of Supermarine Spitfire Mk.Vc AR614 inside the hangar",
+          "caption": "Port profile displaying the iconic elliptical wing, Czechoslovak roundel beneath the cockpit, and Sky fuselage band."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "Rolls-Royce Merlin 46 V-12 (1,415 hp at 3,000 rpm)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "374 mph at 13,000 ft"
+        },
+        {
+          "label": "Range / Ceiling",
+          "value": "470 miles / 37,000 ft"
+        },
+        {
+          "label": "Rate of Climb",
+          "value": "4,750 ft/min"
+        },
+        {
+          "label": "Armament",
+          "value": "2 × 20mm Hispano cannons + 4 × .303-cal machine guns"
+        },
+        {
+          "label": "Origin",
+          "value": "United Kingdom"
+        }
+      ],
+      "story": "Designed by R.J. Mitchell with gracefully tapered elliptical wings and powered by the Rolls-Royce Merlin, the Spitfire was praised by pilots as 'a ballerina in flight' and became the only Allied fighter kept in continuous production throughout all of World War II. Allocated to RAF No. 312 (Czechoslovak) Squadron on September 11, 1942, AR614 was flown by Squadron Leader Tomáš Vybíral on a daring wave-top raid against enemy shipping at St. Peter Port, Guernsey, where flak punched through just behind his cockpit. Repaired and retained post-war as an RAF instructional airframe and gate guard, it passed through Canada before FHCAM acquired it in 1999.",
+      "funFacts": [
+        "The Spitfire was the only Allied fighter to remain in production from the first day of World War II to the last (20,351 Spitfires and 2,408 naval Seafires built).",
+        "A small red, white, and blue Czechoslovak roundel painted beneath AR614's cockpit honors the exiled Czech airmen of No. 312 Squadron RAF.",
+        "Classified as scrap in 1964 and sold to a Canadian museum, this combat veteran survived to fly again decades later."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/spitfire-mk5c-plaque.webp",
+          "alt": "Original museum info board for the Supermarine Spitfire Mk.Vc",
+          "caption": "FHCAM exhibit plaque for the Supermarine Spitfire Mk.Vc."
+        }
+      ],
+      "archival": {
+        "src": "archival/spitfire-mk5-1941.webp",
+        "caption": "Supermarine Spitfire Mk.Vb (R6923 'QJ-S') of No. 92 Squadron RAF based at Biggin Hill banking in flight, May 19, 1941.",
+        "year": "1941",
+        "source": "Wikimedia Commons (IWM / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Supermarine_Spitfire_Mk_Vb_of_No._92_Squadron,_19_May_1941._This_aircraft,_serial_R6923,_was_shot_down_by_a_Messerschmitt_Bf_109_on_22_June_1941._CH2929.jpg"
+      }
+    },
+    {
+      "id": "hawker-hurricane-mk12a",
+      "title": "Hawker Hurricane Mk.XIIA",
+      "subtitle": "WWII RAF & RCAF Monoplane Fighter (Ex-Sea Hurricane)",
+      "category": "Aircraft",
+      "era": "1942",
+      "photos": [
+        {
+          "src": "photos/hawker-hurricane-mk12a-front-right.webp",
+          "alt": "Starboard front three-quarter view of Hawker Hurricane Mk.XIIA with RAF dark earth/green camouflage",
+          "caption": "Hawker Hurricane Mk.XIIA showing red fabric gun-port tape over its eight-gun wing battery and RAF camouflage."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "Packard Merlin XXIX V-12 (1,385 hp at 3,000 rpm)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "330 mph at 20,800 ft"
+        },
+        {
+          "label": "Range / Ceiling",
+          "value": "468 miles / 36,500 ft"
+        },
+        {
+          "label": "Rate of Climb",
+          "value": "2,020 ft/min"
+        },
+        {
+          "label": "Armament",
+          "value": "8 × .303-cal MGs; up to 500 lbs bombs or 8 rockets"
+        },
+        {
+          "label": "Origin",
+          "value": "United Kingdom (built in Canada by Canadian Car & Foundry)"
+        }
+      ],
+      "story": "While the sleek Spitfire captured the public imagination, the rugged, partly fabric-covered Hawker Hurricane shot down more enemy aircraft during the Battle of Britain than all other British defenses combined. Manufactured by Canadian Car & Foundry in Fort William, Ontario with a U.S.-built Packard Merlin engine, this aircraft originally rolled off the line as a catapult-launched Sea Hurricane for convoy defense before delivery to the RCAF on January 22, 1942 and conversion to Mk.XIIA standard. Discarded on an Ontario farm after a crash landing, it was salvaged and rebuilt by Hawker Restorations Ltd. in England, flying again on March 15, 2006.",
+      "funFacts": [
+        "The Hawker Hurricane was the Royal Air Force's very first monoplane fighter and first aircraft capable of exceeding 300 mph.",
+        "During the Battle of Britain, Hurricanes typically tackled German bomber formations while Spitfires dueled escorting Bf 109s.",
+        "Red cloth patches taped over the wing gun ports kept dust and freezing air out of the barrels—and instantly showed ground crews whether the guns had been fired."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/hawker-hurricane-mk12a-plaque.webp",
+          "alt": "Original museum info board for the Hawker Hurricane Mk.XIIA",
+          "caption": "FHCAM exhibit plaque for the Hawker Hurricane Mk.XIIA."
+        }
+      ],
+      "archival": {
+        "src": "archival/hawker-hurricane-1940.webp",
+        "caption": "Hawker Hurricane Mk.I (N2358 'Z') of No. 1 Squadron RAF being refueled during an engine check at Vassincourt, France, April 1940.",
+        "year": "1940",
+        "source": "Wikimedia Commons (IWM / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:C_001234Hurricane1Sqn1940.jpg"
+      }
+    },
+    {
+      "id": "mitsubishi-a6m3-22-zero",
+      "title": "Mitsubishi A6M3-22 Reisen (Zero)",
+      "subtitle": "WWII Imperial Japanese Navy Carrier Fighter",
+      "category": "Aircraft",
+      "era": "1943",
+      "photos": [
+        {
+          "src": "photos/mitsubishi-a6m3-zero-folded-wingtip.webp",
+          "alt": "Front-left three-quarter view of Mitsubishi A6M3-22 Zero with carrier-folding wingtip raised",
+          "caption": "Mitsubishi A6M3-22 Reisen (Zero) displayed with its hinged carrier-storage port wingtip folded upward."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "Nakajima Sakae 12 14-cyl radial (925 hp; restored with American radial)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "336 mph at 19,685 ft"
+        },
+        {
+          "label": "Range",
+          "value": "Up to 1,477 miles"
+        },
+        {
+          "label": "Ceiling / Climb",
+          "value": "36,250 ft / 2,690 ft/min"
+        },
+        {
+          "label": "Armament",
+          "value": "2 × 7.7mm Type 97 MGs, 2 × 20mm Type 99 cannons, 2 × 132 lb bombs"
+        },
+        {
+          "label": "Origin",
+          "value": "Japan"
+        }
+      ],
+      "story": "At the opening of World War II in the Pacific, the agile, ultra-long-range Mitsubishi A6M 'Zero' outclimbed and out-turned every American fighter it met—prompting Flying Tigers commander Claire Chennault to warn his pilots, 'Never try to turn with a Zero.' That agility came at the cost of pilot armor and self-sealing fuel tanks, weaknesses later exploited by F6F Hellcats and F4U Corsairs. Damaged by American bombing in New Guinea during WWII, this wreckage was recovered in the early 1990s, rebuilt in Russia and Wenatchee, Washington with a dependable modified American radial engine, and returned to flight in 2011.",
+      "funFacts": [
+        "The A6M3 Model 22 restored the longer folding wingtips seen here to regain the fuel capacity and range lost on the clipped-wing Model 32.",
+        "Its 'Zero' nickname came from the Imperial Japanese calendar year 2600 (1940), when it entered service as the Type 0 Carrier Fighter.",
+        "Late in the war, outclassed Zeros served first as escorts for Kamikaze aircraft and eventually as Kamikaze weapons themselves."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/mitsubishi-a6m3-zero-plaque.webp",
+          "alt": "Original museum info board for the Mitsubishi A6M3-22 Reisen Zero",
+          "caption": "FHCAM exhibit plaque for the Mitsubishi A6M3-22 Reisen (Zero)."
+        }
+      ],
+      "archival": {
+        "src": "archival/mitsubishi-zero-1943.webp",
+        "caption": "Imperial Japanese Navy Mitsubishi A6M Zeros from the carrier Zuikaku preparing for a mission at Rabaul, November 1943.",
+        "year": "1943",
+        "source": "Wikimedia Commons (Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A6M2_Zuikaku_Rabaul.jpg"
+      }
+    },
+    {
+      "id": "grumman-f6f5-hellcat",
+      "title": "Grumman F6F-5 Hellcat",
+      "subtitle": "WWII U.S. Navy Carrier Fighter ('The Aluminum Tank')",
+      "category": "Aircraft",
+      "era": "1945",
+      "photos": [
+        {
+          "src": "photos/f6f5-hellcat-folded-wings-front.webp",
+          "alt": "Head-on front view of Grumman F6F-5 Hellcat number 32 with folded carrier wings",
+          "caption": "Grumman F6F-5 Hellcat (32) with its Sto-Wing folding wings swept back for compact aircraft-carrier stowage."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "Pratt & Whitney R-2800-10W Double Wasp (1,700 hp; 2,100 hp WEP)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "380 mph at 23,400 ft"
+        },
+        {
+          "label": "Range",
+          "value": "950 miles (1,355 miles with drop tanks)"
+        },
+        {
+          "label": "Ceiling / Climb",
+          "value": "37,300 ft / 2,980 ft/min"
+        },
+        {
+          "label": "Armament",
+          "value": "6 × .50-cal MGs; 6 × 5-in HVAR rockets & up to 4,000 lbs bombs"
+        },
+        {
+          "label": "Origin",
+          "value": "United States"
+        }
+      ],
+      "story": "Purpose-built by Grumman to defeat the Mitsubishi Zero, the rugged F6F Hellcat earned the nickname 'Aluminum Tank' for absorbing heavy battle damage and bringing its pilot safely back to the carrier deck. Hellcats destroyed over 5,000 Japanese aircraft during WWII. Built as a rare night-fighter variant that missed wartime combat, this F6F-5 was later converted into an unmanned target drone—narrowly escaping destruction when reassigned to training until 1961. After flying at Oshkosh, Grumman's 50th anniversary, and across the Atlantic via Iceland in the 1990s, it joined FHCAM in December 2000.",
+      "funFacts": [
+        "At peak wartime production, Grumman's Bethpage factory rolled out one Hellcat every single hour—644 per month—an unmatched aircraft production record.",
+        "Grumman built 12,275 Hellcats in just over two years, accounting for roughly 75% of all U.S. Navy aerial victories in WWII.",
+        "This survivor actually crossed the Atlantic Ocean in the 1990s via Iceland on its single piston engine."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/f6f5-hellcat-plaque.webp",
+          "alt": "Original museum info board for the Grumman F6F-5 Hellcat",
+          "caption": "FHCAM exhibit plaque for the Grumman F6F-5 Hellcat."
+        }
+      ],
+      "archival": {
+        "src": "archival/f6f-hellcat-1943.webp",
+        "caption": "Two U.S. Navy Grumman F6F-3 Hellcats in early tricolor sea-blue camouflage during flight operations, May 1943.",
+        "year": "1943",
+        "source": "Wikimedia Commons (U.S. Navy / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hellcats_F6F-3,_May_1943.jpg"
+      }
+    },
+    {
+      "id": "curtiss-p40c-tomahawk",
+      "title": "Curtiss P-40C Tomahawk",
+      "subtitle": "WWII Fighter in AVG 'Flying Tigers' Shark-Mouth Markings",
+      "category": "Aircraft",
+      "era": "1941",
+      "photos": [
+        {
+          "src": "photos/p40c-tomahawk-flying-tigers-front-left.webp",
+          "alt": "Front-left three-quarter view of Curtiss P-40C Tomahawk with Flying Tigers shark-mouth nose art",
+          "caption": "Curtiss P-40C Tomahawk wearing the iconic shark-mouth nose art and Nationalist Chinese roundels of the American Volunteer Group ('Flying Tigers')."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "Allison V-1710-33 liquid-cooled V-12 (1,047 hp)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "~345 mph at 15,000 ft"
+        },
+        {
+          "label": "Armament",
+          "value": "2 × .50-cal nose MGs + 4 × .30-cal wing MGs"
+        },
+        {
+          "label": "Markings",
+          "value": "American Volunteer Group (AVG) — 'Flying Tigers'"
+        },
+        {
+          "label": "Origin",
+          "value": "United States"
+        }
+      ],
+      "story": "Although outclassed in dogfight maneuverability by nimble Japanese fighters, the sturdy Curtiss P-40C Tomahawk excelled in high-speed diving attacks and could absorb punishing battle damage. Painted in the unmistakable shark-mouth livery and 12-ray Nationalist Chinese roundels of Claire Chennault's American Volunteer Group (AVG)—the 'Flying Tigers'—FHCAM's rare early-model P-40C represents the fighters that defended the Burma Road and China in 1941–1942 using disciplined boom-and-zoom dive tactics.",
+      "funFacts": [
+        "The Flying Tigers borrowed the shark-mouth motif after seeing photographs of RAF No. 112 Squadron Tomahawks painted with shark teeth in North Africa.",
+        "Before Pearl Harbor, early P-40Cs originally built for Britain were diverted under Lend-Lease to equip the Flying Tigers in Burma and China.",
+        "Despite flying outnumbered with minimal spare parts, AVG P-40 pilots achieved a remarkable combat record by refusing to turn-fight Japanese aircraft."
+      ],
+      "archival": {
+        "src": "archival/p40-flying-tigers-1942.webp",
+        "caption": "Pilots and crew of the American Volunteer Group ('Flying Tigers') posing on a shark-mouth Curtiss P-40 in China, circa 1942.",
+        "year": "1942",
+        "source": "Wikimedia Commons (Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_Tigers_personnel.jpg"
+      }
+    },
+    {
+      "id": "nakajima-ki43-iiia-hayabusa",
+      "title": "Nakajima Ki-43-IIIa Hayabusa (\"Oscar\")",
+      "subtitle": "Last Known Type III Japanese Army Fighter in the World",
+      "category": "Aircraft",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/ki43-hayabusa-oscar-front-left.webp",
+          "alt": "Front-left three-quarter view of Nakajima Ki-43-IIIa Hayabusa Oscar fighter",
+          "caption": "Nakajima Ki-43-IIIa Hayabusa ('Oscar')—the last known surviving Type III Oscar in existence."
+        },
+        {
+          "src": "photos/ki43-hayabusa-rear-hangar-view.webp",
+          "alt": "Rear three-quarter view of the Ki-43 Hayabusa showing red lightning tail emblem and hangar panorama",
+          "caption": "Rear view displaying the red lightning-bolt unit insignia, white-bordered hinomaru, and sweeping hangar floor ahead."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Role",
+          "value": "Imperial Japanese Army Air Force Fighter"
+        },
+        {
+          "label": "Allied Code Name",
+          "value": "Oscar (Japanese name: Hayabusa / Peregrine Falcon)"
+        },
+        {
+          "label": "Total Produced",
+          "value": "5,919 across all Ki-43 variants"
+        },
+        {
+          "label": "Recovery Site",
+          "value": "Jungle near Rabaul airfield, Papua New Guinea"
+        },
+        {
+          "label": "Origin",
+          "value": "Japan"
+        }
+      ],
+      "story": "The featherweight Nakajima Ki-43 Hayabusa ('Peregrine Falcon')—codenamed 'Oscar' by Allied intelligence and frequently mistaken for the Navy's Mitsubishi Zero—was the backbone of the Imperial Japanese Army Air Force throughout World War II. Found abandoned in dense jungle near a Rabaul airfield shortly after the war with crash-damaged engine and propeller, this airframe was crated and shipped to Australia before FHCAM acquired it in 1999. Although restored to airworthy condition and flown previously, its status as the last known Type III Oscar in the world means it is preserved on display.",
+      "funFacts": [
+        "Despite carrying light armament compared to Allied fighters, Ki-43 Oscar pilots accounted for roughly half of all Japanese air-to-air victories in WWII.",
+        "Special 'butterfly' combat flaps deployed in dogfights gave the Ki-43 extraordinary low-speed turning agility.",
+        "This aircraft is believed to be the last remaining Type III Hayabusa anywhere in the world."
+      ]
+    },
+    {
+      "id": "dh98-mosquito-tmk3",
+      "title": "de Havilland D.H.98 Mosquito T.Mk.III",
+      "subtitle": "WWII 'Wooden Wonder' Twin-Merlin Fast Bomber (\"War-Wagon\")",
+      "category": "Aircraft",
+      "era": "1945",
+      "photos": [
+        {
+          "src": "photos/dh98-mosquito-war-wagon-front.webp",
+          "alt": "Head-on front view of de Havilland Mosquito War-Wagon with both Rolls-Royce Merlin engines uncowled",
+          "caption": "de Havilland D.H.98 Mosquito ('WACS War-Wagon') with both engine cowlings removed to expose its twin Rolls-Royce Merlin V-12s."
+        },
+        {
+          "src": "photos/dh98-mosquito-merlin-engine-and-guns.webp",
+          "alt": "Low-angle detail of Mosquito starboard Rolls-Royce Merlin V-12 engine and four .303 nose machine guns",
+          "caption": "Close-up of the uncowled starboard Rolls-Royce Merlin engine and quartet of .303-caliber nose machine guns."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew",
+          "value": "2 (dual trainer controls)"
+        },
+        {
+          "label": "Engines",
+          "value": "2 × Rolls-Royce Merlin 21 V-12 (1,460 hp each)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "378 mph"
+        },
+        {
+          "label": "Range / Ceiling",
+          "value": "468 miles / 33,000 ft"
+        },
+        {
+          "label": "Armament (FB.Mk.VI)",
+          "value": "4 × .303-cal MGs, 4 × 20mm cannons, 4 × 500 lb bombs"
+        },
+        {
+          "label": "Construction",
+          "value": "Spruce, birch plywood, and balsa wood sandwich"
+        }
+      ],
+      "story": "Nicknamed the 'Wooden Wonder,' the de Havilland Mosquito was constructed primarily of laminated birch plywood, spruce, and balsa wood—saving strategic aluminum and steel while achieving blistering speed on twin Rolls-Royce Merlins. Built in Leavesden, England in 1945 as a dual-control trainer, FHCAM's Mosquito served with the RAF until 1963, then starred in the classic 1964 WWII movie 633 Squadron after transfer to the Imperial War Museum. Traded to FHCAM in 2003 and rebuilt to flying condition by Avspecs Ltd. in New Zealand (flying again in late 2016), it wears wartime FB.Mk.VI fighter-bomber nose armament and 'War-Wagon' markings.",
+      "funFacts": [
+        "This actual Mosquito appeared on the big screen in the famous 1964 war film 633 Squadron.",
+        "Because it was originally built as a T.Mk.III trainer, its cockpit retains dual controls allowing it to be flown from either side.",
+        "Furniture and piano makers across Britain helped fabricate wooden Mosquito components during the war."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/dh98-mosquito-plaque.webp",
+          "alt": "Original museum info board for the de Havilland D.H.98 Mosquito T.Mk.III",
+          "caption": "FHCAM exhibit plaque for the de Havilland D.H.98 Mosquito T.Mk.III."
+        }
+      ],
+      "archival": {
+        "src": "archival/dh98-mosquito-1945.webp",
+        "caption": "A Canadian-built de Havilland Mosquito flown by NACA test pilot Bill Gray during aerodynamic stability trials at Langley Research Center, January 1945.",
+        "year": "1945",
+        "source": "Wikimedia Commons (NACA / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DeHavilland_Mosquito_NACA_1945.jpg"
+      }
+    },
+    {
+      "id": "ilyushin-il2m3-shturmovik",
+      "title": "Ilyushin Il-2M3 Shturmovik",
+      "subtitle": "WWII Soviet Armored Ground-Attack Aircraft (Serial 305401)",
+      "category": "Aircraft",
+      "era": "1943",
+      "photos": [
+        {
+          "src": "photos/il2m3-shturmovik-front-left.webp",
+          "alt": "Front-left three-quarter view of Ilyushin Il-2M3 Shturmovik in Soviet camouflage",
+          "caption": "Ilyushin Il-2M3 Shturmovik restored largely from serial 305401 and painted in the markings of twice Hero of the Soviet Union Alexander M. Efimov."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew",
+          "value": "2 (pilot and rear gunner)"
+        },
+        {
+          "label": "Engine",
+          "value": "Mikulin AM-38F V-12 (1,720 hp; restored with Allison V-1710-113)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "251 mph"
+        },
+        {
+          "label": "Range / Ceiling",
+          "value": "475 miles / 11,480 ft"
+        },
+        {
+          "label": "Armament",
+          "value": "2 × 23mm cannons, 2 × 7.62mm MGs, 1 × 12.7mm rear MG, rockets & bombs"
+        },
+        {
+          "label": "Origin",
+          "value": "Soviet Union"
+        }
+      ],
+      "story": "Built around an integral armored steel bathtub protecting its engine, radiator, fuel, and pilot, the Ilyushin Il-2 Shturmovik was nicknamed 'the Flying Tank' by Red Army soldiers and 'Black Death' by German troops. FHCAM's aircraft was reconstructed from four wrecks recovered in northwestern Russia, anchored by serial 305401—built in Kuybyshev in mid-1943 and shot down by anti-aircraft fire near the Titovka River on October 10, 1944. Spotted in a remote nameless lake by helicopter in 1991, it was raised still carrying its wartime rockets and bombs. Its livery honors Soviet ace Alexander M. Efimov (288 missions, 126 tanks destroyed).",
+      "funFacts": [
+        "With more than 36,000 built, the Ilyushin Il-2 is the single most-produced military aircraft design in all of aviation history.",
+        "When recovery crews raised serial 305401 from its Russian lakebed in 1991, its wings still held their live 1944 combat load of rockets and bombs.",
+        "Alexander Efimov, whose aircraft paint scheme FHCAM's Il-2M3 wears, destroyed 126 tanks and 7 enemy aircraft across 288 sorties and later rose to Marshal of Aviation."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/il2m3-shturmovik-plaque.webp",
+          "alt": "Original museum info board for the Ilyushin Il-2M3 Shturmovik",
+          "caption": "FHCAM exhibit plaque for the Ilyushin Il-2M3 Shturmovik."
+        },
+        {
+          "src": "photos/il2m3-shturmovik-efimov-pilot-plaque.webp",
+          "alt": "Faces Behind the Aircraft biography board for Alexander M. Efimov",
+          "caption": "Biographical display honoring Soviet ground-attack ace Alexander M. Efimov."
+        }
+      ],
+      "archival": {
+        "src": "archival/il2-shturmovik-1943.webp",
+        "caption": "A Soviet Ilyushin Il-2 armed with underwing 37mm NS-37 anti-tank cannons near Moscow, March 1943.",
+        "year": "1943",
+        "source": "Wikimedia Commons (Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Il2_2_ns37_machine_cannon_moscow_march_1943.jpg"
+      }
+    },
+    {
+      "id": "fieseler-fi156-storch",
+      "title": "Fieseler Fi 156 C-2 Storch",
+      "subtitle": "WWII German Short Take-Off & Landing (STOL) Liaison Plane",
+      "category": "Aircraft",
+      "era": "1939",
+      "photos": [
+        {
+          "src": "photos/fi156-storch-folded-wings.webp",
+          "alt": "Front-left view of Fieseler Fi 156 C-2 Storch with folded wings and long stork-like landing gear",
+          "caption": "Fieseler Fi 156 C-2 Storch (2E+RA) with its high wings folded back along the fuselage and tall shock-absorbing STOL undercarriage."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew",
+          "value": "2"
+        },
+        {
+          "label": "Engine",
+          "value": "Argus As 10C3 inverted V-8 (240 hp)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "109 mph at sea level"
+        },
+        {
+          "label": "Range / Ceiling",
+          "value": "248 miles / 15,090 ft"
+        },
+        {
+          "label": "Armament",
+          "value": "1 × 7.92mm MG 15 machine gun"
+        },
+        {
+          "label": "Origin",
+          "value": "Germany"
+        }
+      ],
+      "story": "Widely regarded as the finest observation and liaison aircraft of World War II, the Fieseler Fi 156 Storch ('Stork') could lift off in under 200 feet and practically hover in a headwind thanks to full-span leading-edge slats and long-travel shock struts. Nearly 2,900 served from the Arctic to North Africa—carrying Erwin Rommel, rescuing Benito Mussolini from Gran Sasso, and even flying Hanna Reitsch into besieged Berlin in April 1945. Believed to have been built in late 1939 and found derelict in East Germany in the 1980s, FHCAM's Storch wears Eastern Front KG 54 markings (2E+RA) and joined the museum in 2000.",
+      "funFacts": [
+        "The Storch's wings fold neatly back against the fuselage so a small crew can tow it behind a truck or load it onto a railcar.",
+        "In a 25 mph headwind, a skilled Storch pilot could land almost vertically—rolling forward less than 60 feet.",
+        "Winston Churchill, Field Marshal Montgomery, and General Eisenhower all flew in captured Storches during or after the war."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/fi156-storch-plaque.webp",
+          "alt": "Original museum info board for the Fieseler Fi 156 C-2 Storch",
+          "caption": "FHCAM exhibit plaque for the Fieseler Fi 156 C-2 Storch."
+        }
+      ]
+    },
+    {
+      "id": "avro-lancaster-tw911-nose",
+      "title": "Avro 683 Lancaster B. Mk.I (TW911 Nose Section)",
+      "subtitle": "WWII RAF Heavy Bomber Forward Fuselage & Cockpit Interior",
+      "category": "Aircraft",
+      "era": "1945",
+      "photos": [
+        {
+          "src": "photos/avro-lancaster-radio-and-cockpit.webp",
+          "alt": "Interior cutaway view of Avro Lancaster TW911 wireless operator radio rack and pilot cockpit",
+          "caption": "Inside Lancaster TW911's forward fuselage: the Marconi T1154/R1155 wireless operator station on the left and the pilot's cockpit ahead."
+        },
+        {
+          "src": "photos/avro-lancaster-nose-interior-wide.webp",
+          "alt": "Wider rear-looking-forward interior view into the black-framed Avro Lancaster TW911 nose section",
+          "caption": "Wider perspective of the riveted aluminum cockpit frames, navigator's space, and instrument panel."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew (Full Aircraft)",
+          "value": "7"
+        },
+        {
+          "label": "Engines",
+          "value": "4 × Rolls-Royce Merlin 24 V-12 (1,620 hp each)"
+        },
+        {
+          "label": "Max Speed / Range",
+          "value": "275 mph / 2,530 miles (with 7,000 lb bomb load)"
+        },
+        {
+          "label": "Max Bomb Load",
+          "value": "18,000 lbs standard (up to 22,000 lb Grand Slam)"
+        },
+        {
+          "label": "Defensive Armament",
+          "value": "8 × .303-cal machine guns"
+        },
+        {
+          "label": "Origin",
+          "value": "United Kingdom"
+        }
+      ],
+      "story": "Britain's most successful heavy bomber of World War II, the four-engine Avro Lancaster flew 156,000 sorties, dropped 608,612 tons of bombs, breached the Ruhr dams on the famous Dambusters raid, and flew 3,298 humanitarian Operation Manna food-drop missions to starving Dutch civilians in April 1945. Built too late for Pacific 'Tiger Force' combat, Lancaster TW911 became a flying engine testbed for the Armstrong Siddeley Python turboprop—and its nose section was later grafted onto an Avro Lincoln for Napier & Son flight testing before retiring to museum preservation and joining FHCAM in 2001.",
+      "funFacts": [
+        "The Lancaster carried and dropped the heaviest conventional bomb of World War II—Barnes Wallis's 22,000-pound 'Grand Slam' earthquake bomb.",
+        "Of the 7,377 Lancasters built, 3,249 were lost in action—reflecting the staggering attrition of RAF Bomber Command's night campaign.",
+        "This exact nose section spent a second life grafted onto an Avro Lincoln airframe to test experimental British engines."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/avro-lancaster-plaque.webp",
+          "alt": "Original museum info board for the Avro 683 Lancaster B. Mk.I",
+          "caption": "FHCAM exhibit plaque for Avro Lancaster TW911."
+        }
+      ],
+      "archival": {
+        "src": "archival/avro-lancaster-1943.webp",
+        "caption": "Wartime British Ministry of Information color print depicting an RAF Avro Lancaster heavy bomber in flight over Europe.",
+        "year": "1943",
+        "source": "Wikimedia Commons (DPLA / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Lancaster%22_Bombers_are_Smashing_German_Industries_-_DPLA_-_1afce17087d769b0ced5da2c0f20c015.jpg"
+      }
+    },
+    {
+      "id": "bell-uh1b-huey-gunship",
+      "title": "Bell UH-1B Iroquois \"Huey\" Gunship",
+      "subtitle": "Vietnam-Era U.S. Army Armed Helicopter (\"Scorpions\")",
+      "category": "Aircraft",
+      "era": "1965",
+      "photos": [
+        {
+          "src": "photos/uh1b-huey-gunship-front-right.webp",
+          "alt": "Front-right three-quarter view of Bell UH-1B Huey gunship with Scorpions nose art and weapon pods",
+          "caption": "Bell UH-1B Iroquois 'Huey' gunship wearing 'Scorpions' nose art, twin M60C machine guns, and a 7-tube 2.75-inch rocket pod."
+        },
+        {
+          "src": "photos/uh1b-huey-gunship-weapons-and-cabin.webp",
+          "alt": "Detailed close-up of UH-1B starboard M60C gun pod, rocket launcher, and open gunner cabin interior",
+          "caption": "Close-up of the starboard XM16 weapons subsystem, flexible ammo feed chutes, door-mounted M60Ds, flight helmets, and overhead M18 smoke grenades."
+        },
+        {
+          "src": "photos/uh1b-huey-cabin-and-weapons-close-up.webp",
+          "alt": "Side close-up of UH-1B Huey cabin interior, ammo cans, and twin machine gun mount",
+          "caption": "Inside the open crew cabin showing twin M60 door guns and belted 7.62mm ammunition boxes."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew",
+          "value": "4 (pilot, co-pilot, 2 door gunners/crew chiefs)"
+        },
+        {
+          "label": "Engine",
+          "value": "Lycoming T53-L-11 turboshaft (1,100 shp)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "~121 mph"
+        },
+        {
+          "label": "Armament",
+          "value": "Twin 7.62mm M60C pod guns, 7-tube 2.75-in rocket pods, 2 × M60D door guns"
+        },
+        {
+          "label": "Origin",
+          "value": "United States"
+        }
+      ],
+      "story": "The distinctive blade slap of the Bell UH-1 Iroquois—universally dubbed the 'Huey' from its original HU-1 designation—became the defining sound of the Vietnam War and modern airmobile warfare. The short-body UH-1B variant served both as a rugged utility transport and as the U.S. Army's first purpose-armed helicopter gunship, escorting troop-carrying slicks into contested landing zones. FHCAM's gunship is outfitted down to belted 7.62mm ammo cans, flight helmets, and red M18 smoke grenades clipped inside the open troop cabin.",
+      "funFacts": [
+        "Even after the U.S. military standardized the designation from HU-1 to UH-1 in 1962, the nickname 'Huey' stuck so permanently that Bell eventually cast it onto the helicopter's rudder pedals.",
+        "Before dedicated Cobra attack helicopters arrived in 1967, armed UH-1B and UH-1C gunships ('Hogs' and 'Frogs') provided nearly all close-in helicopter fire support in Vietnam.",
+        "Flexible stainless-steel feed chutes routed thousands of rounds of 7.62mm ammunition straight from cabin boxes out to the twin exterior M60C pods."
+      ],
+      "archival": {
+        "src": "archival/uh1b-huey-1965.webp",
+        "caption": "U.S. Army Sgt. Dennis Troxel flying as door gunner aboard a Bell UH-1B Huey of the 179th Aviation Company in Vietnam, 1965.",
+        "year": "1965",
+        "source": "Wikimedia Commons (U.S. Army / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:UH-1B_Iroquois_Vietnam.jpg"
+      }
+    },
+    {
+      "id": "ju87-r2-stuka-wing-wreckage",
+      "title": "Junkers Ju 87 R-2 Stuka (Recovered Wing Wreckage)",
+      "subtitle": "WWII German Dive-Bomber Wing Recovered from Arctic Tundra",
+      "category": "Aircraft",
+      "era": "1942",
+      "photos": [
+        {
+          "src": "photos/ju87-stuka-recovered-wing-wreckage.webp",
+          "alt": "Wide view of the skeletal recovered Junkers Ju 87 R-2 Stuka wing mounted on a steel display cradle",
+          "caption": "Recovered internal wing structure of a Luftwaffe Junkers Ju 87 R-2 Stuka downed west of Murmansk in May 1942."
+        },
+        {
+          "src": "photos/ju87-stuka-wing-end-view.webp",
+          "alt": "End-on vertical view along the recovered Ju 87 Stuka wing spars and ribs with exhibit placard",
+          "caption": "End-on perspective showing the rugged riveted spars engineered to survive near-vertical dive-bombing pullouts."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew (Full Aircraft)",
+          "value": "2 (pilot & radio operator/gunner)"
+        },
+        {
+          "label": "Engine",
+          "value": "Junkers Jumo 211 D inverted V-12 (1,200 hp)"
+        },
+        {
+          "label": "Max Speed / Dive Speed",
+          "value": "199 mph level / up to 270 mph in dive"
+        },
+        {
+          "label": "Armament",
+          "value": "2 × 7.9mm MG 17, 1 × 7.9mm MG 15, 1 × 250 kg bomb"
+        },
+        {
+          "label": "Downed / Recovered",
+          "value": "May 28, 1942 (Murmansk tundra) / Recovered 2001"
+        },
+        {
+          "label": "Origin",
+          "value": "Germany"
+        }
+      ],
+      "story": "The inverted-gull-wing Junkers Ju 87 Stuka became the terrifying acoustic signature of early-war Blitzkrieg, plummeting nearly vertically from 15,000 feet to deliver pinpoint bombs while wind-driven 'Jericho trumpet' sirens screamed. This surviving wing belonged to an Eastern Front Stuka operating from bases in Norway and Finland against the Arctic port of Murmansk. Struck by Soviet anti-aircraft fire on May 28, 1942 between Kirkenes and Murmansk, its crew—Lt. Ebhard Klauck and Uffz. Hans Hullen—bailed out safely, leaving the wreckage frozen in remote Arctic tundra for nearly 60 years until its recovery in 2001.",
+      "funFacts": [
+        "The iconic high-pitched screaming dive sound heard in countless cartoons and war films is actually a real recording of a siren-equipped Ju 87 Stuka.",
+        "Because crushing pull-out G-forces could make pilots black out, Stukas featured an automatic dive-recovery system that pulled the plane level as soon as the bomb released.",
+        "Only a handful of complete or substantial Ju 87 Stukas exist worldwide today, making Arctic tundra recoveries extraordinarily rare."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/ju87-stuka-wing-plaque.webp",
+          "alt": "Original museum info board for the Junkers Ju 87 R-2 Stuka",
+          "caption": "FHCAM exhibit plaque detailing the Ju 87 R-2 Stuka and its 1942 Murmansk mission."
+        }
+      ]
+    },
+    {
+      "id": "m26-pershing-tank",
+      "title": "M26 Pershing Medium/Heavy Tank",
+      "subtitle": "Late-WWII & Korean War 90mm Tank (Battle of the Bulge Diorama)",
+      "category": "Armor & Vehicles",
+      "era": "1945",
+      "photos": [
+        {
+          "src": "photos/m26-pershing-bulge-diorama-wide.webp",
+          "alt": "Wide view of M26 Pershing tank in ruined Belgian street diorama with Czech hedgehogs and P-47 mural",
+          "caption": "M26 Pershing set inside FHCAM's dramatic Battle of the Bulge street diorama beneath a painted P-47 Thunderbolt sky mural."
+        },
+        {
+          "src": "photos/m26-pershing-front-90mm-gun.webp",
+          "alt": "Head-on front view of the M26 Pershing 90mm M3 cannon and cast armor mantlet",
+          "caption": "Straight-on view highlighting the Pershing's high-velocity 90mm M3 cannon muzzle brake and 4-inch cast turret armor."
+        },
+        {
+          "src": "photos/m26-pershing-right-profile.webp",
+          "alt": "Right-side profile of M26 Pershing showing torsion-bar suspension, six road wheels, and turret stowage",
+          "caption": "Full starboard profile showing the six road wheels, stowage bustle rack, and fender .30-caliber ammo cans."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Main Armament",
+          "value": "90mm high-velocity M3 cannon"
+        },
+        {
+          "label": "Secondary Armament",
+          "value": "1 × .50-cal M2HB + 2 × .30-cal M1919A4 MGs"
+        },
+        {
+          "label": "Armor Protection",
+          "value": "Up to 4 inches on turret; 3–4+ inches on hull"
+        },
+        {
+          "label": "Combat Debut",
+          "value": "Early 1945 (U.S. First Army, Europe) & Korean War"
+        },
+        {
+          "label": "Origin",
+          "value": "United States"
+        }
+      ],
+      "story": "Designed to finally give American tankers the armor and 90mm punch needed to duel German Panthers and Tigers on equal footing, the M26 Pershing arrived in Europe in early 1945—with an initial batch of 20 tanks seeing intense late-war action including the dramatic Cologne cathedral tank duel and the capture of the Ludendorff Bridge at Remagen. Reclassified as a medium tank after WWII, Pershings rushed to Korea in 1950 to stop North Korean T-34/85s before evolving into the M46 and M48 Patton lineage.",
+      "funFacts": [
+        "When Pershings reached the intact Ludendorff Bridge over the Rhine in March 1945, engineers judged the 46-ton tanks too heavy for the damaged span and ferried them across by barge instead.",
+        "Although over 200 M26 Pershings reached Europe before V-E Day, the initial Zebra Mission shipment of 20 tanks accounted for almost all of its WWII combat.",
+        "Its underpowered Ford GAF engine—shared with the lighter M4A3 Sherman—struggled on Korea's steep mountain roads, spurring the upgraded M46 Patton."
+      ]
+    },
+    {
+      "id": "m4a1-sherman-boomerang",
+      "title": "M4A1 Sherman Medium Tank \"Boomerang\"",
+      "subtitle": "WWII Cast-Hull Allied Medium Tank (7th Armored Division)",
+      "category": "Armor & Vehicles",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/m4a1-sherman-boomerang-front-right.webp",
+          "alt": "Front-right three-quarter view of M4A1 Sherman Medium Tank Boomerang in 7th Armored Division markings",
+          "caption": "Cast-hull M4A1 Sherman 'Boomerang' wearing 7th Armored Division, 31st Tank Battalion (7▲31▲) markings."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew",
+          "value": "5"
+        },
+        {
+          "label": "Engine",
+          "value": "Continental R975-C4 9-cyl air-cooled radial (400 hp)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "~25–30 mph"
+        },
+        {
+          "label": "Armor",
+          "value": "12–76 mm sloped cast-steel upper hull"
+        },
+        {
+          "label": "Armament",
+          "value": "75mm M3 gun, 1 × .50-cal M2HB, 2 × .30-cal MGs"
+        },
+        {
+          "label": "Origin",
+          "value": "United States"
+        }
+      ],
+      "story": "The M4 Sherman was the mechanical workhorse of Allied ground forces in World War II, prized for its reliability, gyro-stabilized gun, easy maintenance, and overwhelming industrial production (~50,000 built across all variants). Instantly recognizable by its smooth, rounded one-piece cast-steel upper hull, the M4A1 was the very first Sherman variant to enter combat. FHCAM's 'Boomerang' carries the markings of the U.S. 7th Armored Division's 31st Tank Battalion, which fought heroically at St. Vith during the Battle of the Bulge.",
+      "funFacts": [
+        "Because tank engines were in short supply early in WWII, the M4A1 Sherman was powered by a Wright-designed aircraft radial engine tucked into its rear hull.",
+        "The Sherman's gyroscopic vertical gun stabilizer let trained crews aim far faster after halting—or even fire on the move—compared to most Axis tanks.",
+        "Over 6,200 cast-hull M4A1s were produced, serving with American, British, Free French, Canadian, and Polish units."
+      ],
+      "archival": {
+        "src": "archival/m4-sherman-1945.webp",
+        "caption": "An Allied M4 Sherman tank of the 8th Armoured Brigade advancing through Kevelaer, Germany on March 4, 1945.",
+        "year": "1945",
+        "source": "Wikimedia Commons (IWM / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Sherman_tank_of_8th_Armoured_Brigade_in_Kevelaer,_Germany,_4_March_1945._B15145.jpg"
+      }
+    },
+    {
+      "id": "churchill-mk7-crocodile",
+      "title": "Churchill Mk VII Crocodile",
+      "subtitle": "WWII British Heavy Infantry & Flamethrower Tank",
+      "category": "Armor & Vehicles",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/churchill-mk7-crocodile-side-profile.webp",
+          "alt": "Right-side three-quarter view of British Churchill Mk VII Crocodile tank next to an M4A1 Sherman",
+          "caption": "Churchill Mk VII Crocodile (T251611/H) showing its wrap-around multi-bogie tracks and long hull beside the M4A1 Sherman."
+        },
+        {
+          "src": "photos/churchill-mk7-crocodile-front-right.webp",
+          "alt": "Close front-right view of Churchill Mk VII Crocodile highlighting bow flamethrower projector and heavy glacis armor",
+          "caption": "Front-right angle highlighting the hull-mounted flamethrower nozzle replacing the bow machine gun and slab-sided 75mm turret."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew",
+          "value": "5"
+        },
+        {
+          "label": "Engine",
+          "value": "Bedford twin-six 22.2-liter petrol engine (350 hp)"
+        },
+        {
+          "label": "Front Armor",
+          "value": "Up to 152 mm (6 inches) — thicker than a Tiger I"
+        },
+        {
+          "label": "Main Armament",
+          "value": "Ordnance QF 75mm gun + coaxial Besa MG"
+        },
+        {
+          "label": "Flame Weapon",
+          "value": "Hull-mounted Crocodile flamethrower (120+ yard range)"
+        },
+        {
+          "label": "Origin",
+          "value": "United Kingdom"
+        }
+      ],
+      "story": "One of Major-General Percy Hobart's ingenious 'Funnies' built for the 79th Armoured Division on D-Day and beyond, the Churchill Mk VII Crocodile married six inches of frontal armor with a terrifying pressurized flamethrower fed from a towed armored trailer carrying 400 gallons of thickened fuel and compressed nitrogen. Retaining its full 75mm turret cannon, the Crocodile could clear concrete bunkers and fortified hedgerows that stopped ordinary tanks cold—often prompting immediate surrender after a single unlit 'wet' warning squirt of raw fuel.",
+      "funFacts": [
+        "The Crocodile could fire a blazing jet of pressurized fuel over 120 yards—even bouncing liquid flame around bunker corners.",
+        "With 152 mm of frontal armor, the Churchill Mk VII actually boasted thicker front hull plating than the feared German Tiger I.",
+        "Because the fuel trailer could be jettisoned from inside the tank if hit or emptied, the Crocodile immediately reverted to a standard 75mm gun tank."
+      ],
+      "archival": {
+        "src": "archival/churchill-crocodile-1944.webp",
+        "caption": "A British Churchill Crocodile unleashing a massive jet of flame during European operations, August 1944.",
+        "year": "1944",
+        "source": "Wikimedia Commons (IWM / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamethrowers_in_Action,_August_1944_TR2313.jpg"
+      }
+    },
+    {
+      "id": "soviet-t34-85-tank",
+      "title": "Soviet T-34/85 Medium Tank",
+      "subtitle": "WWII Red Army Medium Tank in Winter Whitewash Camouflage",
+      "category": "Armor & Vehicles",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/t34-85-tank-winter-whitewash-profile.webp",
+          "alt": "Right-side profile of winter-whitewashed Soviet T-34/85 tank with red Cyrillic turret slogan",
+          "caption": "T-34/85 finished in winter whitewash with the red Cyrillic slogan 'За ГЕНЕРАЛА БАГРАМЯНА' ('For General Bagramyan') and dual rear fuel drums."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew",
+          "value": "5 (upgraded 3-man turret)"
+        },
+        {
+          "label": "Engine",
+          "value": "V-2-34 12-cylinder aluminum diesel (500 hp)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "~34 mph on roads"
+        },
+        {
+          "label": "Armor",
+          "value": "45–90 mm steeply sloped armor"
+        },
+        {
+          "label": "Armament",
+          "value": "85mm ZiS-S-53 main gun + 2 × 7.62mm DT MGs"
+        },
+        {
+          "label": "Origin",
+          "value": "Soviet Union"
+        }
+      ],
+      "story": "Combining sloped armor, wide snow-gripping tracks, and a punchy diesel engine, the Soviet T-34 revolutionized tank design in 1941. When German Tiger and Panther tanks began outgunning early 76mm T-34s in 1943, Soviet engineers introduced the T-34/85 in early 1944 with a larger three-man cast turret housing a hard-hitting 85mm gun. FHCAM's operational T-34/85 wears winter whitewash paint and the patriotic turret dedication 'For General Bagramyan,' honoring the renowned Red Army front commander Ivan Bagramyan.",
+      "funFacts": [
+        "Adding a third turret crewman freed the tank commander from loading the gun, dramatically improving situational awareness and firing speed.",
+        "Its V-2 aluminum-block diesel engine was less prone to catastrophic fires than gasoline engines and spawned tank diesels still used decades later.",
+        "FHCAM maintains its T-34/85 in running condition for live Tankfest Northwest armor demonstrations."
+      ],
+      "archival": {
+        "src": "archival/t34-85-tank-1952.webp",
+        "caption": "A T-34/85 medium tank (No. 215) in field service during the Korean War era, 1952.",
+        "year": "1952",
+        "source": "Wikimedia Commons (Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:215%E8%99%9FT-34%E5%9D%A6%E5%85%8B.jpg"
+      }
+    },
+    {
+      "id": "ford-m8-greyhound",
+      "title": "Ford M8 Greyhound Armored Car",
+      "subtitle": "WWII 6×6 Wheeled Reconnaissance & Scout Car",
+      "category": "Armor & Vehicles",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/ford-m8-greyhound-front-left.webp",
+          "alt": "Front-left three-quarter view of Ford M8 Greyhound armored car in 2nd Armored Division markings",
+          "caption": "Ford M8 Greyhound ('Colorado', 2nd Armored Division, 82nd Reconnaissance Bn) parked in front of a vintage French Dubonnet wall mural."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Weight",
+          "value": "Under 9 tons"
+        },
+        {
+          "label": "Drivetrain",
+          "value": "6×6 all-wheel drive"
+        },
+        {
+          "label": "Max Speed",
+          "value": "~55 mph"
+        },
+        {
+          "label": "Armor",
+          "value": "Up to 0.75 inches thick"
+        },
+        {
+          "label": "Armament",
+          "value": "37mm M6 cannon + .30-cal coaxial MG"
+        },
+        {
+          "label": "Origin",
+          "value": "United States (Ford Motor Company)"
+        }
+      ],
+      "story": "Originally conceived as a fast wheeled tank destroyer, the nimble six-wheel-drive Ford M8 Greyhound quickly found its true calling as the premier U.S. and British reconnaissance car of World War II. Quiet, reliable, and capable of 55 mph on roads, over 8,500 Greyhounds scouted ahead of armored columns across Europe and the Pacific. This example carries the markings of Troop C, 82nd Armored Reconnaissance Battalion, 2nd Armored Division ('Hell on Wheels'), complete with stowed field gear and 'COLORADO' stenciled on its hull.",
+      "funFacts": [
+        "Because the M8's thin floor armor made crews vulnerable to land mines, GI scouts routinely lined the interior floor with sandbags for extra protection.",
+        "The nickname 'Greyhound' was coined by British forces, who praised the Ford-built armored car's speed and dependability.",
+        "Sold as surplus worldwide after WWII, upgraded M8 Greyhounds remained in active military service in parts of Latin America for decades."
+      ]
+    },
+    {
+      "id": "m55-self-propelled-howitzer",
+      "title": "M55 8-Inch Self-Propelled Howitzer (\"Eve of Destruction\")",
+      "subtitle": "Cold War & Vietnam Heavy Tracked Artillery (Built in Renton, WA)",
+      "category": "Armor & Vehicles",
+      "era": "1955",
+      "photos": [
+        {
+          "src": "photos/m55-self-propelled-howitzer-front-left.webp",
+          "alt": "Low-angle front-left view of USMC M55 8-inch Self-Propelled Howitzer Eve of Destruction",
+          "caption": "U.S. Marine Corps M55 8-inch self-propelled howitzer 'Eve of Destruction' (USMC 233244) towering over the armor gallery."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew",
+          "value": "6 on vehicle"
+        },
+        {
+          "label": "Weight",
+          "value": "49 tons"
+        },
+        {
+          "label": "Engine",
+          "value": "Continental AV-1790-5B/-7B 12-cyl gas (810 hp)"
+        },
+        {
+          "label": "Max Speed / Range",
+          "value": "35 mph / 150 miles (road)"
+        },
+        {
+          "label": "Armament",
+          "value": "M47 8-inch howitzer (200 lb HE or atomic shell) + .50-cal M2HB"
+        },
+        {
+          "label": "Manufacturer",
+          "value": "Pacific Car & Foundry (PACCAR), Renton, Washington"
+        }
+      ],
+      "story": "The largest U.S. self-propelled howitzer in service during the 1950s, the massive 49-ton M55 was built right down the road in Renton, Washington by Pacific Car & Foundry (PACCAR) using reversed M46/M47/M48 tank automotive components—placing the engine and drive sprockets in front of a cavernous armored turret. A heavy rear spade dug into the earth to absorb the recoil of its 200-pound 8-inch shells, aided by a mechanical rammer. Even after the U.S. Army retired the M55, U.S. Marine artillery units fired them extensively in Vietnam.",
+      "funFacts": [
+        "The M55's driver actually sat inside the left side of the turret on a special rotating seat so he could keep facing forward and steering even when the turret traversed!",
+        "Its M47 8-inch howitzer was capable of firing not only 200-pound conventional high-explosive rounds, but also tactical nuclear artillery shells (W33).",
+        "Pacific Car & Foundry (today's PACCAR, maker of Kenworth and Peterbilt trucks) built the M55 in Renton, WA—less than 40 miles from FHCAM."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/m55-self-propelled-howitzer-plaque.webp",
+          "alt": "Original museum info board for the M55 8-inch Self-Propelled Howitzer",
+          "caption": "FHCAM exhibit plaque for the M55 8-inch Self-Propelled Howitzer."
+        }
+      ]
+    },
+    {
+      "id": "m48a1-patton-cutaway",
+      "title": "M48A1 Patton Medium Tank (Full-Length Cutaway)",
+      "subtitle": "Cold War Tank Sliced Lengthwise to Reveal Every System",
+      "category": "Armor & Vehicles",
+      "era": "1955",
+      "photos": [
+        {
+          "src": "photos/m48a1-patton-cutaway-full-hull.webp",
+          "alt": "Full longitudinal cross-section of M48A1 Patton cutaway showing 90mm gun breech, AV-1790 engine, and crew stations",
+          "caption": "Longitudinal cutaway exposing the 90mm M41 main gun, loader and driver stations, AN/GRC-3 radio, and massive Continental AV-1790-7C V-12 engine."
+        },
+        {
+          "src": "photos/m48a1-patton-cutaway-turret-crew.webp",
+          "alt": "Opposite sliced half of M48A1 Patton showing gunner and commander seats, traverse gear, and reserve ammunition",
+          "caption": "The matching cutaway half showing the turret basket, commander and gunner optics, traverse gear, and reserve 90mm ammunition tubes."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew",
+          "value": "4 (commander, gunner, loader, driver)"
+        },
+        {
+          "label": "Engine",
+          "value": "Continental AV-1790-7C 12-cyl air-cooled gasoline"
+        },
+        {
+          "label": "Transmission",
+          "value": "Allison CD-850 cross-drive"
+        },
+        {
+          "label": "Main Armament",
+          "value": "90mm M41 rifled tank gun"
+        },
+        {
+          "label": "Provenance",
+          "value": "U.S.-built; ex-Jordanian Army (gifted via Royal Tank Museum, Jordan)"
+        }
+      ],
+      "story": "One of the most extraordinary educational exhibits in any armor museum, this genuine U.S.-built M48A1 Patton medium tank has been precision-sliced straight down its centerline with crimson-painted cut edges and bright white interior cavities—letting visitors step right inside the mechanical anatomy of a Cold War battle tank. Originally supplied to Jordan in the mid-1960s and later gifted through Jordan's Royal Tank Museum, every component from the cast elliptical hull and driver's periscope to the 90mm gun breech and Continental V-12 engine is labeled in full operational layout.",
+      "funFacts": [
+        "Every single major subassembly—including the torsion-bar hull floor, 90mm breech, ammunition ready racks, and 12-cylinder engine block—is cleanly sectioned.",
+        "The museum's playful callout on the 90mm main gun barrel notes that outside combat, crews sat on it, draped tarps over it for field showers, or hung laundry to dry.",
+        "The M48 Patton's smoothly rounded 'boat-shaped' cast hull was specifically engineered to deflect incoming armor-piercing shells."
+      ]
+    },
+    {
+      "id": "m1a1-abrams-turret-trainer",
+      "title": "General Dynamics M1A1 Abrams Turret Trainer",
+      "subtitle": "Modern Main Battle Tank 120mm Maintenance & Crew Trainer",
+      "category": "Armor & Vehicles",
+      "era": "1985",
+      "photos": [
+        {
+          "src": "photos/m1a1-abrams-turret-trainer-front.webp",
+          "alt": "Head-on front view of General Dynamics M1A1 Abrams turret trainer and 120mm smoothbore cannon",
+          "caption": "M1A1 Abrams turret trainer in NATO 3-tone woodland camouflage mounted on a steel cradle that reveals its open turret basket below."
+        },
+        {
+          "src": "photos/m1a1-abrams-turret-trainer-profile.webp",
+          "alt": "Left-side profile of the M1A1 Abrams turret trainer with the desert-tan M48A1 Patton behind",
+          "caption": "Side profile showcasing the 120mm L44 M256 smoothbore gun, composite turret profile, and intact M48A1 Patton behind it."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew (Full Tank)",
+          "value": "4 (3 in turret: commander, gunner, loader)"
+        },
+        {
+          "label": "Full Tank Weight",
+          "value": "67.6 tons"
+        },
+        {
+          "label": "Engine (Full Tank)",
+          "value": "Honeywell AGT1500C gas turbine (1,500 hp)"
+        },
+        {
+          "label": "Max Speed / Range",
+          "value": "45 mph / 300 miles (road)"
+        },
+        {
+          "label": "Armament",
+          "value": "120mm L44 M256 smoothbore cannon, .50-cal M2HB, 2 × 7.62mm M240 MGs"
+        },
+        {
+          "label": "Origin",
+          "value": "United States"
+        }
+      ],
+      "story": "Developed during the Cold War to defeat numerically superior Soviet armor in Europe, the turbine-powered M1 Abrams proved its devastating mobility, fire control, and composite armor in the Arabian Desert during Operation Desert Storm. This M1A1 turret trainer originally taught U.S. Army turret mechanics how to service the complex hydraulics, electronics, and stabilization systems shared by the commander, gunner, and loader. Obtained by the Military Vehicle Technology Foundation in 2005 (which fitted its 120mm cannon during restoration), the trainer arrived at FHCAM in 2014.",
+      "funFacts": [
+        "The M1 Abrams's Honeywell AGT1500 gas turbine engine is multi-fuel capable—designed primarily for JP-8 jet fuel, it can also run on diesel or gasoline.",
+        "Standing beside the open steel training frame lets you view the entire under-floor turret basket normally sealed deep inside the 67-ton hull.",
+        "The Abrams's rear turret bustle stores 120mm rounds behind armored blast doors with roof blowout panels designed to vent explosions safely away from the crew."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/m1a1-abrams-turret-trainer-plaque.webp",
+          "alt": "Original museum info board for the General Dynamics M1A1 Abrams Turret Trainer",
+          "caption": "FHCAM exhibit plaque for the M1A1 Abrams Turret Trainer."
+        }
+      ]
+    },
+    {
+      "id": "lcvp-higgins-boat",
+      "title": "Landing Craft, Vehicle, Personnel (LCVP \"Higgins Boat\")",
+      "subtitle": "WWII Amphibious Invasion Craft That Changed the War",
+      "category": "Armor & Vehicles",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/lcvp-higgins-boat-lowered-ramp.webp",
+          "alt": "Straight-on view looking up the lowered bow ramp into the LCVP Higgins Boat troop bay",
+          "caption": "LCVP 'Higgins Boat' with its steel bow ramp lowered—offering a stark glimpse of the view Allied troops faced on invasion beaches."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Length / Width",
+          "value": "36 ft 3 in / 10 ft 10 in"
+        },
+        {
+          "label": "Draft",
+          "value": "2 ft 2 in (bow), 3 ft (stern)"
+        },
+        {
+          "label": "Engine",
+          "value": "Gray Marine 6-71 6-cylinder diesel (225 hp)"
+        },
+        {
+          "label": "Speed",
+          "value": "10.6 mph"
+        },
+        {
+          "label": "Capacity",
+          "value": "Crew of 4 + 36 troops or 8,100 lb cargo (e.g., a jeep)"
+        },
+        {
+          "label": "Origin",
+          "value": "United States (Higgins Industries, New Orleans)"
+        }
+      ],
+      "story": "Born in the Louisiana bayous where boatbuilder Andrew Jackson Higgins engineered tough, shallow-draft plywood workboats for oil drillers, trappers, and loggers, the LCVP ('Higgins boat') solved one of WWII's toughest military problems: landing troops and jeeps directly onto open beaches without needing captured ports. More than 12,500 LCVPs were built across seven plants and participated in virtually every Allied amphibious assault from Normandy to Iwo Jima and Okinawa.",
+      "funFacts": [
+        "General Dwight D. Eisenhower later declared: 'If Higgins had not designed and built those LCVPs, we never could have landed over an open beach. The whole strategy would have been different.'",
+        "Before convincing the U.S. Marine Corps in 1938, Higgins's shallow-draft swamp boats were rumored to be favorites of Prohibition-era rum-runners.",
+        "Only the front drop ramp and a narrow band around the cockpit had thin steel armor—the rest of the hull was built primarily of sturdy marine plywood."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/lcvp-higgins-boat-plaque.webp",
+          "alt": "Original museum info board for the LCVP Higgins Boat",
+          "caption": "FHCAM exhibit plaque for the Landing Craft, Vehicle, Personnel (LCVP)."
+        }
+      ],
+      "archival": {
+        "src": "archival/lcvp-higgins-boat-1944.webp",
+        "caption": "'Into the Jaws of Death' — U.S. Army 1st Infantry Division troops wade ashore from a Coast Guard-manned LCVP at Omaha Beach on D-Day, June 6, 1944.",
+        "year": "1944",
+        "source": "Wikimedia Commons (U.S. Coast Guard / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1944_NormandyLST.jpg"
+      }
+    },
+    {
+      "id": "harley-davidson-wla-navy",
+      "title": "Harley-Davidson WLA (U.S. Navy)",
+      "subtitle": "WWII Military Dispatch, Escort & Patrol Motorcycle",
+      "category": "Armor & Vehicles",
+      "era": "1942",
+      "photos": [
+        {
+          "src": "photos/fg1d-corsair-hangar-showcase.webp",
+          "alt": "Gray U.S. Navy Harley-Davidson WLA motorcycle (USN 603758) parked in front of the FG-1D Corsair",
+          "caption": "U.S. Navy Harley-Davidson WLA (USN 603758) finished in battleship gray with leather saddlebags, rifle scabbard, crash bar, and high windscreen."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "Air-cooled 45 cu-in (739 cc) 4-stroke V-twin (23 hp)"
+        },
+        {
+          "label": "Weight",
+          "value": "549 lbs"
+        },
+        {
+          "label": "Max Speed / Range",
+          "value": "65 mph / 120 miles"
+        },
+        {
+          "label": "Dimensions",
+          "value": "7 ft 4 in long × 3 ft 2 in wide"
+        },
+        {
+          "label": "Production",
+          "value": "70,000+ WLAs built (plus spares for 30,000 more)"
+        },
+        {
+          "label": "Origin",
+          "value": "United States (Milwaukee, WI)"
+        }
+      ],
+      "story": "Adapted from Harley-Davidson's 1937 civilian 45-cubic-inch Model WL ('A' for Army), the rugged WLA served everywhere as a courier, convoy escort, scout, and military police motorcycle—fording 16 inches of water and tackling muddy or rocky terrain with ease. After Pearl Harbor, Harley's Milwaukee factory produced over 70,000 WLAs for U.S., British, Canadian, and Soviet forces. FHCAM's U.S. Navy version (USN 603758) features a crash bar, blackout taillights, leather saddlebags, rifle scabbard, and high protective windscreen.",
+      "funFacts": [
+        "Nicknamed 'The Liberator' across liberated Europe, thousands of surplus WLAs returned home to launch post-war American motorcycle and chopper culture.",
+        "Under Lend-Lease, the Soviet Union alone received roughly 30,000 Harley-Davidson WLAs—nearly half of wartime production.",
+        "Its side-valve 'flathead' V-twin ran reliably on low-octane military gasoline and could be serviced with basic hand tools in the field."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/harley-davidson-wla-plaque.webp",
+          "alt": "Original museum info board for the Harley-Davidson WLA",
+          "caption": "FHCAM exhibit plaque for the U.S. Navy Harley-Davidson WLA."
+        }
+      ]
+    },
+    {
+      "id": "mittelwerk-v2-rocket",
+      "title": "Mittelwerk GmbH V-2 Rocket (A-4)",
+      "subtitle": "World's First Long-Range Ballistic Missile & First Object in Space",
+      "category": "Missiles & Ordnance",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/v2-rocket-full-height-banner.webp",
+          "alt": "Full-height upright view of the 46-foot German V-2 rocket cutaway beneath the 1942 V-2 Rocket banner",
+          "caption": "Standing nearly 46 feet tall in its launch ring, FHCAM's camouflaged V-2 features a full-length cutaway revealing its internal tanks and plumbing."
+        },
+        {
+          "src": "photos/v2-rocket-full-height-with-scale.webp",
+          "alt": "Upright V-2 rocket with a museum visitor standing at its base ring for scale",
+          "caption": "A visitor standing beside the base ring conveys the sheer towering scale of the 27,000-pound ballistic missile."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Height / Fin Span",
+          "value": "45 ft 11 in tall / 11 ft 10 in diameter"
+        },
+        {
+          "label": "Launch Weight",
+          "value": "27,374 lbs"
+        },
+        {
+          "label": "Propulsion",
+          "value": "Liquid-fueled rocket (ethyl alcohol & liquid oxygen; 34 tons thrust)"
+        },
+        {
+          "label": "Max Speed / Altitude",
+          "value": "3,400 mph / 50–60 miles (edge of space)"
+        },
+        {
+          "label": "Range / Warhead",
+          "value": "180–220 miles / ~2,200 lb high-explosive warhead"
+        },
+        {
+          "label": "Origin",
+          "value": "Germany"
+        }
+      ],
+      "story": "Engineered by Wernher von Braun's team, the supersonic V-2 (Aggregat 4) became the first human-made object to cross the boundary of space—and a terrifying late-war terror weapon launched against London, Antwerp, and other Allied cities with no audible warning prior to impact. FHCAM's V-2 was restored using authentic interior components recovered in the 1990s from the subterranean Mittelwerk tunnel complex near Nordhausen, where thousands of forced laborers from the Mittelbau-Dora concentration camp perished assembling the missiles. Captured rockets and scientists later shaped both American and Soviet space programs through Apollo.",
+      "funFacts": [
+        "Only about 4 percent of launched V-2 rockets actually landed within their intended 3-by-4-mile target zone.",
+        "Because the V-2 plunged at more than three times the speed of sound, victims only heard its sonic boom and roar after the warhead exploded.",
+        "More forced laborers died building the V-2 inside the underground Mittelwerk tunnels than people were killed by the missiles in combat."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/v2-rocket-plaque.webp",
+          "alt": "Original museum info board for the Mittelwerk GmbH V-2 Rocket",
+          "caption": "FHCAM exhibit plaque for the Mittelwerk GmbH V-2 Rocket."
+        }
+      ]
+    },
+    {
+      "id": "fi103-v1-and-reichenberg",
+      "title": "Fieseler Fi 103 V-1 & Fi 103R Reichenberg",
+      "subtitle": "WWII Cruise Missile ('Buzz Bomb') & Piloted Variant",
+      "category": "Missiles & Ordnance",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/fi103r-reichenberg-and-v1-side-view.webp",
+          "alt": "Wide side view of Fieseler Fi 103R Reichenberg piloted flying bomb with unmanned V-1 behind it",
+          "caption": "Piloted Fieseler Fi 103R Reichenberg in foreground (showing its small cockpit ahead of the pulsejet tube) with an unmanned Fi 103 V-1 immediately behind."
+        },
+        {
+          "src": "photos/fi103r-reichenberg-cockpit-and-pulsejet.webp",
+          "alt": "Front-left close-up of the Fi 103R Reichenberg glazed cockpit canopy and dorsal Argus pulsejet engine",
+          "caption": "Close-up of the Reichenberg's cramped glazed cockpit directly beneath the dorsal Argus Schmidt AS 109-014 pulsejet."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "Argus Schmidt AS 109-014 pulsejet"
+        },
+        {
+          "label": "Max Speed",
+          "value": "415 mph (V-1) / 497 mph (Reichenberg)"
+        },
+        {
+          "label": "Range",
+          "value": "125–130 miles (V-1) / 205 miles (Reichenberg)"
+        },
+        {
+          "label": "Warhead",
+          "value": "1,870–1,874 lb high-explosive warhead"
+        },
+        {
+          "label": "Provenance",
+          "value": "Recovered from Nordhausen Mittelwerk caves; acquired 2001"
+        },
+        {
+          "label": "Origin",
+          "value": "Germany"
+        }
+      ],
+      "story": "The Fieseler Fi 103 V-1 ('Buzz Bomb' or 'Doodlebug') was the world's first operational cruise missile—using a simple roaring pulsejet and a nose-propeller distance counter that pitched the missile into a silent dive over London. Beside it rests the extraordinarily rare Fi 103R Reichenberg, a desperate late-war piloted variant intended for air-launch so a pilot could steer the bomb near a high-value target and bail out at the last second (though survival odds were grim). Both missiles were discovered half a century after the war inside sealed Nordhausen Mittelwerk tunnels demolished by Soviet troops in 1948, joining FHCAM in 2001.",
+      "funFacts": [
+        "Roughly 35,000 V-1s were fabricated and ~10,000 fired at England, of which 2,419 reached London—a ~20% hit rate as RAF fighters and proximity-fused AA guns intercepted thousands.",
+        "After several fatal Reichenberg test-landing crashes, famed German test pilot Hanna Reitsch volunteered to fly one and diagnosed its dangerously high stall speed.",
+        "All Reichenberg piloted bombs were air-launched from carrier aircraft; Germany surrendered before they ever flew in combat."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/fi103-v1-reichenberg-plaque.webp",
+          "alt": "Original museum info board for the Fieseler Fi 103 V-1 and Fi 103R Reichenberg",
+          "caption": "FHCAM dual exhibit plaque for the Fi 103 V-1 and Fi 103R Reichenberg."
+        }
+      ],
+      "archival": {
+        "src": "archival/fi103-v1-1944.webp",
+        "caption": "A Fieseler Fi 103 V-1 flying bomb slung beneath the wing of a Luftwaffe Heinkel He 111 H-22 air-launch carrier aircraft, August 1944.",
+        "year": "1944",
+        "source": "Wikimedia Commons (Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fieseler_Fi103_debajo_de_un_Heinkel_111.jpg"
+      }
+    },
+    {
+      "id": "scud-a-r11m-8u218-tel",
+      "title": "Soviet R-11M with 8U218 TEL (SS-1b Scud-A)",
+      "subtitle": "Cold War Tracked Tactical Ballistic Missile Launcher",
+      "category": "Missiles & Ordnance",
+      "era": "1958",
+      "photos": [
+        {
+          "src": "photos/scud-a-8u218-tel-side-view.webp",
+          "alt": "Right-side three-quarter view of Soviet 8U218 tracked Scud-A launcher with elevated R-11M missile",
+          "caption": "Tracked 8U218 Transporter-Erector-Launcher (adapted from the ISU-152K heavy assault gun chassis) with its R-11M missile raised in the cradle."
+        },
+        {
+          "src": "photos/scud-a-8u218-tel-wide-view.webp",
+          "alt": "Wider view of the Soviet Scud-A launcher with T-55A and T-34/85 tanks behind",
+          "caption": "Wider hangar view showing the Scud-A launcher towering beside the museum's Soviet Cold War and WWII armor."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew",
+          "value": "6"
+        },
+        {
+          "label": "Weight / Length",
+          "value": "41.9 tons / 41 ft long"
+        },
+        {
+          "label": "Chassis Engine",
+          "value": "V-2 IS 12-cylinder diesel (520 hp; 23 mph max)"
+        },
+        {
+          "label": "Missile",
+          "value": "1 × R-11M liquid-fueled tactical ballistic missile"
+        },
+        {
+          "label": "Range",
+          "value": "150 km (nuclear, up to 50 kt) / 270 km (conventional)"
+        },
+        {
+          "label": "Origin",
+          "value": "Soviet Union"
+        }
+      ],
+      "story": "Tracing its rocket lineage back to WWII's German V-2, the NATO-designated SS-1b Scud-A entered Soviet service on April 1, 1958 as a mobile tactical nuclear and conventional strike weapon. Initial rocket design was led by future Soviet space chief Sergei Korolev (OKB-1), with tactical nuclear adaptation by Viktor Makeyev. To keep pace with armored divisions across rough terrain, Leningrad's Kirov plant converted the heavy ISU-152K assault-gun chassis into the tracked 8U218 Transporter-Erector-Launcher seen here.",
+      "funFacts": [
+        "Very few families of ballistic missiles have ever been fired in combat—the German V-2 and its Soviet-designed Scud descendants are among them.",
+        "Sergei Korolev, who led the initial R-11 rocket design, went on to launch Sputnik 1 and Yuri Gagarin into space.",
+        "The Scud-A's circular error probable (CEP) was roughly 4 kilometers—inaccurate for conventional strikes, but devastating with a 50-kiloton nuclear warhead."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/scud-a-8u218-tel-plaque.webp",
+          "alt": "Original museum info board for the R-11M with 8U218 TEL (SS-1b Scud-A)",
+          "caption": "FHCAM exhibit plaque for the R-11M / 8U218 Scud-A system."
+        }
+      ]
+    },
+    {
+      "id": "little-boy-and-fat-man-atomic-bombs",
+      "title": "\"Little Boy\" & \"Fat Man\" Atomic Bombs",
+      "subtitle": "WWII Gun-Type Uranium & Implosion Plutonium Weapons (Casings)",
+      "category": "Missiles & Ordnance",
+      "era": "1945",
+      "photos": [
+        {
+          "src": "photos/little-boy-and-fat-man-atomic-bombs.webp",
+          "alt": "Full-scale Little Boy and Fat Man atomic bomb casings side by side inside the Atomic Age gallery",
+          "caption": "Full-scale casings of 'Little Boy' (dark matte foreground) and 'Fat Man' (yellow behind) inside FHCAM's 'Why War' Atomic Age gallery."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Little Boy (Hiroshima)",
+          "value": "Gun-type uranium fission; 10 ft × 2 ft 4 in; 9,700 lbs"
+        },
+        {
+          "label": "Little Boy Yield",
+          "value": "~15 kilotons (30 million sticks of TNT)"
+        },
+        {
+          "label": "Fat Man (Nagasaki)",
+          "value": "Implosion plutonium fission; 10 ft 8 in × 5 ft; 10,300 lbs"
+        },
+        {
+          "label": "Fat Man Yield",
+          "value": "~21 kilotons (42 million sticks of TNT)"
+        },
+        {
+          "label": "Dates Deployed",
+          "value": "August 6 & August 9, 1945"
+        }
+      ],
+      "story": "Displayed side by side in FHCAM's sobering Atomic Age gallery, 'Little Boy' and 'Fat Man' illustrate the two radically different Manhattan Project fission paths pursued simultaneously after 1942. Little Boy—dropped on Hiroshima on August 6, 1945—used a gun-type barrel to fire one subcritical mass of enriched uranium into another. Fat Man—dropped on Nagasaki three days later—used a precisely timed sphere of conventional explosives to crush a softball-sized plutonium core down to the size of a tennis ball, proving the more efficient design that shaped post-war nuclear weapons.",
+      "funFacts": [
+        "Little Boy's gun-type design was considered so mechanically certain that it was never full-scale tested prior to Hiroshima; the Trinity test in July 1945 tested Fat Man's implosion mechanism instead.",
+        "An earlier plutonium gun-type weapon nicknamed 'Thin Man' had to be abandoned because reactor-bred plutonium reacted too fast for a gun barrel.",
+        "The two bombings caused an estimated 140,000 deaths in Hiroshima and 80,000 in Nagasaki, fundamentally altering warfare and geopolitics forever."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/little-boy-fat-man-comparison-plaque.webp",
+          "alt": "Original museum comparison plaque Two Ways to Split the Atom for Little Boy and Fat Man",
+          "caption": "FHCAM 'Two Ways to Split the Atom' comparison placard."
+        }
+      ]
+    },
+    {
+      "id": "b53-thermonuclear-bomb",
+      "title": "B53 Thermonuclear Bomb (Training Unit)",
+      "subtitle": "America's Highest-Yield Cold War Gravity Nuclear Bomb",
+      "category": "Missiles & Ordnance",
+      "era": "1962",
+      "photos": [
+        {
+          "src": "photos/b53-thermonuclear-bomb-profile.webp",
+          "alt": "Side profile of the massive silver B53 thermonuclear bomb training casing on its wheeled transport dolly",
+          "caption": "Silver B53 training casing ('TRAINING ONLY')—over 12 feet long and weighing nearly four and a half tons—on loan from the National Museum of Nuclear Science & History."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Type",
+          "value": "Fission/Fusion Thermonuclear Gravity Bomb"
+        },
+        {
+          "label": "Dimensions",
+          "value": "12 ft 4 in long × 50 in diameter"
+        },
+        {
+          "label": "Weight",
+          "value": "8,850 lbs (nearly 4.5 tons)"
+        },
+        {
+          "label": "Design Yield",
+          "value": "9-megaton class (W53 warhead)"
+        },
+        {
+          "label": "Carriers",
+          "value": "Boeing B-52 Stratofortress & Convair B-58 Hustler"
+        },
+        {
+          "label": "Service Life",
+          "value": "1962–2010 (retired as oldest & highest-yield U.S. bomb)"
+        }
+      ],
+      "story": "Nearly the size of a minivan and weighing 8,850 pounds, the 9-megaton B53 was America's largest and highest-yield conventionally dropped Cold War nuclear bomb—developed starting in 1955 specifically to destroy deeply buried underground command bunkers. Roughly 340 were built beginning in 1962 for B-52 and B-58 bombers (with its W53 warhead also topping Titan II ICBMs), equipped with massive parachutes for laydown delivery so the bomber could escape the blast. The final B53 was retired and disassembled in 2010.",
+      "funFacts": [
+        "At 9 megatons, a single B53 packed roughly 600 times the explosive power of the Hiroshima atomic bomb.",
+        "Five giant drag parachutes allowed the B53 to survive a laydown drop onto the ground, delaying detonation while the B-52 raced to safety.",
+        "When the last B53 was finally dismantled at Pantex in 2011, engineers had to consult retired technicians because original 1960s tooling and procedures predated digital records."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/b53-thermonuclear-bomb-plaque.webp",
+          "alt": "Closer view of the B53 Atomic Bomb exhibit placard and training casing",
+          "caption": "FHCAM exhibit plaque beside the B53 training unit."
+        }
+      ]
+    },
+    {
+      "id": "b57-tactical-nuclear-bomb",
+      "title": "B57 Tactical Nuclear Bomb",
+      "subtitle": "Cold War Lightweight Thermonuclear Battlefield Weapon",
+      "category": "Missiles & Ordnance",
+      "era": "1963",
+      "photos": [
+        {
+          "src": "photos/b57-tactical-nuclear-bomb-view.webp",
+          "alt": "High-angle portrait view of the streamlined white and red B57 tactical nuclear bomb in mirrored gallery",
+          "caption": "Streamlined 500-pound B57 tactical nuclear bomb (Ser. No. 03098) displayed beneath the gallery question 'SAFER NOW THAN EVER BEFORE?'"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Type",
+          "value": "Fusion/Fission Thermonuclear Tactical Bomb"
+        },
+        {
+          "label": "Length / Diameter",
+          "value": "9 ft 10 in / 14.75 inches"
+        },
+        {
+          "label": "Weight",
+          "value": "500 lbs (95% lighter than Fat Man)"
+        },
+        {
+          "label": "Explosive Power",
+          "value": "Equivalent to ~40 million sticks of TNT (~20 kt)"
+        },
+        {
+          "label": "Loan Source",
+          "value": "National Museum of Nuclear Science & History"
+        },
+        {
+          "label": "Origin",
+          "value": "United States"
+        }
+      ],
+      "story": "Standing in stark contrast to the massive 10,300-pound WWII Fat Man casing nearby, the sleek, pencil-thin B57 demonstrates how rapidly Cold War miniaturization transformed nuclear weapons. Weighing just 500 pounds—95% less than Fat Man—the B57 packed nearly identical destructive yield inside a streamlined body small enough to be carried externally by supersonic fighter-bombers, carrier attack jets, or maritime patrol aircraft as a nuclear depth bomb.",
+      "funFacts": [
+        "Despite weighing only 500 pounds (about one-twentieth the mass of Fat Man), the B57 delivered comparable ~20-kiloton explosive force.",
+        "FHCAM's display notes that global nuclear stockpiles surged from 2,636 warheads in 1955 to a Cold War peak of 69,368 in 1986.",
+        "Its slender 14.75-inch diameter allowed tactical jets to carry it at supersonic speeds on standard underwing pylons."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/b57-tactical-nuclear-bomb-plaque.webp",
+          "alt": "Original museum info board Going Thermonuclear for the B57 Tactical Nuclear Bomb",
+          "caption": "FHCAM 'Going Thermonuclear' and 'Safer Now?' placard in front of the B57."
+        }
+      ]
+    },
+    {
+      "id": "us-navy-mark-14-torpedo",
+      "title": "U.S. Navy Mark 14 Torpedo",
+      "subtitle": "WWII Submarine-Launched Steam-Turbine Torpedo",
+      "category": "Missiles & Ordnance",
+      "era": "1943",
+      "photos": [
+        {
+          "src": "photos/mark-14-torpedo-full-length.webp",
+          "alt": "Full-length side view of the 20.5-foot U.S. Navy Mark 14 torpedo with copper warhead nosecone",
+          "caption": "U.S. Navy Mark 14 submarine torpedo (20.5 ft long) displaying its copper warhead nose and glossy black air-flask body."
+        },
+        {
+          "src": "photos/mark-14-torpedo-tail-propellers.webp",
+          "alt": "Close-up of the Mark 14 torpedo cruciform tail fins and twin contra-rotating four-blade propellers",
+          "caption": "Close-up of the tapered tailcone, control fins, and twin contra-rotating propellers that neutralized torque underwater."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Length / Diameter",
+          "value": "20 ft 6 in / 21 inches"
+        },
+        {
+          "label": "Weight",
+          "value": "3,209 lbs"
+        },
+        {
+          "label": "Propulsion / Speed",
+          "value": "Steam turbine (>50 mph / ~46 knots)"
+        },
+        {
+          "label": "Guidance",
+          "value": "Gyroscope"
+        },
+        {
+          "label": "Warhead / Exploder",
+          "value": "643 lbs Torpex; contact or magnetic exploder"
+        },
+        {
+          "label": "Origin",
+          "value": "United States (including Keyport, WA)"
+        }
+      ],
+      "story": "America's standard WWII submarine weapon—built in factories including nearby Keyport, Washington—the Mark 14 torpedo burned fuel, water, and compressed air to drive a steam turbine at over 50 mph. Early in the Pacific War it became infamous for a 20-month scandal of chronic failures: running too deep, detonating prematurely, striking hulls without exploding, or even circling back toward the firing submarine. Once stubborn submarine skippers proved and fixed the defects, upgraded Mark 14s devastated Japanese maritime logistics, sinking roughly 4,000,000 tons of shipping and remaining in Navy service into the late 1970s.",
+      "funFacts": [
+        "Because Depression-era budget cuts barred live explosive tests, the Mark 14 went to war with three simultaneous design flaws that took 20 months of combat complaints to fix.",
+        "Several U.S. submarines—including USS Tang and USS Tullibee—were tragically sunk by their own circular-running torpedoes.",
+        "Updated Mark 14s stayed in active U.S. Navy submarine inventories for nearly 50 years, from 1931 until the late 1970s."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/mark-14-torpedo-plaque.webp",
+          "alt": "Original museum info board for the U.S. Navy Mark 14 Torpedo",
+          "caption": "FHCAM exhibit plaque for the Mark 14 Torpedo."
+        }
+      ]
+    },
+    {
+      "id": "us-navy-16-inch-ap-projectile",
+      "title": "U.S. Navy 16-Inch Armor Piercing Projectile",
+      "subtitle": "2,700-Pound Iowa-Class Battleship Super-Heavy Shell",
+      "category": "Missiles & Ordnance",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/us-navy-16-inch-ap-projectile-full.webp",
+          "alt": "Full-height vertical photo of the 6-foot-tall U.S. Navy 16-inch armor-piercing battleship shell",
+          "caption": "Six-foot-tall, 2,700-pound 16-inch Mark 10 practice shell (identical in size and weight to the Mark 8 AP combat shell) in USS Missouri red-dye markings."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Length / Diameter",
+          "value": "72 inches (6 ft) / 16 inches"
+        },
+        {
+          "label": "Weight",
+          "value": "2,700 lbs (as heavy as a Honda Civic)"
+        },
+        {
+          "label": "Propellant / Bursting Charge",
+          "value": "~660 lbs powder / 40.9 lbs Explosive D"
+        },
+        {
+          "label": "Muzzle Velocity",
+          "value": "Up to 2,500 ft/sec"
+        },
+        {
+          "label": "Max Range",
+          "value": "42,345 yards (~24 miles)"
+        },
+        {
+          "label": "Platform",
+          "value": "16\"/50 Mark 7 Naval Gun (Iowa-class battleships)"
+        }
+      ],
+      "story": "Standing a full six feet tall and weighing as much as a compact car, this 2,700-pound 'super-heavy' projectile was fired by the triple 16-inch/50-caliber Mark 7 turrets of America's Iowa-class battleships (Iowa, New Jersey, Missouri, and Wisconsin). Hurled by 660 pounds of silk-bagged propellant up to 24 miles, a combat Mark 8 AP shell struck at supersonic speed (>1,500 ft/s) to punch through 65 feet of reinforced concrete or over 20 inches of face-hardened armor. Every painted band carried vital meaning: black body (armor piercing), yellow nose (Explosive D), white stripe (tracer), and red stripe (3 lbs of red splash dye—the color assigned to USS Missouri).",
+      "funFacts": [
+        "Each U.S. battleship used a distinct colored splash-dye bag inside its shells—USS Missouri used red dye—so spotters could tell whose salvos hit the water in multi-ship battles.",
+        "This specific inert Mark 10 drill shell matches the exact 2,700-pound weight and 6-foot height of a live Mark 8 combat round so gun crews could train realistically.",
+        "Iowa-class 16-inch guns stayed in combat use all the way through the 1991 Gulf War—nearly half a century after WWII."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/us-navy-16-inch-ap-projectile-plaque.webp",
+          "alt": "Original museum info board for the 16-Inch Armor Piercing Projectile",
+          "caption": "FHCAM exhibit plaque decoding the shell's color bands and ballistics."
+        }
+      ],
+      "archival": {
+        "src": "archival/uss-iowa-16-inch-broadside-1984.webp",
+        "caption": "USS Iowa (BB-61) firing a full nine-gun starboard broadside from its 16-inch/50-caliber Mark 7 main battery, August 15, 1984.",
+        "year": "1984",
+        "source": "Wikimedia Commons (U.S. Navy / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BB61_USS_Iowa_BB61_broadside_USN.jpg"
+      }
+    },
+    {
+      "id": "rolls-royce-merlin-mk25-cutaway",
+      "title": "Rolls-Royce Merlin Mk 25 V-12 Engine (Cutaway)",
+      "subtitle": "WWII Liquid-Cooled V-12 Aircraft Powerplant",
+      "category": "Engines & Systems",
+      "era": "1943",
+      "photos": [
+        {
+          "src": "photos/rolls-royce-merlin-mk25-cutaway.webp",
+          "alt": "Sectioned cutaway of a Rolls-Royce Merlin Mk 25 V-12 aircraft engine beside the P-51D Mustang",
+          "caption": "Color-coded cutaway of a Rolls-Royce Merlin Mk 25 V-12 engine exposing pistons, camshafts, reduction gearing, and supercharger."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Configuration",
+          "value": "12-cylinder liquid-cooled V-12"
+        },
+        {
+          "label": "Takeoff / Military Power",
+          "value": "1,620 hp / 1,640 hp at 3,000 rpm"
+        },
+        {
+          "label": "Dry Weight",
+          "value": "1,450 lbs"
+        },
+        {
+          "label": "Dimensions",
+          "value": "5 ft 10.6 in L × 29.85 in W × 29.13 in H"
+        },
+        {
+          "label": "Notable Aircraft",
+          "value": "Spitfire, Hurricane, Mosquito, Lancaster, P-51 Mustang"
+        },
+        {
+          "label": "Origin",
+          "value": "United Kingdom"
+        }
+      ],
+      "story": "Developed in 1936, the sleek liquid-cooled Rolls-Royce Merlin powered the Spitfire and Hurricane through the Battle of Britain and lifted the Avro Lancaster and de Havilland Mosquito over Europe. Licensed to Detroit's Packard Motor Car Company—which built over 55,000 V-1650 Merlins—the engine famously transformed the North American P-51 Mustang into the war's ultimate high-altitude escort fighter. This sectioned Mk 25 variant originally powered de Havilland Mosquito fighter-bombers and night fighters.",
+      "funFacts": [
+        "The Merlin is named after the small falcon (bird of prey), not King Arthur's wizard—continuing Rolls-Royce's tradition of Eagle, Hawk, Falcon, and Buzzard aero engines.",
+        "Packard engineers had to redraw British Whitworth blueprints into American tolerances to mass-produce over 55,000 Merlins on Detroit assembly lines.",
+        "Its main combat Achilles' heel was its liquid cooling system: a single bullet piercing a coolant line could force a pilot to bail out within minutes."
+      ]
+    },
+    {
+      "id": "pratt-whitney-r2800-double-wasp",
+      "title": "Pratt & Whitney R-2800-79 \"Double Wasp\" Radial Engine",
+      "subtitle": "WWII 18-Cylinder Air-Cooled Radial Cutaway (Ford-Built)",
+      "category": "Engines & Systems",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/pratt-whitney-r2800-double-wasp-cutaway.webp",
+          "alt": "Sectioned cutaway of a Pratt & Whitney R-2800-79 Double Wasp 18-cylinder radial engine",
+          "caption": "Sectioned 18-cylinder twin-row Pratt & Whitney R-2800-79 Double Wasp radial revealing crankshafts, articulated connecting rods, and planetary reduction gears."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Configuration",
+          "value": "18-cylinder twin-row air-cooled radial (2,800 cu in)"
+        },
+        {
+          "label": "Takeoff / Military Rating",
+          "value": "2,000 hp at 2,700 rpm"
+        },
+        {
+          "label": "Dry Weight",
+          "value": "2,355 lbs"
+        },
+        {
+          "label": "Dimensions",
+          "value": "4 ft 4.5 in diameter × 78.27 in long"
+        },
+        {
+          "label": "Total Produced",
+          "value": "125,000+ (Pratt & Whitney + auto-maker licensees)"
+        },
+        {
+          "label": "Origin",
+          "value": "United States (this -79 built by Ford Motor Co.)"
+        }
+      ],
+      "story": "Achieving near-mythical status among U.S. Army and Navy pilots for shrugging off flak and gunfire that would doom liquid-cooled engines, the 18-cylinder Pratt & Whitney R-2800 'Double Wasp' powered America's premier WWII radial fighters—the P-47 Thunderbolt, F6F Hellcat, and F4U Corsair—plus the B-26 Marauder and A-26 Invader. Wartime demand was so vast that Ford, Chevrolet, Nash, Buick, and Continental built Double Wasps under license. This Ford-built -79 'B-series' cutaway originally powered Douglas A-26 bombers.",
+      "funFacts": [
+        "On October 1, 1940, an early R-2800 powered the prototype XF4U-1 Corsair to become the first single-engine U.S. fighter to surpass 400 mph in level flight.",
+        "Later water-injected and turbocharged R-2800 variants achieved the engineering milestone of more than 1 horsepower per cubic inch of displacement.",
+        "With no vulnerable liquid radiator to puncture, R-2800s famously flew pilots home even with entire cylinders blown away by flak."
+      ]
+    },
+    {
+      "id": "b17e-tail-gun-turret",
+      "title": "Boeing B-17E Flying Fortress Tail Gun (\"Stinger\")",
+      "subtitle": "WWII Heavy Bomber Rear Defensive Station",
+      "category": "Engines & Systems",
+      "era": "1941",
+      "photos": [
+        {
+          "src": "photos/b17e-tail-gun-turret-side.webp",
+          "alt": "Side profile of the Boeing B-17E Flying Fortress aluminum tail gun turret section on a display stand",
+          "caption": "Original Seattle-engineered B-17E 'tail stinger' turret showing the riveted tail cone, observation cupola, and twin .50-caliber barrels."
+        },
+        {
+          "src": "photos/b17e-tail-gun-interior-station.webp",
+          "alt": "Interior rear view inside the cramped B-17E tail gun station showing leather bicycle seat, knee pads, and ammo boxes",
+          "caption": "Looking straight into the cramped gunner's bay: padded knee rests, bicycle-style leather saddle, and twin ammo cans stenciled 'LOAD POINTS OUTBOARD.'"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Armament",
+          "value": "2 × .50-caliber Browning M2 machine guns"
+        },
+        {
+          "label": "Rate of Fire",
+          "value": "~850 rounds per minute"
+        },
+        {
+          "label": "Ammunition",
+          "value": "1,000 rounds total"
+        },
+        {
+          "label": "Designer",
+          "value": "Boeing Airplane Company (Seattle, WA)"
+        },
+        {
+          "label": "Origin",
+          "value": "United States"
+        }
+      ],
+      "story": "Added to the Boeing B-17E Flying Fortress in 1941 after early British combat revealed a deadly blind spot directly behind the bomber, the manually swung 'tail stinger' armed the extreme tail cone with twin .50-caliber Brownings aimed through a ring-and-bead sight. Because there was zero room for a conventional seat in the narrow tail tip, Boeing engineers gave the gunner padded knee rests and a small bicycle-style leather saddle while his head poked into a glazed upper cupola.",
+      "funFacts": [
+        "The tail gunner position was second only to the waist gunners in casualty danger—isolated, freezing, and cramped with no room to wear a parachute.",
+        "Tail guns remained a fixture on American heavy bombers all the way through the Boeing B-52 Stratofortress in Vietnam before air-to-air missiles rendered them obsolete.",
+        "This turret's interior sheet metal still bears original wartime '24S-T ALCLAD' aluminum alloy factory stencils."
+      ]
+    },
+    {
+      "id": "b17e-sperry-ball-turret",
+      "title": "Boeing B-17E Flying Fortress Sperry Ball Turret",
+      "subtitle": "WWII Ventral Belly Gun Turret for B-17 & B-24 Bombers",
+      "category": "Engines & Systems",
+      "era": "1942",
+      "photos": [
+        {
+          "src": "photos/b17e-sperry-ball-turret-exterior.webp",
+          "alt": "Three-quarter exterior view of the spherical Sperry ball turret suspended in a steel frame",
+          "caption": "Sperry ventral ball turret displaying its spherical aluminum shell, twin .50-caliber gun mounts, and olive-drab mounting ring."
+        },
+        {
+          "src": "photos/b17e-sperry-ball-turret-open-hatch.webp",
+          "alt": "Rear view of the Sperry ball turret with entry hatch hinged open and red factory stencils",
+          "caption": "Open access hatch showing the cramped fetal-position gunner sling and original 'B-17 GUNS UP' and 'B-24 ELEVATE TURRET' operational stencils."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Armament",
+          "value": "2 × .50-caliber Browning M2 machine guns"
+        },
+        {
+          "label": "Rate of Fire",
+          "value": "~850 rounds per minute"
+        },
+        {
+          "label": "Ammunition",
+          "value": "1,000 rounds total (fed via overhead chutes)"
+        },
+        {
+          "label": "Manufacturer",
+          "value": "Sperry Corporation (New York)"
+        },
+        {
+          "label": "Origin",
+          "value": "United States"
+        }
+      ],
+      "story": "Designed by New York's Sperry Corporation to defend the vulnerable belly of B-17 Flying Fortresses and B-24 Liberators, the electrically powered ball turret was almost always assigned to the smallest member of the crew. Curled in a semi-fetal crouch inside the 4-foot sphere with no space for a standard parachute, the gunner rotated and elevated the ball using twin joysticks while working his intercom and computing gunsight with foot pedals. To climb in or out during flight, the guns had to be pointed straight down so the rear hatch aligned inside the fuselage.",
+      "funFacts": [
+        "Despite looking like the most terrifying seat on a bomber, WWII combat studies revealed ball-turret gunners actually suffered lower injury rates than other crew positions thanks to their compact armored silhouette.",
+        "Original stenciling inside the open hatch specifies 'USE MODIFIED B-8 BACK TYPE CHUTE'—though most gunners still had to stow their chutes up inside the fuselage.",
+        "By the final B-17G model, Flying Fortresses bristled with 13 Browning .50-caliber machine guns—up from just five on early prototypes."
+      ]
+    },
+    {
+      "id": "atomic-age-documents-einstein-enola-gay",
+      "title": "Dawn of the Atomic Age: Einstein's Letter & Enola Gay Log",
+      "subtitle": "Historic 1939 Warning Letter & 1945 Hiroshima In-Flight Log",
+      "category": "Artifacts & Models",
+      "era": "1939–1945",
+      "photos": [
+        {
+          "src": "photos/enola-gay-log-mushroom-cloud-sketch.webp",
+          "alt": "Captain Robert A. Lewis's original pencil sketch of the Hiroshima mushroom cloud drawn aboard the Enola Gay",
+          "caption": "Enola Gay co-pilot Capt. Robert A. Lewis's in-flight pencil sketch of the Hiroshima plume ('40,000 Ft Plus, Various Colors, 09:30, 8/6/45')."
+        },
+        {
+          "src": "photos/einstein-roosevelt-letter-1939.webp",
+          "alt": "Two-page August 2, 1939 letter signed by Albert Einstein warning President Roosevelt of uranium chain reactions",
+          "caption": "Albert Einstein's August 2, 1939 letter to President Franklin D. Roosevelt warning that uranium chain reactions could create 'extremely powerful bombs.'"
+        },
+        {
+          "src": "photos/enola-gay-log-cover-and-crew-roster.webp",
+          "alt": "Title page and crew roster of Capt. Robert A. Lewis's Enola Gay flight log dated August 6, 1945",
+          "caption": "Title page and complete crew/specialists roster for B-29 #44-27292 'Enola Gay' (Radio Code Dimples '12')."
+        },
+        {
+          "src": "photos/enola-gay-log-page-6-bomb-run.webp",
+          "alt": "Page 6 of the Enola Gay flight log describing the four-minute Hiroshima bomb run and shock waves",
+          "caption": "Page 6: Lewis's real-time 'blow by blow description of the bomb run,' noting the blinding flash, two slaps on the plane, and 50,000-foot cloud."
+        },
+        {
+          "src": "photos/enola-gay-log-page-7-aftermath.webp",
+          "alt": "Page 7 of the Enola Gay flight log containing the famous line My God what have we done",
+          "caption": "Page 7: Capt. Lewis's stunned reflection moments after the detonation—'My God what have we done. If I live a hundred years I'll never quite get these few minutes out of my mind.'"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Einstein Letter Date",
+          "value": "August 2, 1939 (Peconic, Long Island to President F.D. Roosevelt)"
+        },
+        {
+          "label": "Flight Log Author",
+          "value": "Capt. Robert A. Lewis, Co-Pilot, B-29 'Enola Gay' (#44-27292)"
+        },
+        {
+          "label": "Mission Date",
+          "value": "August 6, 1945 (509th Composite Group)"
+        },
+        {
+          "label": "Notable Excerpt",
+          "value": "'My God what have we done.' (Page 7)"
+        }
+      ],
+      "story": "Together, these two bookend documents frame the birth of the nuclear age. On August 2, 1939, Albert Einstein signed the famed letter drafted with Leó Szilárd alerting President Roosevelt that German uranium research could lead to 'extremely powerful bombs'—setting in motion the effort that became the Manhattan Project. Six years and four days later, Enola Gay co-pilot Capt. Robert A. Lewis kept an in-flight log at the last-minute request of New York Times science editor William Laurence, sketching the towering Hiroshima mushroom cloud on an A.A.F. navigation form and jotting down his haunting reaction: 'My God what have we done.'",
+      "funFacts": [
+        "Notice the faint pencil inscription 'Original not sent!' at the top left of Einstein's exhibited draft—a shorter version was signed alongside the main letter delivered to FDR.",
+        "Capt. Lewis wrote much of the Enola Gay log in near-complete cockpit darkness and actually ran out of fountain-pen ink halfway through the mission.",
+        "Lewis noted that both the bombardier (Maj. Tom Ferebee) and pilot forgot to put on their dark protective goggles before detonation and witnessed the blinding flash directly."
+      ]
+    },
+    {
+      "id": "night-witches-polikarpov-po2",
+      "title": "The Night Witches & Polikarpov Po-2",
+      "subtitle": "WWII All-Female Soviet 588th Night Bomber Regiment",
+      "category": "Artifacts & Models",
+      "era": "1942–1945",
+      "photos": [
+        {
+          "src": "photos/night-witches-polikarpov-po2-display.webp",
+          "alt": "The Night Witches exhibit panel directly in front of the museum's Polikarpov Po-2 biplane",
+          "caption": "FHCAM's 'Night Witches' exhibit panel honoring the all-female 588th Night Bomber Regiment, standing directly before the museum's olive-drab Polikarpov Po-2 biplane."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Unit",
+          "value": "588th Night Bomber Regiment (122nd Aviation Corps)"
+        },
+        {
+          "label": "Aircraft",
+          "value": "Polikarpov Po-2 (U-2) plywood-and-cloth biplane"
+        },
+        {
+          "label": "Founder",
+          "value": "Marina Raskova ('the Russian Amelia Earhart')"
+        },
+        {
+          "label": "Highest Honors",
+          "value": "23 Night Witches awarded Hero of the Soviet Union"
+        },
+        {
+          "label": "Origin",
+          "value": "Soviet Union"
+        }
+      ],
+      "story": "Founded by celebrated aviator Marina Raskova after Germany invaded the USSR, the all-female 588th Night Bomber Regiment flew flimsy plywood-and-canvas Polikarpov Po-2 crop-duster biplanes on relentless nocturnal harassment raids against German lines. Skimming treetops in the dark, pilots idled their engines and glided silently over targets before releasing their bombs—earning the terrified German nickname 'Nachthexen' ('Night Witches') for the broomstick-like whoosh of wind through their wing struts.",
+      "funFacts": [
+        "Because the lightweight Po-2 could barely carry its crew and six small bombs, Night Witches crews flew without parachutes until late in the war.",
+        "Individual pilots flew staggering sortie totals—Hero of the Soviet Union recipients Rufina Gasheva and Natalya Meklin completed 848 and 980 night combat missions, respectively.",
+        "The Po-2's stall speed was slower than the minimum cruising speed of German Messerschmitt fighters, making the humble biplane maddeningly hard for Luftwaffe aces to shoot down."
+      ]
+    },
+    {
+      "id": "battle-of-the-bulge-relics",
+      "title": "Relics from the Battle of the Bulge",
+      "subtitle": "Bastogne & Basse-Bodeux Signs, 327th GIR Pennant & Panther Track",
+      "category": "Artifacts & Models",
+      "era": "1944–1945",
+      "photos": [
+        {
+          "src": "photos/battle-of-the-bulge-relics-case.webp",
+          "alt": "Display case containing original Bastogne and Basse-Bodeux Belgian road signs, 327th GIR pennant, and German Panther tank track",
+          "caption": "Original Belgian village signs from Bastogne and Basse-Bodeux displayed alongside a 327th Glider Infantry Regiment (101st Airborne) pennant and a German Panther track link."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Campaign",
+          "value": "Battle of the Bulge (Ardennes, Dec 1944 – Jan 1945)"
+        },
+        {
+          "label": "Key Relics",
+          "value": "Bastogne town sign, Basse-Bodeux sign, 327th GIR pennant, Panther track"
+        },
+        {
+          "label": "Units Represented",
+          "value": "101st Airborne (327th GIR) & 82nd Airborne (505th PIR)"
+        },
+        {
+          "label": "Provenance",
+          "value": "FHCAM Collection"
+        }
+      ],
+      "story": "Positioned right beside the M26 Pershing street diorama, this display case preserves tangible artifacts from the largest and bloodiest single battle fought by U.S. forces in World War II. Inside rest original Belgian road signs from surrounded Bastogne and nearby Basse-Bodeux (where the 505th Parachute Infantry Regiment fought in December 1944), a swallowtail pennant of the 327th Glider Infantry Regiment (101st Airborne), and a massive steel track link from a German Panther tank.",
+      "funFacts": [
+        "During the siege of Bastogne, soldiers of the 327th Glider Infantry Regiment held perimeter lines while outnumbered as much as 15 to 1.",
+        "Approximately 400 German Panther tanks participated in the Ardennes offensive—each rolling on heavy interlocking steel track links like the relic shown here.",
+        "When German officers demanded Bastogne's surrender on December 22, 1944, acting 101st Airborne commander Brig. Gen. Anthony McAuliffe sent his famous one-word reply: 'NUTS!'"
+      ]
+    },
+    {
+      "id": "wwii-british-espionage-home-front-relics",
+      "title": "WWII British Espionage & Home Front Relics",
+      "subtitle": "Explosive Rat Dummy, Pigeon Parachute, Scramble Bell & Gas Rattle",
+      "category": "Artifacts & Models",
+      "era": "1939–1945",
+      "photos": [
+        {
+          "src": "photos/wwii-british-explosive-rat-and-pigeon-parachute.webp",
+          "alt": "Display case with 1941 British Explosive Rat Dummy and WWII Carrier Pigeon Parachute harness",
+          "caption": "Ingenuity behind enemy lines: a 1941 SOE Explosive Rat Dummy (left) and a burlap-and-silk WWII Carrier Pigeon Parachute (right)."
+        },
+        {
+          "src": "photos/wwii-british-scramble-bell-and-gas-rattle.webp",
+          "alt": "Display case with shrapnel-damaged 1939 RAF Airfield Scramble Bell and 1945 British Gas Rattle",
+          "caption": "Air Ministry bronze Scramble Bell (A.M. 1939) notched by Battle of Britain shrapnel alongside a wooden 1945 poison-gas warning rattle."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Explosive Rat Dummy",
+          "value": "British SOE sabotage device (1941)"
+        },
+        {
+          "label": "Pigeon Parachute",
+          "value": "Air-dropped carrier pigeon container & silk canopy (1941)"
+        },
+        {
+          "label": "Scramble Bell",
+          "value": "Bronze Air Ministry bell (A.M. 1939), Battle of Britain shrapnel damage"
+        },
+        {
+          "label": "Gas Rattle",
+          "value": "Wooden civil-defense poison gas warning clacker (1945)"
+        }
+      ],
+      "story": "Two intimate artifact cases in FHCAM's 'Why War' gallery capture the strange, inventive reality of Britain's war effort. On the covert side, Britain's Special Operations Executive (SOE) created dead rats stuffed with plastic explosives intended to detonate when shoveled into German coal furnaces, and parachuted carrier pigeons behind enemy lines so resistance fighters could fly intelligence back across the Channel. Beside them sit an Air Ministry bronze scramble bell chipped by shrapnel during the Battle of Britain and a wooden gas rattle carried by wardens to warn of chemical attacks.",
+      "funFacts": [
+        "Even though German forces intercepted the first shipment of SOE explosive rats before they reached boiler rooms, the resulting German paranoia sparked a massive nationwide rat-hunt that disrupted factories anyway!",
+        "Over 16,000 British carrier pigeons were parachuted into occupied Europe during WWII—and 32 pigeons earned the Dickin Medal, the animal equivalent of the Victoria Cross.",
+        "The distinctive notch along the lower rim of the 1939 bronze RAF scramble bell is genuine Battle of Britain shrapnel damage."
+      ]
+    },
+    {
+      "id": "uss-hornet-cv8-doolittle-raid-model",
+      "title": "USS Hornet (CV-8) — Doolittle Raid Scale Model",
+      "subtitle": "1/96th Scale Model Configured for 8:20 AM, April 18, 1942",
+      "category": "Artifacts & Models",
+      "era": "1942",
+      "photos": [
+        {
+          "src": "photos/uss-hornet-cv8-doolittle-raid-model.webp",
+          "alt": "Port-quarter view of 1/96th scale USS Hornet CV-8 model with 16 B-25 bombers packed on the flight deck",
+          "caption": "1/96th scale model of USS Hornet (CV-8) crafted by Duane Dahm and Dale Dunham, frozen at 8:20 AM on April 18, 1942 as Lt. Col. Doolittle's lead B-25 prepares to launch."
+        },
+        {
+          "src": "photos/uss-hornet-cv8-flight-deck-b25s.webp",
+          "alt": "Elevated view along the USS Hornet flight deck showing tightly packed B-25 Mitchell bombers and launch line",
+          "caption": "Elevated flight-deck perspective showing how tightly 16 twin-engine Army B-25 bombers crowded the carrier's stern."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Scale / Builders",
+          "value": "1/96th scale by Duane Dahm & Dale Dunham (Spokane, WA)"
+        },
+        {
+          "label": "Moment Depicted",
+          "value": "8:20 AM, April 18, 1942 — Doolittle Raid launch"
+        },
+        {
+          "label": "Aircraft Embarked",
+          "value": "16 × USAAF North American B-25B Mitchell bombers"
+        },
+        {
+          "label": "Loss / Discovery",
+          "value": "Sunk Oct 26–27, 1942; wreck found Jan 2019 at 17,500+ ft"
+        }
+      ],
+      "story": "Built in extraordinary 1/96th scale by Spokane modelmakers Duane Dahm and Dale Dunham, this USS Hornet (CV-8) model captures the tense morning of April 18, 1942 at 8:20 AM—the exact moment Lt. Col. Jimmy Doolittle launched the first of 16 oversized Army B-25 Mitchell bombers from a pitching carrier deck for America's daring first air raid on Japan. After fighting at Midway, Hornet was fatally crippled at the Battle of the Santa Cruz Islands on October 26, 1942 (with 2,060 of her 2,200 crew saved). In January 2019, Paul Allen's research vessel R/V Petrel located her wreck more than 17,500 feet beneath the South Pacific.",
+      "funFacts": [
+        "Paul Allen—the founder of the Flying Heritage & Combat Armor Museum—also funded the deep-sea R/V Petrel expedition that discovered USS Hornet's wreck in January 2019.",
+        "Because the B-25s were too big to fit on Hornet's elevators, all 16 bombers stayed lashed to the open flight deck across the stormy Pacific, leaving Doolittle just 467 feet of runway.",
+        "Painted white stripes on the port bow edge helped B-25 pilots keep their left wingtips from clipping Hornet's island superstructure during takeoff."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/uss-hornet-cv8-model-plaque.webp",
+          "alt": "Original museum plaque inside the USS Hornet CV-8 display case",
+          "caption": "Descriptive plaque inside the USS Hornet model case."
+        }
+      ],
+      "archival": {
+        "src": "archival/uss-hornet-doolittle-raid-1942.webp",
+        "caption": "A USAAF B-25B Mitchell lifts off the pitching flight deck of USS Hornet (CV-8) bound for Tokyo during the Doolittle Raid, April 18, 1942.",
+        "year": "1942",
+        "source": "Wikimedia Commons (U.S. Navy / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Army_B-25_(Doolittle_Raid).jpg"
+      }
+    },
+    {
+      "id": "ijn-battleship-yamato-model",
+      "title": "Imperial Japanese Navy Battleship Yamato (Scale Model)",
+      "subtitle": "Heaviest & Most Powerfully Armed Battleship Ever Built",
+      "category": "Artifacts & Models",
+      "era": "1941–1945",
+      "photos": [
+        {
+          "src": "photos/ijn-battleship-yamato-scale-model.webp",
+          "alt": "Detailed glass-cased scale model of the Imperial Japanese Navy battleship Yamato showing triple 18.1-inch turrets",
+          "caption": "Large-scale museum model of IJN Yamato highlighting its towering pagoda bridge, three triple 18.1-inch main gun turrets, and stern floatplane catapult."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Full-Load Displacement",
+          "value": "~72,800 metric tons (heaviest battleship ever built)"
+        },
+        {
+          "label": "Length / Beam",
+          "value": "862 ft 10 in overall × 127 ft 7 in wide"
+        },
+        {
+          "label": "Main Battery",
+          "value": "9 × 46 cm (18.1-inch) Type 94 naval guns (3,200 lb shells)"
+        },
+        {
+          "label": "Propulsion / Speed",
+          "value": "150,000 shp steam turbines / 27 knots (~31 mph)"
+        },
+        {
+          "label": "Armor Protection",
+          "value": "Up to 410 mm belt / 650 mm turret faces"
+        },
+        {
+          "label": "Origin",
+          "value": "Japan"
+        }
+      ],
+      "story": "Lead ship of her class alongside sister ship Musashi, the Imperial Japanese Navy's Yamato was the heaviest, most heavily armored, and most powerfully gunned battleship ever constructed. Built in extreme secrecy to outmatch any U.S. battleship able to squeeze through the Panama Canal, her nine 18.1-inch guns hurled 3,200-pound shells up to 26 miles. Yet Yamato's career embodied the twilight of the dreadnought era: on April 7, 1945, during a one-way mission toward Okinawa (Operation Ten-Go), swarms of U.S. carrier aircraft sank the giant with at least 11 torpedoes and 6 bombs.",
+      "funFacts": [
+        "Each of Yamato's three rotating main gun turrets weighed roughly 2,510 metric tons—more than an entire WWII destroyer.",
+        "To conceal their true 46 cm (18.1-inch) bore from foreign intelligence, the Imperial Japanese Navy officially designated them '40 cm' guns.",
+        "When Yamato's forward magazine exploded as she capsized, the mushroom cloud rose nearly 4 miles high and was visible 100 miles away."
+      ],
+      "archival": {
+        "src": "archival/ijn-yamato-1941.webp",
+        "caption": "Imperial Japanese Navy battleship Yamato running full-power sea trials off Bungo Strait on October 20, 1941.",
+        "year": "1941",
+        "source": "Wikimedia Commons (Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Yamato_running_trials_off_Bungo_Strait,_20_October_1941.jpg"
+      }
+    }
+  ],
+  "atmosphere": [
+    {
+      "src": "photos/main-hangar-floor-panorama.webp",
+      "alt": "Sweeping panorama across the main hangar floor of the Flying Heritage and Combat Armor Museum",
+      "caption": "Sweeping view across the main hangar floor past the Nakajima Ki-43 Hayabusa toward the B-25J Mitchell, Fw 190 D-13, Soviet armor, and overhead timeline banners."
+    },
+    {
+      "src": "photos/hangar-timeline-banners-over-p38.webp",
+      "alt": "WWII technological timeline banners hanging from the bright white hangar trusses over the P-38J Lightning",
+      "caption": "Overhead WWII technology timeline banners ('1942 V-1 Buzz Bomb', '1944 Proximity Fuse', '1945 Atomic Bomb') suspended above the Lockheed P-38J Lightning."
+    },
+    {
+      "src": "photos/hangar-archival-photo-partition-wall.webp",
+      "alt": "Curving row of giant framed black-and-white WWII archival combat photographs inside the hangar",
+      "caption": "Freestanding gallery partition of oversized WWII archival airfield photographs depicting RAF Spitfires, Luftwaffe Ju 88s, and Bf 109s."
+    },
+    {
+      "src": "photos/why-war-propaganda-poster-gallery.webp",
+      "alt": "Why War gallery wall featuring framed wartime recruitment, propaganda, and anti-war posters",
+      "caption": "The 'Why War' exhibit hall displaying historic recruitment, propaganda, and anti-war posters spanning the Civil War through Vietnam."
+    }
+  ]
+}

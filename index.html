@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Places &amp; Pieces — Personal Field Log</title>
+  <meta name="description" content="A personal visual log of museums, landmarks, parks, cities, and the pieces that make them memorable.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">Places &amp; Pieces</span>
+      </a>
+      <div class="header-meta" id="header-stats" aria-live="polite"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="home-hero">
+      <div class="container">
+        <p class="eyebrow">Personal Field Log</p>
+        <h1 class="home-title">Places visited, objects examined, stories kept.</h1>
+        <p class="home-subtitle">
+          A curated archive of museums, parks, cities, and landmarks—paired with exhibit specs, photographed plaques, and historical context.
+        </p>
+
+        <div class="toolbar" role="search">
+          <label class="search-wrap" for="place-search">
+            <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.75"/>
+              <path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+            </svg>
+            <input
+              id="place-search"
+              type="search"
+              placeholder="Search places, cities, or categories..."
+              autocomplete="off"
+            >
+          </label>
+          <div class="filter-pills" id="category-filters" role="group" aria-label="Filter places by category"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="places-section">
+      <div class="container">
+        <div id="status-banner" class="status-banner hidden" role="status"></div>
+        <div id="places-grid" class="places-grid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Places &amp; Pieces &middot; Static personal archive</p>
+      <p class="footer-note">Photos compressed locally with GPS metadata stripped.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

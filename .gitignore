@@ -1,0 +1,25 @@
+# Raw uncompressed photos (never commit or push to GitHub)
+inbox/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS and editor metadata
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files and caches
+*.tmp
+*.temp
+*.bak
+.cache/

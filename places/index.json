@@ -1,0 +1,19 @@
+{
+  "places": [
+    {
+      "slug": "flying-heritage-and-combat-armor-museum",
+      "title": "Flying Heritage & Combat Armor Museum",
+      "location": "Everett, Washington",
+      "visitDate": "2026-12-31",
+      "categories": [
+        "Museums",
+        "Aviation",
+        "Military History"
+      ],
+      "summary": "An extraordinary hangar collection at Paine Field preserving rare, meticulously restored WWII and Cold War aircraft, operational combat armor, historic ordnance, and deeply moving artifacts of the Atomic Age.",
+      "coverImage": "places/flying-heritage-and-combat-armor-museum/photos/fg1d-corsair-hangar-showcase.webp",
+      "itemCount": 50,
+      "photoCount": 120
+    }
+  ]
+}
