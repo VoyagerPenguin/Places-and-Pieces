@@ -44,6 +44,21 @@
       "coverImage": "places/fort-worth-aviation-museum/photos/fa18a-blue-angels-hornet-3-port.webp",
       "itemCount": 9,
       "photoCount": 13
+    },
+    {
+      "slug": "oklahoma-national-guard-museum",
+      "title": "Oklahoma National Guard Museum",
+      "location": "Oklahoma City, Oklahoma",
+      "visitDate": "2024-12-21",
+      "categories": [
+        "Museums",
+        "Military History",
+        "Firearms"
+      ],
+      "summary": "Home to the storied 45th Infantry Division ('Thunderbirds') heritage, Thunderbird Park's outdoor armor and artillery displays, and the extraordinary Jordan B. Reaves firearms collection spanning Old West Colts, WWI trench guns, and Allied and Axis WWII small arms.",
+      "coverImage": "places/oklahoma-national-guard-museum/photos/m270-mlrs-rocket-launcher-park.webp",
+      "itemCount": 19,
+      "photoCount": 23
     }
   ]
 }

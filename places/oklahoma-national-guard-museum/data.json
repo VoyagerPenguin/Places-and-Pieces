@@ -1,0 +1,823 @@
+{
+  "slug": "oklahoma-national-guard-museum",
+  "title": "Oklahoma National Guard Museum",
+  "location": "Oklahoma City, Oklahoma",
+  "visitDate": "2024-12-21",
+  "visitDateDisplay": "December 21, 2024",
+  "categories": [
+    "Museums",
+    "Military History",
+    "Firearms"
+  ],
+  "summary": "Home to the storied 45th Infantry Division ('Thunderbirds') heritage, Thunderbird Park's outdoor armor and artillery displays, and the extraordinary Jordan B. Reaves firearms collection spanning Old West Colts, WWI trench guns, and Allied and Axis WWII small arms.",
+  "coverImage": "photos/m270-mlrs-rocket-launcher-park.webp",
+  "items": [
+    {
+      "id": "wwii-american-rifles-and-sidearms",
+      "title": "WWII American Infantry Rifles & Sidearms",
+      "subtitle": "Reaves Collection: M1 Garand, Rare M1941 Johnson, M1 Carbine & M1903A4 Sniper",
+      "category": "Firearms & Small Arms",
+      "era": "1936–1945",
+      "photos": [
+        {
+          "src": "photos/wwii-american-rifles-garand-johnson-carbine-case.webp",
+          "alt": "Display case of WWII American rifles and sidearms including M1 Garand, M1 Carbine, M1941 Johnson, Winchester M12 trench shotgun, and M1903A4 sniper rifle",
+          "caption": "From top to bottom: Smith-Corona M1903A3 Springfield, M1903A4 sniper rifle (M82 scope), Winchester Model 12 riot/trench shotgun, rare M1941 Johnson semi-auto rifle, M1 Carbine, M1 Garand with bayonet, Remington Rand M1911A1, and S&W .38 Victory revolver."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Primary Battle Rifle",
+          "value": "M1 Garand (.30-06, 8-round en-bloc clip, adopted 1936)"
+        },
+        {
+          "label": "Rare Highlight",
+          "value": "M1941 Johnson semi-auto rifle (.30-06, 10-round rotary mag; USMC Paramarines)"
+        },
+        {
+          "label": "Bolt & Sniper Rifles",
+          "value": "M1903A3 Springfield & M1903A4 Sniper (M82 2.5× scope, no front sight)"
+        },
+        {
+          "label": "Close-Quarters & Light",
+          "value": "Winchester Model 12 trench shotgun (M1917 bayonet) & .30 M1 Carbine"
+        },
+        {
+          "label": "Sidearms",
+          "value": "Remington Rand M1911A1 (.45 ACP) & S&W Victory Model (.38 Special)"
+        }
+      ],
+      "story": "Part of the museum's renowned Jordan B. Reaves American Military Weapons Collection, this case brings together the full spectrum of U.S. infantry rifles and sidearms of World War II. Anchored at the bottom by John C. Garand's revolutionary semi-automatic M1 Garand—the first standard-issue semi-auto battle rifle of any major army—the case also showcases the lightweight M1 Carbine, a Winchester Model 12 jungle/trench shotgun, an M1903A4 sniper rifle, and a remarkably rare M1941 Johnson rifle used by Marine Corps Paramarines.",
+      "funFacts": [
+        "General George S. Patton famously called the M1 Garand 'the greatest battle implement ever devised,' giving every American rifleman a massive semi-automatic firepower edge over bolt-action foes.",
+        "The M1941 Johnson rifle used a unique 10-round internal rotary magazine that could be topped off with loose rounds or Springfield stripper clips at any time—even with the bolt closed.",
+        "Because the M1903A4 sniper rifle was engineered exclusively for telescopic sights (M73B1/M82), Springfield omitted standard iron front sights from its barrel completely."
+      ],
+      "archival": {
+        "src": "archival/john-garand-m1-rifle-1944.webp",
+        "caption": "Inventor John C. Garand (left) demonstrating features of his M1 Garand rifle to senior U.S. Army Ordnance generals in 1944.",
+        "year": "1944",
+        "source": "Wikimedia Commons (U.S. Army / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:En-JohnGarandLarge.jpeg"
+      }
+    },
+    {
+      "id": "wwii-american-automatic-weapons",
+      "title": "WWII American Automatic Weapons",
+      "subtitle": "Thompson M1928A1 & M1A1, M3 Grease Gun, Reising, Rare UD M42 & M1919A6",
+      "category": "Firearms & Small Arms",
+      "era": "1941–1945",
+      "photos": [
+        {
+          "src": "photos/wwii-american-automatic-weapons-case.webp",
+          "alt": "Display case of WWII American automatic weapons featuring Thompson M1928A1 and M1A1, M3 Grease Gun, H&R Reising M50, UD M42, and Browning M1919A6",
+          "caption": "WWII U.S. automatic weapons: M3 'Grease Gun' and H&R Reising M50 (left), Thompson M1928A1, Thompson M1A1, and rare dual-magazine OSS United Defense UD M42 (right), above a belted Browning M1919A6 .30-caliber machine gun."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Thompsons",
+          "value": "M1928A1 ('Tommy Gun', vertical foregrip) & simplified wartime M1A1 (.45 ACP)"
+        },
+        {
+          "label": "Stamped Steel SMG",
+          "value": "M3 'Grease Gun' (.45 ACP, telescoping wire stock; replaced Thompson)"
+        },
+        {
+          "label": "USMC & OSS SMGs",
+          "value": "H&R Reising M50 (.45 ACP) & United Defense UD M42 (9mm, OSS resistance)"
+        },
+        {
+          "label": "Light Machine Gun",
+          "value": "Browning M1919A6 (.30-06, air-cooled with bipod & buttstock)"
+        }
+      ],
+      "story": "Tracing the wartime shift from expensive machined steel to rapid mass production, this case pairs the classic finned-barrel Thompson M1928A1 with the streamlined Thompson M1A1 and finally the sheet-metal M3 'Grease Gun'—designed to be stamped out cheaply by auto factories. Alongside them sit two fascinating rarities: the H&R Reising issued to early-war U.S. Marines on Guadalcanal and the United Defense UD M42, a 9mm submachine gun air-dropped by the OSS to Allied resistance fighters—resting above an air-cooled Browning M1919A6 light machine gun.",
+      "funFacts": [
+        "Look closely at the United Defense UD M42's magazine: two 20-round magazines were welded face-to-face so an OSS operative could instantly flip the twin pack over for a fast 40-round reload.",
+        "The M3 submachine gun earned its 'Grease Gun' nickname because its stamped-steel silhouette looked just like a mechanic's garage lubricant gun—and it cost roughly a tenth as much as an early Thompson to build.",
+        "The Browning M1919A6 bolted a shoulder stock, carrying handle, and bipod onto the standard tripod-mounted M1919A4 to give infantry squads a portable German MG 42 counterpart."
+      ]
+    },
+    {
+      "id": "wwii-allied-automatic-weapons",
+      "title": "WWII Allied Automatic Weapons (British & Soviet)",
+      "subtitle": "Lanchester Mk I, Sten Mk II, Bren Gun Mk I, PPSh-41, PPS-43 & Nagant M1895",
+      "category": "Firearms & Small Arms",
+      "era": "1940–1945",
+      "photos": [
+        {
+          "src": "photos/wwii-allied-automatic-weapons-bren-sten-ppsh.webp",
+          "alt": "Allied Automatic Weapons case displaying British Lanchester with sword bayonet, Sten Mk II, Bren Mk I LMG, Soviet PPSh-41, PPS-43, and Nagant revolver",
+          "caption": "Allied automatics: Royal Navy Lanchester Mk I fitted with a Pattern 1907 sword bayonet, skeletal British Sten Mk II, top-fed Bren Mk I .303 light machine gun, flanked by Soviet PPSh-41 (drum mag), PPS-43, and an M1895 Nagant revolver."
+        }
+      ],
+      "specs": [
+        {
+          "label": "British SMGs",
+          "value": "Lanchester Mk I 9mm (Royal Navy, Pattern 1907 bayonet) & Sten Mk II 9mm"
+        },
+        {
+          "label": "British Squad LMG",
+          "value": "Bren Gun Mk I (.303 British, 30-round top curved magazine)"
+        },
+        {
+          "label": "Soviet SMGs",
+          "value": "PPSh-41 (7.62×25mm, 71-rd drum) & stamped-steel PPS-43"
+        },
+        {
+          "label": "Soviet Sidearm",
+          "value": "Nagant M1895 7.62mm 7-shot gas-seal revolver (1895–WWII)"
+        }
+      ],
+      "story": "Side by side, these British and Soviet automatics highlight the brilliant pragmatism of Allied wartime engineering. After Dunkirk, Britain copied the German MP 28 into the finely crafted brass-and-wood Lanchester for the Royal Navy before pivoting to the ultra-cheap tubular Sten Mk II for commandos and partisans. Below them sits the beloved Czech-designed, British-built Bren Mk I light machine gun, flanked vertically by the Red Army's legendary PPSh-41 ('Papasha') and the rugged Leningrad-designed PPS-43.",
+      "funFacts": [
+        "The Bren Gun's name is a portmanteau of BRno (the Czechoslovak city where the ZB vz. 26 originated) and ENfield (the Royal Small Arms Factory in England that adapted it).",
+        "A Sten Mk II could be assembled in tiny British bicycle and toy workshops for around $10 apiece—and was air-dropped by the hundreds of thousands to resistance fighters across Europe.",
+        "The PPS-43 submachine gun was engineered and mass-produced inside besieged Leningrad during the winter of 1942–43 using simple stamped sheet metal."
+      ],
+      "archival": {
+        "src": "archival/british-bren-carrier-1944.webp",
+        "caption": "Infantry and Bren Gun Universal Carriers of the 8th Royal Scots pausing during the advance on Tilburg, Netherlands, October 27, 1944.",
+        "year": "1944",
+        "source": "Wikimedia Commons (IWM / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:8th_Royal_Scots_halted_27-10-1944.jpg"
+      }
+    },
+    {
+      "id": "wwii-german-automatic-weapons",
+      "title": "WWII German Automatic Weapons (StG 44, MP 40 & Rare SMGs)",
+      "subtitle": "Complete Evolution from 1918 Bergmann MP 18,I to the World's First Assault Rifle",
+      "category": "Firearms & Small Arms",
+      "era": "1918–1945",
+      "photos": [
+        {
+          "src": "photos/wwii-german-automatic-weapons-stg44-mp40-case.webp",
+          "alt": "Display case of German automatic weapons including MP 18 with snail drum, MP 28, EMP 35, MP 41, MP 40, StG 44 assault rifle, MP 717(r), and Mauser M712 Schnellfeuer",
+          "caption": "Top row: Bergmann MP 18,I (snail drum), MP 28/II, Erma EMP 35, and rare wooden-stock MP 41. Bottom: MP 40 with 3-cell leather mag pouch, StG 44 assault rifle, captured 9mm-converted Soviet PPSh (MP 717(r)), and Mauser M712 Schnellfeuer machine pistol with shoulder-stock holster."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Assault Rifle Pioneer",
+          "value": "StG 44 / MP 44 (7.92×33mm Kurz — world's first widely fielded assault rifle)"
+        },
+        {
+          "label": "Standard SMG",
+          "value": "MP 40 9mm (stamped steel & Bakelite, folding underfolder stock)"
+        },
+        {
+          "label": "Early & Rare SMGs",
+          "value": "Bergmann MP 18,I (snail drum), MP 28/II, Erma EMP 35 & rare MP 41"
+        },
+        {
+          "label": "Captured Conversion",
+          "value": "MP 717(r) — captured Soviet PPSh-41 rechambered by Germany to 9mm Luger"
+        },
+        {
+          "label": "Machine Pistol",
+          "value": "Mauser M712 Schnellfeuer (select-fire C96 with detachable mag & wooden stock)"
+        }
+      ],
+      "story": "Few museum cases anywhere trace the entire evolutionary tree of 20th-century automatic infantry weapons in a single glance like this one. Beginning in the upper left with the WWI Bergmann MP 18,I—the first practical submachine gun, fitted with its distinctive 32-round Trommelmagazin snail drum—the display moves through the interwar MP 28/II, Erma EMP 35, and scarce Hugo Schmeisser-designed wooden-stock MP 41, down to the iconic MP 40 and the game-changing StG 44 ('Sturmgewehr' — literally 'assault rifle').",
+      "funFacts": [
+        "Because Hitler initially opposed developing a new intermediate-caliber rifle, engineers disguised the StG 44 prototype as a 'submachine gun' (MP 43 / MP 44) until frontline troops begged for more—prompting Hitler to rename it the Sturmgewehr 44.",
+        "The museum's MP 717(r) at bottom center is a genuine wartime captured Soviet PPSh-41 that German armorers converted with a 9mm barrel and magazine adapter so it could fire standard MP 40 magazines.",
+        "The Mauser M712 Schnellfeuer ('rapid fire') at bottom right could empty its 20-round box magazine at roughly 900–1,000 rounds per minute while clipped to its hollow wooden holster-stock."
+      ]
+    },
+    {
+      "id": "wwi-trench-machine-guns",
+      "title": "WWI Machine Guns (\"The Dawn of Mass Death\")",
+      "subtitle": "German MG 08 Maxim, MG 08/15 Spandau, French Hotchkiss M1914 & British Lewis Gun",
+      "category": "Firearms & Small Arms",
+      "era": "1914–1918",
+      "photos": [
+        {
+          "src": "photos/wwi-machine-guns-maxim-hotchkiss-lewis.webp",
+          "alt": "Four WWI machine guns stacked over spent brass casings: German MG 08 Maxim, MG 08/15 Spandau, French M1914 Hotchkiss, and British Mark I Lewis Gun",
+          "caption": "Stacked above a bed of brass cartridge casings: German 7.92mm MG 08 Maxim (top), 7.92mm MG 08/15 Spandau, French 8mm Hotchkiss M1914 with brass feed strip, and British .303 Lewis Gun Mk I with top pan magazine."
+        }
+      ],
+      "specs": [
+        {
+          "label": "German Heavy MG",
+          "value": "MG 08 Maxim (7.92×57mm, water-cooled, fabric belt-fed)"
+        },
+        {
+          "label": "German Lightened MG",
+          "value": "MG 08/15 'Spandau' (7.92mm, wooden buttstock & pistol grip)"
+        },
+        {
+          "label": "French Heavy MG",
+          "value": "Hotchkiss M1914 (8mm Lebel, air-cooled brass radiator rings & 24-rd metal strips)"
+        },
+        {
+          "label": "British Light MG",
+          "value": "Lewis Gun Mk I (.303 British, 47-rd top pan drum & forced-air shroud)"
+        }
+      ],
+      "story": "Aptly titled 'The Dawn of Mass Death,' this dramatic crimson-backed display gathers the four iconic machine guns that turned World War I's Western Front into a devastating war of trenches. From Hiram Maxim's heavy water-cooled German MG 08 and its shoulder-fired MG 08/15 'Spandau' derivative to France's indestructible air-cooled brass-ringed Hotchkiss M1914 and Britain's portable drum-fed Lewis Gun, these weapons ended 19th-century infantry charges forever.",
+      "funFacts": [
+        "Look at the Lewis Gun's thick tubular barrel shroud: it was NOT a water jacket—it was a clever aluminum cooling radiator that used muzzle blast to suck cool air forward across internal fins.",
+        "Unlike cloth-belt-fed Maxims that swelled and jammed when soaked in muddy trenches, the French Hotchkiss M1914 fed from rigid 24-round brass strips that worked reliably in the worst mud.",
+        "Although invented by American Army Colonel Isaac Newton Lewis, the U.S. Ordnance Department initially rejected the Lewis Gun—so Britain and Belgium adopted it enthusiastically instead."
+      ],
+      "archival": {
+        "src": "archival/wwi-lewis-gun-1918.webp",
+        "caption": "An aircraft-mounted Lewis Machine Gun showing its distinctive top-mounted rotary pan magazine during World War I (1914–1918).",
+        "year": "1914–18",
+        "source": "Wikimedia Commons (U.S. Signal Corps / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aircraft_Lewis_Machine_Gun.jpg"
+      }
+    },
+    {
+      "id": "wwi-american-arms",
+      "title": "World War I American Infantry Arms",
+      "subtitle": "M1897 Trench Shotgun, M1903, M1917 Enfield, M1918 BAR & M1917 Revolvers",
+      "category": "Firearms & Small Arms",
+      "era": "1917–1918",
+      "photos": [
+        {
+          "src": "photos/wwi-american-arms-trench-gun-bar-enfield-case.webp",
+          "alt": "World War I American arms case with Winchester M1897 trench shotgun, M1903 Springfield, M1917 Enfield, Colt and S&W M1917 revolvers, M1911 pistol, trench knife, and M1918 BAR",
+          "caption": "Doughboy arsenal: Winchester M1897 12-gauge trench shotgun, M1903 Springfield, M1917 Enfield, Colt & S&W Model 1917 .45 revolvers, Springfield M1911, knuckle-duster M1917 trench knife, and John Browning's M1918 BAR."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Trench Shotgun",
+          "value": "Winchester M1897 12-gauge (perforated heat shield & M1917 bayonet)"
+        },
+        {
+          "label": "Service Rifles",
+          "value": "M1903 Springfield & M1917 'American Enfield' (.30-06)"
+        },
+        {
+          "label": "Squad Automatic",
+          "value": "Browning Automatic Rifle (BAR) Model 1918 (.30-06, 20-rd box mag)"
+        },
+        {
+          "label": "Handguns",
+          "value": "M1911 .45 ACP + Colt & S&W M1917 .45 ACP revolvers (half-moon clips)"
+        },
+        {
+          "label": "Trench Gear",
+          "value": "M1917 knuckle-duster trench knife, M1917 bolo knife, wire cutters & shovel"
+        }
+      ],
+      "story": "When the United States entered World War I in April 1917, its arsenals faced an acute shortage of rifles and pistols. As the exhibit plaque explains, American factories already tooling up for Britain's Pattern 14 rifle swiftly converted the design to .30-06 as the M1917 Enfield—ultimately equipping more doughboys in France than the M1903 Springfield. Meanwhile, Colt and Smith & Wesson adapted commercial revolvers to fire rimless .45 ACP pistol cartridges via clever 'half-moon' clips, while Winchester's M1897 trench shotgun and John Browning's M1918 BAR revolutionized close-quarters trench assault.",
+      "funFacts": [
+        "Because Winchester, Remington, and Eddystone already had machinery running for British rifles, roughly three out of four American infantrymen in France actually carried the M1917 Enfield rather than the famous M1903 Springfield.",
+        "The Winchester M1897 'Trench Sweeper' could be 'slam-fired' by holding down the trigger and rapidly pumping the forend—prompting Germany to issue a formal diplomatic protest in 1918!",
+        "The museum's display includes an original vintage cardboard box of '25 Shells, Shotgun, 12 Gauge, Brass, No. 00 Buckshot'—brass hulls were issued because wet paper shotgun shells swelled in muddy trenches."
+      ]
+    },
+    {
+      "id": "historic-colt-firearms-collection",
+      "title": "Historic Colt Firearms Collection (1873–WWII)",
+      "subtitle": "Peacemaker, Billy the Kid's 'Thunderer', Capt. Gates Swivel Rig & Buntline Special",
+      "category": "Firearms & Small Arms",
+      "era": "1873–1940s",
+      "photos": [
+        {
+          "src": "photos/historic-colt-revolvers-and-pistols-case.webp",
+          "alt": "Historic Colt firearms display case featuring Single Action Army Peacemaker, Bisley models, 1877 Thunderer, 1893 swivel pistol belt, Buntline Special with shoulder stock, and 1883 Lightning rifle",
+          "caption": "Centuries of Colt design: 1873 Single Action Army 'Peacemaker', Bisley target revolvers, 1877 'Thunderer', RCMP New Service, Capt. Gates's 1893 swivel holster rig, Buntline Special with wire stock, Model 1883 'Lightning' pump rifle, and Gen. Ross Routh's Model 1908."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Frontier Classics",
+          "value": "Colt 1873 Single Action Army 'Peacemaker' (.45) & 1877 'Thunderer' (.41)"
+        },
+        {
+          "label": "Target & Lawmen",
+          "value": "1894 Bisley target models, 1878 Double-Action & RCMP-marked New Service (.45)"
+        },
+        {
+          "label": "Rare Rig",
+          "value": "Capt. Louis S. Gates swivel holster belt (patented Jan 17, 1893)"
+        },
+        {
+          "label": "Long-Barreled & Rifle",
+          "value": "Buntline Special w/ detachable shoulder stock & Model 1883 'Lightning' (.44-40)"
+        },
+        {
+          "label": "Early Automatics",
+          "value": "Model 1902 Military (.38), Model 1903 (.32), M1911 (.45) & Gen. Officer's M1908"
+        }
+      ],
+      "story": "Spanning from the American frontier to mid-20th-century generals, this jewel-box Colt showcase traces Samuel Colt's company from iconic Western wheelguns to John Browning's pioneering semi-automatic pistols. Among the standouts are a nickel-plated 1873 Single Action Army 'Peacemaker,' a Colt 1877 'Thunderer' (the model favored by Billy the Kid), a Royal Canadian Mounted Police New Service revolver, a long-barreled Buntline Special paired with its detachable shoulder stock, and a rare Model 1883 'Lightning' slide-action rifle.",
+      "funFacts": [
+        "Look diagonally across the center: Capt. Louis S. Gates's 1893 patented swivel-post gun belt clipped a Single Action Army directly to the belt so a rider could pivot and fire from the hip without ever drawing it from a holster!",
+        "The small blued Colt Model 1908 .380 ACP automatic at bottom right is a U.S. General Officer's pistol originally issued to Oklahoma Guard commander General Ross Routh.",
+        "Colt's 1877 Double-Action revolvers earned frontier nicknames by caliber: the .38 was the 'Lightning' and the .41 shown here was the 'Thunderer.'"
+      ]
+    },
+    {
+      "id": "pocket-pistols-of-the-old-west",
+      "title": "Pocket Pistols of the Old West",
+      "subtitle": "Derringers, Pepperboxes, S&W Patent Evasions & Chicago 'Protector' Palm Pistol",
+      "category": "Firearms & Small Arms",
+      "era": "1850s–1890s",
+      "photos": [
+        {
+          "src": "photos/pocket-pistols-of-the-old-west-case.webp",
+          "alt": "Crimson display case of 19th-century Pocket Pistols of the Old West surrounded by vintage playing cards and poker chips",
+          "caption": "Pocket Pistols of the Old West: percussion and breechloading derringers, multi-barrel pepperboxes, Reid 'My Friend' knuckleduster, S&W patent-evasion revolvers, and the rotary Chicago 'Protector' palm pistol."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Percussion Derringers",
+          "value": "Henry Deringer pocket pistol & Colt Model 1849 Pocket Revolver"
+        },
+        {
+          "label": "Multi-Barrel & Curios",
+          "value": "Sharps 4-barrel pepperbox, Remington Double Derringer & Reid 'My Friend' knuckleduster"
+        },
+        {
+          "label": "Patent Evasions",
+          "value": "Plant cup-primer & Morgan front-loading revolvers (bypassing S&W's bored-through patent)"
+        },
+        {
+          "label": "Mechanical Marvel",
+          "value": "Chicago Palm Pistol ('The Protector', 7-shot radial .32 rimfire squeezer)"
+        }
+      ],
+      "story": "Framed by vintage playing cards and poker chips, this vivid red showcase captures the inventive boom in concealable 19th-century self-defense pistols carried by gamblers, travelers, gentlemen, and ladies across the American West. Every corner highlights clever mechanical workarounds—from Henry Deringer's original percussion pocket pistol (whose misspelled name birthed the word 'derringer') to four-barrel Sharps pepperboxes, brass-knuckle 'My Friend' pistols, and watch-sized radial palm squeezers.",
+      "funFacts": [
+        "Because Smith & Wesson held an airtight 1855–1869 patent on bored-through revolver cylinders (the Rollin White patent), rivals built bizarre 'patent-evasion' revolvers like the Plant and Morgan shown at upper left that loaded cup-primed cartridges from the FRONT of the cylinder!",
+        "The circular silver Chicago 'Protector' palm pistol at lower right looked like a pocket watch—its owner hid the flat 7-shot radial cylinder inside a closed fist with only the short barrel poking between two fingers, firing by squeezing the palm lever.",
+        "The original Henry Deringer pistol at top center was the exact type of single-shot percussion pocket gun used in the 1865 assassination of President Abraham Lincoln."
+      ]
+    },
+    {
+      "id": "1916-mexican-border-expedition",
+      "title": "1916 Mexican Border Expedition (Pancho Villa)",
+      "subtitle": "1st Oklahoma Infantry Uniform, Early M1911 (S/N 187571) & M1903 Springfield",
+      "category": "Firearms & Small Arms",
+      "era": "1916",
+      "photos": [
+        {
+          "src": "photos/1916-mexican-border-m1903-m1911-case.webp",
+          "alt": "1916 Mexican Border display case with Pancho Villa reward poster, early M1911 pistol, M1903 Springfield rifle, and 1st Oklahoma Infantry uniform",
+          "caption": "1916 Punitive Expedition artifacts: early U.S. Model 1911 .45 pistol (S/N 187571), Model 1903 .30-06 Springfield rifle (S/N 35789), khaki campaign uniform and hat, troop train photos, and a Pancho Villa 'REWARD' poster."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Sidearm",
+          "value": "U.S. Model 1911 Automatic Pistol, .45 cal (S/N 187571)"
+        },
+        {
+          "label": "Rifle",
+          "value": "U.S. Model 1903 Springfield, .30-06 (early S/N 35789) with 5-rd stripper clip"
+        },
+        {
+          "label": "Unit",
+          "value": "1st Regiment of Infantry, Oklahoma National Guard"
+        },
+        {
+          "label": "Campaign",
+          "value": "1916 Mexican Border mobilization following Pancho Villa's Columbus, NM raid"
+        }
+      ],
+      "story": "After Pancho Villa's March 9, 1916 raid on Columbus, New Mexico killed American civilians and soldiers, the U.S. mobilized National Guard regiments nationwide—including the 1st Oklahoma Infantry—to guard the Mexican border while Brig. Gen. John J. Pershing's expedition pursued Villa. Though brief, the 1916 deployment proved a crucial real-world dress rehearsal that forged Oklahoma's citizen-soldiers just one year before they shipped off to the trenches of World War I.",
+      "funFacts": [
+        "Look at the remarkably low serial numbers on both display firearms: Springfield M1903 #35789 and Colt M1911 #187571—genuine early pre-WWI production arms.",
+        "The mobilization accelerated passage of the National Defense Act of 1916, formally establishing the modern National Guard reserve structure.",
+        "Original photographs mounted beside the Pancho Villa reward poster show Oklahoma infantrymen riding troop trains south to the border and parading with Oklahoma cavalry units."
+      ]
+    },
+    {
+      "id": "wwii-italian-campaign-weapons",
+      "title": "WWII Italian Campaign — Sicily, Salerno & Anzio",
+      "subtitle": "Captured Italian Breda Model 30, Beretta 38A & 38/42 SMGs & Balilla Youth Rifle",
+      "category": "45th Division & Artifacts",
+      "era": "1943–1944",
+      "photos": [
+        {
+          "src": "photos/wwii-italian-campaign-breda-beretta-case.webp",
+          "alt": "WWII Italy campaign display case with Breda Model 30 LMG, Beretta 38A and 38/42 submachine guns, Balilla youth rifle, Beretta pistol, and Anzio landing photos",
+          "caption": "45th Infantry Division Italian Campaign showcase: Breda Model 30 6.5mm LMG (foreground), Beretta Model 38/42 and perforated-shroud Model 38A 9mm SMGs, 6.5mm Balilla youth rifle, Beretta M1934 pistol, and Italian daggers."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Light Machine Gun",
+          "value": "Breda Model 30 (6.5×52mm Carcano, fixed folding side magazine)"
+        },
+        {
+          "label": "Submachine Guns",
+          "value": "Beretta Model 38A & simplified wartime Model 38/42 (9mm)"
+        },
+        {
+          "label": "Other Arms",
+          "value": "Balilla 6.5mm youth rifle, Beretta 9mm M1934 pistol & MVSN Fascist daggers"
+        },
+        {
+          "label": "45th Div. Battles",
+          "value": "Sicily, Salerno, Eboli, Anzio beachhead & Rome (1943–1944)"
+        }
+      ],
+      "story": "The Oklahoma-rooted 45th Infantry Division ('Thunderbirds') made four brutal amphibious assault landings during World War II—three of them in Italy: Sicily, Salerno, and the bloody four-month siege at Anzio. This theater case contrasts Italy's finest and most flawed WWII small arms: the superbly built, accurate Beretta Model 38A and 38/42 submachine guns (coveted by German and Allied troops alike) sitting right above the notoriously temperamental Breda Model 30 light machine gun.",
+      "funFacts": [
+        "Widely considered one of WWII's worst light machine guns, the Breda Model 30 had an internal oil pump that lubricated every cartridge before chambering—turning desert dust and Italian mud into instant jamming paste.",
+        "By contrast, the Beretta Model 38A right above it was praised across Europe for its precision, reliability, and twin-trigger design (front trigger for semi-auto, rear trigger for full-auto).",
+        "A framed 1994 plaque inside the case commemorates the 50th anniversary of the 45th Infantry Division's January 1944 Anzio–Nettuno landing."
+      ]
+    },
+    {
+      "id": "wwii-southern-france-champagne-campaign",
+      "title": "WWII Southern France — \"The Champagne Campaign\"",
+      "subtitle": "August 15, 1944 Landing, French Resistance (FFI) Armband & Allied/Axis Small Arms",
+      "category": "45th Division & Artifacts",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/wwii-southern-france-champagne-campaign-case.webp",
+          "alt": "Southern France campaign case with German uniform, French MAS-36 rifle, M3 Grease Gun, French 50mm mortar, Colt Commando, Luger P08, Sten Mk III, MP 40, and FFI armband",
+          "caption": "Operation Dragoon (St. Maxime, Aug 15, 1944) showcase featuring French MAS-36, 50mm M1938 mortar, M3 Grease Gun, K98k, German infantry tunic, Colt Commando .38, Luger P08, British Sten Mk III, French MAS-38, and German MP 40."
+        },
+        {
+          "src": "photos/wwii-france-mp40-mas38-resistance-detail.webp",
+          "alt": "Close-up of German MP 40 bnz 42, French MAS-38 submachine gun, K-rations, FFI badges, and Resistance story plaque",
+          "caption": "Close-up of the German MP 40 ('bnz 42'), rare angled-bolt French 7.65mm MAS-38 submachine gun, U.S. K-Ration boxes, and the plaque recounting five French Maquis fighters attached to Co. I, 180th Infantry."
+        },
+        {
+          "src": "photos/wwii-france-sten-luger-colt-mp40-detail.webp",
+          "alt": "Detail of British Sten Mk III 9mm SMG, German MP 40, 9mm Luger P08, U.S. Colt Commando .38, and M1911A1 in leather shoulder holster",
+          "caption": "Right side of the case detailing the U.S. Colt Commando .38 revolver, German 9mm Luger P08, U.S. M1911A1 in shoulder holster, British Sten Mk III, and German MP 40."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Landing Date",
+          "value": "August 15, 1944 — Green Beach, St. Maxime, Southern France"
+        },
+        {
+          "label": "French Arms",
+          "value": "7.5mm MAS-36 rifle, rare 7.65mm MAS-38 SMG, M1873 revolver & 50mm M1938 mortar"
+        },
+        {
+          "label": "Allied & Axis Arms",
+          "value": "British Sten Mk III, U.S. M3 Grease Gun, Colt Commando .38, M1911A1, German K98k, Luger P08 & MP 40"
+        },
+        {
+          "label": "Personal Relic",
+          "value": "Homemade FFI armband (#215-652) of French Resistance fighter Jean LeMasson"
+        }
+      ],
+      "story": "Making its fourth amphibious assault at St. Maxime on August 15, 1944, the 45th Infantry Division raced north up the Rhône Valley alongside Free French and FFI Resistance fighters toward the Vosges Mountains and the Rhineland. Alongside an extraordinary mix of French, British, American, and German small arms, the case preserves the homemade tricolor FFI armband of Jean LeMasson—one of five French Maquis fighters attached to Co. I, 180th Infantry who were cut off at Xeuty Farm near Frémifontaine in October 1944. Captured during their escape attempt, LeMasson perished at Buchenwald and Jean Miette was executed at Blechhammer; only Max Delaite survived, liberated from Dachau by the 45th Division's own 157th Infantry on April 29, 1945.",
+      "funFacts": [
+        "Look at the framed bilingual 'AVERTISSEMENT / WARNUNG' poster at upper left: FFI commanders printed it to threaten tenfold retaliation for German atrocities, but Gen. Eisenhower ordered all copies destroyed as violating the Geneva Convention—making this one of only three surviving originals.",
+        "The rare French MAS-38 submachine gun behind the MP 40 was built with a bizarre tilted bolt and angled receiver that made its barrel look slightly crooked—giving it exceptionally smooth recoil.",
+        "FFI Resistance fighters wore numbered armbands like Jean LeMasson's (#215-652) to qualify as uniformed legal combatants under the laws of war."
+      ]
+    },
+    {
+      "id": "wwii-germany-capture-of-munich",
+      "title": "WWII Germany — 45th Division Capture of Munich (April 1945)",
+      "subtitle": "MG 42, Gewehr 43, Walther PPK & Historical Artifacts Captured at War's End",
+      "category": "45th Division & Artifacts",
+      "era": "1945",
+      "photos": [
+        {
+          "src": "photos/wwii-german-mg42-g43-munich-case.webp",
+          "alt": "WWII Germany captured weapons case featuring MG 42 machine gun, Gewehr 43 semi-auto rifle, Walther PPK, Mauser pistol, potato-masher grenade, and German uniform",
+          "caption": "Captured German weapons from the final weeks of WWII in Europe: MG 42 general-purpose machine gun, 7.92mm Gewehr 43 semi-auto rifle, Walther PPK, Mauser 6.35mm pistol, Luger, Model 24 stick grenade, and a Führerbau uniform taken in Munich."
+        },
+        {
+          "src": "photos/wwii-45th-division-munich-captured-relics.webp",
+          "alt": "Glass case containing historical artifacts captured by the 45th Infantry Division from Hitler's Munich apartment in April 1945",
+          "caption": "Historical trophies captured by Thunderbird soldiers in Munich in April 1945, including a black cape, silver-framed desk portrait, and ceremonial banner from Hitler's Munich apartment."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Machine Gun",
+          "value": "MG 42 General-Purpose Machine Gun (7.92mm; ~1,200 rpm)"
+        },
+        {
+          "label": "Semi-Auto Rifle",
+          "value": "7.92mm Gewehr 43 (W) semi-automatic rifle (10-rd detachable mag)"
+        },
+        {
+          "label": "Sidearms & Grenade",
+          "value": "Walther PPK (7.65mm), Mauser (6.35mm), Luger & Model 24 'Potato Masher'"
+        },
+        {
+          "label": "Provenance",
+          "value": "Captured by 45th Infantry Division in Nuremberg & Munich, April 1945"
+        }
+      ],
+      "story": "After crossing the Siegfried Line and the Rhine River in spring 1945, the 45th Infantry Division fought house-to-house to capture Nuremberg, liberated the Dachau concentration camp on April 29, 1945, and seized Munich—birthplace of the Nazi Party—the very next day. Preserved strictly as sober historical evidence of the regime the Thunderbirds helped topple, these cases display captured German frontline weapons (led by the feared MG 42 and late-war Gewehr 43) alongside artifacts brought home by 45th Division veterans from Munich's Führerbau and Hitler's apartment.",
+      "funFacts": [
+        "Firing around 1,200 rounds per minute—so fast individual shots blended into a sound like ripping canvas—the MG 42 was dubbed 'Hitler's Buzzsaw' by Allied soldiers; its modern 7.62mm descendant (the MG 3) is still used by NATO armies today.",
+        "The Gewehr 43 standing vertically behind the MG 42 borrowed its reliable short-stroke gas piston directly from captured Soviet SVT-40 rifles on the Eastern Front.",
+        "PFC Jack Nothstine of Co. G, 179th Infantry Regiment brought home the display tunic while his company was billeted inside Munich's Führerbau at the end of April 1945."
+      ]
+    },
+    {
+      "id": "wwii-160th-field-artillery-and-radio",
+      "title": "160th Field Artillery & SCR-536 \"Handie-Talkie\"",
+      "subtitle": "Oklahoma Guard Unit Plaque, Battlefield Radio & Soldier's Field Kit",
+      "category": "45th Division & Artifacts",
+      "era": "1943–1953",
+      "photos": [
+        {
+          "src": "photos/wwii-160th-field-artillery-handie-talkie-case.webp",
+          "alt": "Display case featuring a red 160th Field Artillery Toujours En Avant vehicle plaque, SCR-536 Handie-Talkie radio, .30-cal ammo can, first-aid pouch, and AAF guide",
+          "caption": "Red '160th F.A. — Toujours En Avant' Oklahoma National Guard unit plaque displayed in front of an SCR-536 'Handie-Talkie' transceiver, .30-caliber belted ammo box, Red Cross field aid pouch, and wartime AAF Official Guide."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Unit",
+          "value": "160th Field Artillery Battalion, Oklahoma National Guard ('Toujours En Avant')"
+        },
+        {
+          "label": "Radio",
+          "value": "SCR-536 / BC-611 'Handie-Talkie' (post-war Italian license-built Ditta F.I.L.E. Bolzano, 1953)"
+        },
+        {
+          "label": "Field Items",
+          "value": "250-rd Cal .30 M2 ammo box, Red Cross first-aid kit, Armed Forces Prayer Book & AAF Guide"
+        }
+      ],
+      "story": "Serving as one of Oklahoma's proudest artillery battalions within the 45th Infantry Division across both World War II and the Korean War, the 160th Field Artillery ('Toujours En Avant' — 'Always Forward') provided lifeline fire support for Thunderbird infantrymen. Behind its bold crimson vehicle plaque stands an SCR-536 'Handie-Talkie'—the pioneering handheld AM radio developed by Galvin Manufacturing (Motorola) that let forward observers and platoon leaders talk wirelessly on the move.",
+      "funFacts": [
+        "Motorola trademarked the name 'Handie-Talkie' for the 5-pound SCR-536—while the larger backpack SCR-300 was the original 'Walkie-Talkie.'",
+        "Look closely at the metal data tag on this SCR-536: it reads 'STAZIONE SCR/536 — DITTA F.I.L.E. BOLZANO 1953,' showing how NATO allies continued license-building the classic WWII design into the Cold War.",
+        "Pulling out the top telescoping antenna automatically turned the SCR-536 radio on; pushing the antenna back in shut it off."
+      ]
+    },
+    {
+      "id": "persian-gulf-war-1990-91",
+      "title": "Persian Gulf War (1990–91) — Oklahoma Guard & Captured Iraqi Gear",
+      "subtitle": "Operation Desert Storm Artifacts Brought Home by Oklahoma Guard & Reserve Soldiers",
+      "category": "45th Division & Artifacts",
+      "era": "1990–1991",
+      "photos": [
+        {
+          "src": "photos/persian-gulf-war-1991-iraqi-akm-gear-case.webp",
+          "alt": "Persian Gulf War 1990-91 case featuring Iraqi AKM rifle with bayonet, Iraqi-made Tariq Beretta pistol, Hungarian PA-63, gas mask, Soviet tanker helmet, radio, and Kuwaiti flag",
+          "caption": "Operation Desert Storm showcase: Iraqi-marked AKM with bayonet, Hungarian PA-63, Iraqi-made 9mm Beretta recovered from a destroyed Type 85 APC, Iraqi infantry uniform and gas mask, Soviet tanker helmet, backpack radio, and Flag of Freed Kuwait."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Rifle",
+          "value": "Iraqi-marked AKM 7.62×39mm assault rifle with Type II bayonet"
+        },
+        {
+          "label": "Sidearms",
+          "value": "Iraqi-made 9mm Beretta (Tariq, from burnt Chinese Type 85 APC) & Hungarian PA-63 9mm"
+        },
+        {
+          "label": "Equipment",
+          "value": "Iraqi uniform & gas mask, chemical decon kit, Soviet tanker helmet & backpack radio"
+        },
+        {
+          "label": "Oklahoma Unit",
+          "value": "1st Battalion, 158th Field Artillery (MLRS) — Oklahoma Army National Guard"
+        }
+      ],
+      "story": "Every artifact inside this desert-camouflaged showcase was brought home from Operation Desert Storm by Oklahomans serving in the Oklahoma Army National Guard (including the 1st Battalion, 158th Field Artillery MLRS, pictured right next to the AKM) and U.S. Army Reserve. Together, the Iraqi-marked AKM, Iraqi-built Beretta pistol pulled from a burned-out Chinese-made Type 85 armored personnel carrier, Soviet-made tanker helmet, and Flag of Freed Kuwait vividly tell the story of the 100-hour ground campaign.",
+      "funFacts": [
+        "Iraq built its own licensed copy of the Italian Beretta M1951 pistol under the name 'Tariq'—the example shown here survived inside a burnt-out Chinese Type 85 APC.",
+        "Oklahoma's 1st Battalion, 158th Field Artillery was the very first Army National Guard MLRS battalion deployed to combat in Operation Desert Storm, firing the same M270 launchers displayed outside in Thunderbird Park.",
+        "Tucked right beside the Soviet backpack radio at lower right are genuine Arabic-labeled Pepsi and 7-Up cans collected by Oklahoma soldiers in Saudi Arabia."
+      ]
+    },
+    {
+      "id": "f105-ejection-seat-and-talking-bird",
+      "title": "Republic F-105 Ejection Seat & C-97 \"Talking Bird\"",
+      "subtitle": "Supersonic Jet Ejection Seat & Oklahoma Air National Guard Airborne Command Post",
+      "category": "45th Division & Artifacts",
+      "era": "1961–1972",
+      "photos": [
+        {
+          "src": "photos/f105-ejection-seat-and-talking-bird-plaque.webp",
+          "alt": "Black Republic F-105 Thunderchief training ejection seat on wheeled stand below the framed Boeing C-97E/SC Talking Bird wall plaque",
+          "caption": "Republic F-105 'Thunderchief' training ejection seat ('FOR TRAINING USE ONLY') positioned below the framed history of Oklahoma Air National Guard's Boeing C-97E/SC 'Talking Bird' ('Miss Oklahoma City')."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Ejection Seat",
+          "value": "Republic F-105 'Thunderchief' rocket-catapult training seat"
+        },
+        {
+          "label": "Talking Bird Aircraft",
+          "value": "Boeing C-97E/SC 51-224 ('Miss Oklahoma City', 185th MAS / 137th ATG)"
+        },
+        {
+          "label": "Talking Bird Missions",
+          "value": "46 global command-post missions · 2,896 flight hours · 540,395 miles (1961–1972)"
+        },
+        {
+          "label": "Alert Posture",
+          "value": "Maintained on 4-hour worldwide deployment alert with zero spare aircraft"
+        }
+      ],
+      "story": "Two facets of Cold War airpower meet in this corner of the Oklahoma Air National Guard gallery. Rolling on a training dolly sits a complex rocket-powered ejection seat from a supersonic Republic F-105 Thunderchief—displayed specifically to contrast modern aerospace safety engineering against the museum's woven 1915 WWI wicker pilot seat. Mounted on the wall behind it is the story of 'Miss Oklahoma City' (C-97E/SC 51-224), the Oklahoma Air Guard's secret 'Talking Bird' flying command post equipped with encrypted teletype, voice, and data suites that pioneered today's national airborne command centers.",
+      "funFacts": [
+        "Operating on a strict 4-hour global alert with NO backup airplane, Oklahoma Air Guard mechanics kept 'Miss Oklahoma City' mission-ready across 11 years and over half a million miles to 30+ countries.",
+        "The 'Talking Bird' concept pioneered by Oklahoma Air Guardsmen directly validated the architecture for the U.S. Air Force's modern E-4B 'Nightwatch' National Airborne Operations Center (NAOC).",
+        "Yellow stirrup-shaped handgrips flanking the F-105 seat armed and fired the canopy jettison and seat catapult in a single upward pull during emergencies."
+      ]
+    },
+    {
+      "id": "m270-mlrs-rocket-launcher",
+      "title": "M270 Multiple Launch Rocket System (MLRS)",
+      "subtitle": "Tracked 12-Tube Rocket Artillery — Oklahoma Guard Desert Storm Icon",
+      "category": "Armor, Artillery & Vehicles",
+      "era": "1983–Present",
+      "photos": [
+        {
+          "src": "photos/m270-mlrs-rocket-launcher-park.webp",
+          "alt": "NATO woodland-camouflaged M270 MLRS tracked rocket launcher with elevated 12-tube pod in Thunderbird Park, flanked by Huey, Cobra, and M60 tank",
+          "caption": "M270 MLRS in NATO three-tone woodland camouflage with its twin 6-rocket pods elevated on display in Thunderbird Park—flanked by a UH-1 Huey, M60 tank, and AH-1 Cobra."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew",
+          "value": "3 (driver, gunner, section chief — all inside armored cab)"
+        },
+        {
+          "label": "Armament",
+          "value": "12 × 227mm M26/GMLRS rockets or 2 × ATACMS tactical ballistic missiles"
+        },
+        {
+          "label": "Chassis",
+          "value": "Stretched Bradley Fighting Vehicle tracked chassis (500-hp Cummins diesel)"
+        },
+        {
+          "label": "Salvo Time",
+          "value": "All 12 rockets fired in under 60 seconds ('shoot-and-scoot')"
+        },
+        {
+          "label": "Oklahoma Heritage",
+          "value": "Operated in combat by Oklahoma's 1st Bn, 158th Field Artillery"
+        }
+      ],
+      "story": "Nicknamed 'Steel Rain' by Iraqi troops during Operation Desert Storm, the M270 Multiple Launch Rocket System pairs a stretched Bradley armored chassis with a self-loading twin-pod launcher able to ripple-fire twelve 227mm rockets in under a minute—then roll away before enemy counter-battery radar can pinpoint its position. The system holds special pride in Oklahoma: the Oklahoma Army National Guard's 1st Battalion, 158th Field Artillery became the first National Guard MLRS unit to fire in combat during the 1991 Gulf War.",
+      "funFacts": [
+        "Notice the hinged armored louvers covering the cab windshield: crews flipped them shut before launch to shield the glass from the blistering rocket exhaust blast right overhead.",
+        "A single M270 salvo of 12 original M26 rockets could blanket an entire square kilometer—earning the system the grim Cold War nickname 'The Grid Square Removal System.'",
+        "Built-in overhead hoist booms (visible extending out the top of the pod box) let the three-man crew reload two complete 5,000-pound rocket pods without a separate crane truck."
+      ],
+      "archival": {
+        "src": "archival/m270-mlrs-firing-1982.webp",
+        "caption": "An early U.S. Army M270 Multiple Launch Rocket System launching a 227mm rocket during 1982 operational trials.",
+        "year": "1982",
+        "source": "Wikimedia Commons (U.S. Army / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Army_mlrs_1982_02.jpg"
+      }
+    },
+    {
+      "id": "us-8-inch-gun-m1",
+      "title": "U.S. 8-Inch Gun M1 Heavy Field Artillery",
+      "subtitle": "WWII–Cold War Long-Range Siege Cannon (Sister to the 240mm 'Black Dragon')",
+      "category": "Armor, Artillery & Vehicles",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/heavy-field-artillery-gun-park.webp",
+          "alt": "Massive olive-drab U.S. 8-inch Gun M1 heavy towed artillery cannon elevated against blue Oklahoma skies in Thunderbird Park",
+          "caption": "The colossal 35-ton U.S. 8-Inch Gun M1 elevating its 33-foot-long barrel against crisp winter Oklahoma skies in Thunderbird Park."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Caliber / Barrel Length",
+          "value": "8 inches (203mm) / ~33 ft long (50 calibers)"
+        },
+        {
+          "label": "Emplaced Weight",
+          "value": "~69,000 lbs (~34.5 tons)"
+        },
+        {
+          "label": "Projectile Weight",
+          "value": "240-lb high-explosive shell"
+        },
+        {
+          "label": "Max Range",
+          "value": "35,600 yards (>20 miles — longest-range U.S. WWII field gun)"
+        },
+        {
+          "label": "Shared Carriage",
+          "value": "Common M1 split-trail carriage shared with the 240mm M1 'Black Dragon' howitzer"
+        }
+      ],
+      "story": "Towering along the Thunderbird Park walkway, the U.S. 8-Inch Gun M1 was one of the largest and longest-range mobile field guns ever deployed by the U.S. Army. Developed alongside the 240mm M1 'Black Dragon' howitzer on an interchangeable heavy split-trail carriage, the 8-inch gun hurled 240-pound shells over 20 miles to smash hardened German bunkers, railway bridges, and counter-battery positions in Italy, France, and Germany (including operations supporting the 45th Infantry Division), before serving again in Korea.",
+      "funFacts": [
+        "Because the assembled gun weighed nearly 35 tons, it had to be broken down onto two separate multi-wheeled transport wagons—one for the giant barrel and one for the carriage—and reassembled with a 20-ton truck crane on site.",
+        "With a range exceeding 20 miles, the 8-Inch Gun M1 could out-shoot almost every opposing German field gun of World War II.",
+        "Its massive breech took separate-loading bags of smokeless propellant weighing nearly 100 pounds per shot."
+      ]
+    },
+    {
+      "id": "m48-patton-medium-tank",
+      "title": "M48 Patton Medium Tank",
+      "subtitle": "Cold War Cast-Hull Main Battle Tank on Display in Thunderbird Park",
+      "category": "Armor, Artillery & Vehicles",
+      "era": "1953–1980s",
+      "photos": [
+        {
+          "src": "photos/m48-patton-tank-rear-profile.webp",
+          "alt": "Rear-right three-quarter view of olive-drab M48 Patton tank showing louvered rear engine deck, six road wheels, and turret bustle rack",
+          "caption": "Rear-right profile of Thunderbird Park's M48 Patton highlighting its angled rear engine-grille doors, six road wheels, domed commander's cupola, and turret stowage basket."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew",
+          "value": "4 (commander, gunner, loader, driver)"
+        },
+        {
+          "label": "Weight",
+          "value": "~50–54 tons"
+        },
+        {
+          "label": "Main Armament",
+          "value": "90mm M41 gun (upgraded to 105mm M68 on M48A5 Guard models)"
+        },
+        {
+          "label": "Hull Construction",
+          "value": "One-piece cast elliptical 'boat-shaped' armor hull"
+        },
+        {
+          "label": "National Guard Era",
+          "value": "Backbone of Army National Guard armor battalions into the late 1980s"
+        }
+      ],
+      "story": "Designed as America's frontline Cold War medium tank and battle-tested extensively in Vietnam, the M48 Patton went on to anchor Army National Guard armored battalions across the United States for decades—often upgraded to M48A5 standard with the 105mm gun and diesel powerpack of the M60. Seen from its rear-right quarter in Thunderbird Park, the tank's heavily sloped cast turret, bulbous cupola, and classic slanted engine louvers capture quintessential mid-century American tank engineering.",
+      "funFacts": [
+        "Over 12,000 M48 Pattons were built between 1952 and 1959, making it one of the most prolific Western tanks of the Cold War.",
+        "Early gasoline-powered M48s had an operational range of only about 70 miles before refueling; swapping in the AVDS-1790 diesel engine on the M48A3 and M48A5 quadrupled range to nearly 300 miles.",
+        "Behind the tank's left rear fender in Thunderbird Park, you can spot historic tracked artillery tractors and a U.S. Army liaison plane mounted on a pedestal."
+      ]
+    },
+    {
+      "id": "vietnam-m113-apc-diorama",
+      "title": "Vietnam War M113 Armored Personnel Carrier",
+      "subtitle": "Walk-Up Open-Ramp Combat Interior Honoring 145,000 Oklahoma Vietnam Veterans",
+      "category": "Armor, Artillery & Vehicles",
+      "era": "1960s–1970s",
+      "photos": [
+        {
+          "src": "photos/vietnam-m113-apc-open-ramp-diorama.webp",
+          "alt": "Rear view of a Vietnam-era M113 Armored Personnel Carrier with lowered rear ramp revealing ammo cans, spent brass, gear, and a soldier mannequin in the roof hatch",
+          "caption": "Inside the museum's Vietnam War gallery: an M113 APC with its hydraulic rear ramp lowered to expose the packed combat troop compartment, spent brass, ammo cans, C-rations, and a gunner mannequin standing in the roof hatch."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew / Capacity",
+          "value": "2 crew + up to 11 fully equipped infantrymen"
+        },
+        {
+          "label": "Hull Material",
+          "value": "Welded 5083 aircraft-grade aluminum armor (lightweight & amphibious)"
+        },
+        {
+          "label": "Weight / Speed",
+          "value": "~12.3 tons / ~40 mph on road (~3.6 mph swimming)"
+        },
+        {
+          "label": "Production",
+          "value": "80,000+ built (most widely used Western tracked armored vehicle)"
+        },
+        {
+          "label": "Dedication",
+          "value": "Honors the 145,000 Oklahomans who served during the Vietnam War"
+        }
+      ],
+      "story": "Introduced in 1960 as a lightweight, air-transportable, swimming 'battle taxi' built from welded aluminum armor, the M113 became the mechanical workhorse of mechanized infantry in Vietnam—quickly evolving from a simple troop carrier into an improvised gunship ('ACAV') lined with sandbags, spare ammo crates, and shielded machine guns. With its wide rear ramp dropped inside the museum's Vietnam gallery, visitors can peer straight into the gritty, brass-strewn interior honoring the 145,000 Oklahomans who served in Vietnam.",
+      "funFacts": [
+        "Because mines could punch through the M113's aluminum floor, Vietnam crews routinely lined the inside floor with heavy sandbags (visible right inside the doorway) and rode on top of the hull whenever possible.",
+        "Its aluminum hull made the M113 light enough to float across rivers using its spinning tracks for propulsion—and light enough to be air-dropped by parachute from C-130 Hercules transports.",
+        "More than 80,000 M113s and variants have been produced, serving over 50 nations for more than six decades."
+      ],
+      "archival": {
+        "src": "archival/m113-us-army-2007.webp",
+        "caption": "U.S. Army soldiers of the 509th Infantry Regiment staging next to an M113 armored personnel carrier in 2007—demonstrating the design's half-century of frontline service.",
+        "year": "2007",
+        "source": "Wikimedia Commons (U.S. Army / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:070319-A-5144A-002.jpg"
+      }
+    }
+  ],
+  "atmosphere": [
+    {
+      "src": "photos/thunderbird-park-trucks-and-beaver.webp",
+      "alt": "Wide winter-sun panorama of Thunderbird Park showing a WWII GMC CCKW 6x6 truck, de Havilland U-6A Beaver OK-NG 56-0367 on pedestal, M561 Gama Goat, M60 tank, and O-1 Bird Dog",
+      "caption": "Thunderbird Park in crisp winter Oklahoma sunlight: a WWII GMC CCKW 'Deuce and a Half' 6×6 cargo truck and M561 Gama Goat beneath an Oklahoma National Guard de Havilland U-6A Beaver (56-0367), Cessna O-1 Bird Dog, and M60 Patton tank."
+    }
+  ]
+}
