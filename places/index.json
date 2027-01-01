@@ -14,6 +14,21 @@
       "coverImage": "places/flying-heritage-and-combat-armor-museum/photos/fg1d-corsair-hangar-showcase.webp",
       "itemCount": 50,
       "photoCount": 120
+    },
+    {
+      "slug": "the-museum-of-flight-seattle",
+      "title": "The Museum of Flight — Seattle",
+      "location": "Seattle, Washington",
+      "visitDate": "2025-10-02",
+      "categories": [
+        "Museums",
+        "Aviation",
+        "Spaceflight"
+      ],
+      "summary": "One of the world's premier aerospace museums at Boeing Field—spanning WWI wood-and-wire biplanes, the sole surviving Mach 3 M-21 Blackbird, British Airways Concorde G-BOAG, the first Boeing 747, Apollo lunar hardware, and NASA's Space Shuttle Full Fuselage Trainer.",
+      "coverImage": "places/the-museum-of-flight-seattle/photos/great-gallery-twilight-panorama.webp",
+      "itemCount": 23,
+      "photoCount": 41
     }
   ]
 }

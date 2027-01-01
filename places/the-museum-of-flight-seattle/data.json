@@ -1,0 +1,1172 @@
+{
+  "slug": "the-museum-of-flight-seattle",
+  "title": "The Museum of Flight — Seattle",
+  "location": "Seattle, Washington",
+  "visitDate": "2025-10-02",
+  "visitDateDisplay": "October 2, 2025",
+  "categories": [
+    "Museums",
+    "Aviation",
+    "Spaceflight"
+  ],
+  "summary": "One of the world's premier aerospace museums at Boeing Field—spanning WWI wood-and-wire biplanes, the sole surviving Mach 3 M-21 Blackbird, British Airways Concorde G-BOAG, the first Boeing 747, Apollo lunar hardware, and NASA's Space Shuttle Full Fuselage Trainer.",
+  "coverImage": "photos/great-gallery-twilight-panorama.webp",
+  "items": [
+    {
+      "id": "lockheed-m21-blackbird-and-d21-drone",
+      "title": "Lockheed M-21 Blackbird & D-21 Drone",
+      "subtitle": "Sole Surviving Mach 3+ CIA Mothership (Article 134 / 60-6940)",
+      "category": "Aircraft",
+      "era": "1964",
+      "photos": [
+        {
+          "src": "photos/m21-blackbird-d21-front-elevated.webp",
+          "alt": "Elevated front-three-quarter view of the Lockheed M-21 Blackbird carrying a D-21 reconnaissance drone in the Great Gallery",
+          "caption": "Lockheed M-21 Blackbird (Article 134, USAF 60-6940) carrying its dorsal Mach 3+ Lockheed D-21 unpiloted reconnaissance drone inside the T.A. Wilson Great Gallery."
+        },
+        {
+          "src": "photos/m21-blackbird-d21-head-on.webp",
+          "alt": "Symmetrical head-on view of the M-21 Blackbird chined nose, twin J58 shock cones, and dorsal D-21 drone",
+          "caption": "Head-on symmetry showcasing the titanium chined fuselage, movable J58 inlet shock cones, and overhead D-21 drone intake."
+        },
+        {
+          "src": "photos/m21-blackbird-d21-front-left-j58.webp",
+          "alt": "Front-left three-quarter view of the M-21 Blackbird with a Pratt & Whitney J58 engine displayed beneath the starboard nacelle",
+          "caption": "Front-left angle revealing the long blended delta fuselage alongside a Pratt & Whitney J58 turbo-ramjet displayed beneath the starboard wing."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Crew",
+          "value": "2 (Pilot & Launch Control Officer)"
+        },
+        {
+          "label": "Engines",
+          "value": "2 × Pratt & Whitney J58 (JT11D-20) afterburning turbojets"
+        },
+        {
+          "label": "Max Speed",
+          "value": "Mach 3.25+ (~2,200+ mph)"
+        },
+        {
+          "label": "Service Ceiling",
+          "value": "85,000+ ft"
+        },
+        {
+          "label": "Length",
+          "value": "101 ft 4 in"
+        },
+        {
+          "label": "Rarity",
+          "value": "Sole surviving M-21 (only 2 ever built)"
+        }
+      ],
+      "story": "Developed in utmost secrecy by Kelly Johnson's Lockheed Skunk Works under Project Tagboard, the M-21 was a two-seat variant of the CIA's A-12 Blackbird engineered to carry and launch the Mach 3+ D-21 ramjet drone over heavily defended airspace. Only two M-21s were ever built; after the second aircraft collided with its drone during a July 1966 mid-air launch—killing Launch Control Officer Ray Torick—the M-21 program was canceled immediately. Article 134 (60-6940) is the sole survivor, displayed beneath the soaring glass roof of The Museum of Flight's Great Gallery with an authentic D-21 mounted atop its pylon.",
+      "funFacts": [
+        "At Mach 3.2 and 85,000 feet, the Blackbird's movable inlet spikes slide back up to 26 inches to slow incoming 2,000 mph air down to 350 mph while compressing outside air from 0.4 psi to 18 psi.",
+        "Because thermal friction heated the Blackbird's titanium skin past 600°F in cruise, its fuel tanks deliberately leaked on the ground until heat expanded the panels tight in flight.",
+        "After the M-21 program ended, Lockheed adapted the D-21B drone to air-launch from beneath the wings of B-52H bombers."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/sr71-blackbird-inlet-design-board.webp",
+          "alt": "Interpretive diagram board explaining the Blackbird J58 movable inlet spike at Mach 3.2 vs Mach 1.0",
+          "caption": "Docent-prepared technical diagram explaining how the Blackbird's movable inlet shock cone compresses Mach 3.2 airflow."
+        }
+      ]
+    },
+    {
+      "id": "british-airways-concorde-gboag",
+      "title": "British Airways Concorde (G-BOAG)",
+      "subtitle": "Mach 2 Supersonic Airliner — Final British Airways Commercial Concorde",
+      "category": "Aircraft",
+      "era": "1978–2003",
+      "photos": [
+        {
+          "src": "photos/concorde-gboag-delta-wing-underside.webp",
+          "alt": "Low-angle view beneath Concorde G-BOAG's sweeping white ogival delta wing and nose gear in the Aviation Pavilion",
+          "caption": "Standing directly beneath Concorde G-BOAG's sculpted ogival delta wing and nose gear inside the open-air Aviation Pavilion."
+        },
+        {
+          "src": "photos/concorde-gboag-union-flag-tail.webp",
+          "alt": "Concorde G-BOAG tail fin wearing British Airways Chatham Dockyard Union Flag livery",
+          "caption": "The iconic Chatham Dockyard Union Flag tail fin backlit by late-afternoon Seattle sunlight."
+        },
+        {
+          "src": "photos/concorde-gboag-olympus-593-nozzles.webp",
+          "alt": "Close-up of Concorde's twin Rolls-Royce/Snecma Olympus 593 afterburning exhaust nozzles",
+          "caption": "Twin Rolls-Royce/Snecma Olympus 593 turbojet exhaust nozzles with variable thrust-reverser buckets."
+        },
+        {
+          "src": "photos/concorde-gboag-forward-fuselage.webp",
+          "alt": "High-angle view from the boarding stairs along Concorde's sleek white forward fuselage and cockpit",
+          "caption": "View from the boarding stairs along the slender supersonic nose and visor section."
+        },
+        {
+          "src": "photos/concorde-gboag-forward-cabin-aisle.webp",
+          "alt": "Symmetrical interior view looking down Concorde G-BOAG's narrow 2+2 forward passenger aisle",
+          "caption": "Inside the surprisingly intimate 2+2 supersonic cabin—remarkably narrow to minimize Mach 2 aerodynamic drag."
+        },
+        {
+          "src": "photos/concorde-gboag-aft-leather-cabin.webp",
+          "alt": "Concorde G-BOAG aft passenger cabin showing dark gray leather seats and small oval windows",
+          "caption": "Aft cabin rows showing the dark leather seats and miniature hand-sized windows designed to withstand 60,000-foot cabin pressurization."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engines",
+          "value": "4 × Rolls-Royce/Snecma Olympus 593 Mk 610 afterburning turbojets"
+        },
+        {
+          "label": "Cruise Speed",
+          "value": "Mach 2.04 (~1,350 mph) — Atlantic crossing in under 3.5 hrs"
+        },
+        {
+          "label": "Cruise Altitude",
+          "value": "60,000 ft (high enough to see Earth's curvature)"
+        },
+        {
+          "label": "Takeoff Speed",
+          "value": "253 mph (408 km/h)"
+        },
+        {
+          "label": "Capacity / Range",
+          "value": "90–100 passengers / 4,145 miles"
+        },
+        {
+          "label": "Career Totals",
+          "value": "16,200+ flight hours across 5,600+ flights"
+        }
+      ],
+      "story": "First flying in April 1978 as the eighth production Concorde, British Airways 'Alpha Golf' (G-BOAG) spent more than two decades whisking passengers across the Atlantic at twice the speed of sound and 60,000 feet—far above conventional jetliners. On October 24, 2003, G-BOAG flew British Airways' historic final commercial Concorde flight from New York JFK to London Heathrow before making its farewell ferry flight to Seattle, where visitors can walk straight through its slender supersonic cabin.",
+      "funFacts": [
+        "Cabin Fast Fact: In 1964, a six-month sonic-boom test over Oklahoma City generated over 9,000 complaints and 5,000 damage claims—helping bar Concorde from overland supersonic routes in the U.S.",
+        "Aerodynamic friction heated Concorde's nose to 260°F at Mach 2, stretching the fuselage by up to 10 inches in cruise and opening a visible gap beside the flight engineer's panel.",
+        "Concorde lifted off at a blistering 253 mph (408 km/h), using afterburners both for takeoff and to punch through the sound barrier."
+      ]
+    },
+    {
+      "id": "boeing-747-121-prototype-city-of-everett",
+      "title": "Boeing 747-121 Prototype \"City of Everett\" (RA001)",
+      "subtitle": "The Very First Boeing 747 Ever Built — Flight-Test Interior",
+      "category": "Aircraft",
+      "era": "1969",
+      "photos": [
+        {
+          "src": "photos/boeing-747-prototype-flight-test-interior.webp",
+          "alt": "Stripped flight-test cabin interior of the first Boeing 747 showing exposed overhead ducts, insulation, test racks, and flight-test engineer mannequin",
+          "caption": "Inside Boeing 747 Line Number 1 (N7470 / RA001): exposed structural frames, overhead environmental ducts, instrumentation racks, and a flight-test engineer mannequin."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Registration / Line No.",
+          "value": "N7470 / RA001 (Line No. 1, MSN 20235)"
+        },
+        {
+          "label": "First Flight",
+          "value": "February 9, 1969 (Chief Test Pilot Jack Waddell)"
+        },
+        {
+          "label": "Engines",
+          "value": "4 × Pratt & Whitney JT9D-3 turbofans (43,500 lbf each)"
+        },
+        {
+          "label": "Wingspan / Length",
+          "value": "195 ft 8 in / 231 ft 4 in"
+        },
+        {
+          "label": "Max Takeoff Weight",
+          "value": "735,000 lbs"
+        },
+        {
+          "label": "Cruise Speed",
+          "value": "~640 mph (Mach 0.84)"
+        }
+      ],
+      "story": "Rolled out from Boeing's brand-new Everett factory on September 30, 1968 and flown for the first time on February 9, 1969 by Jack Waddell, 'City of Everett' (N7470 / RA001) is the very first 747 ever built—the original 'Queen of the Skies' that democratized global air travel. Never delivered to an airline, Boeing kept RA001 for 26 years as a flying testbed—even testing giant Pratt & Whitney PW4000 engines for the Boeing 777—before retiring it to The Museum of Flight in 1995 and restoring its raw 1969 flight-test cabin.",
+      "funFacts": [
+        "Instead of airline seats, RA001's cavernous main deck carried banks of orange telemetry racks and water-ballast barrels pumped fore and aft to test extreme center-of-gravity shifts.",
+        "Boeing's legendary 'Incredibles' engineering team designed, built, and flew the first 747 in just 28 months—while simultaneously constructing the largest building by volume on Earth in Everett.",
+        "RA001 remained in active Boeing flight-test service from 1969 until April 1995, serving across three decades of jetliner innovation."
+      ]
+    },
+    {
+      "id": "p51d-mustang-glenn-eagleston",
+      "title": "North American P-51D Mustang \"Feeble Eagle\"",
+      "subtitle": "WWII Fighter in Markings of 9th Air Force Top Ace Lt. Col. Glenn Eagleston",
+      "category": "Aircraft",
+      "era": "1945",
+      "photos": [
+        {
+          "src": "photos/p51d-mustang-eagleston-wwii-gallery.webp",
+          "alt": "Elevated view of polished aluminum P-51D Mustang with open .50-cal wing gun bay, eagle nose art, and P-38L and P-40N fighters behind",
+          "caption": "Polished aluminum P-51D Mustang ('FT', Lt. Col. G.T. Eagleston) with its yellow-interior wing gun bay opened to expose three .50-caliber Brownings, flanked by a P-38L Lightning and P-40N Warhawk."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "Packard V-1650-7 Merlin liquid-cooled V-12"
+        },
+        {
+          "label": "Armament",
+          "value": "6 × .50-caliber Browning M2 wing machine guns"
+        },
+        {
+          "label": "Markings",
+          "value": "353rd FS / 354th FG, 9th Air Force (Lt. Col. Glenn T. Eagleston)"
+        },
+        {
+          "label": "Pilot Record",
+          "value": "18.5 WWII aerial victories (top 9th Air Force ace) + 2 MiG-15s in Korea"
+        },
+        {
+          "label": "Gallery",
+          "value": "Personal Courage Wing (WWII Gallery)"
+        }
+      ],
+      "story": "Displayed on perforated Marston steel planking in the Personal Courage Wing's WWII Gallery, this gleaming bare-metal P-51D Mustang wears the swooping-eagle nose art and 'FT' code of Lt. Col. Glenn T. Eagleston—the highest-scoring ace of the U.S. Ninth Air Force in Europe with 18.5 WWII victories. With its port wing panel folded open to reveal three belted .50-caliber machine guns and ammunition bays, the exhibit captures the lethal elegance that made the Merlin-powered Mustang the war's premier escort fighter.",
+      "funFacts": [
+        "Lt. Col. Glenn Eagleston went on to command the 4th Fighter-Interceptor Group in the Korean War, shooting down two MiG-15 jets in an F-86 Sabre to become a dual-war jet and piston ace.",
+        "This physical airframe saw international post-war military service with the Israeli Air Force before returning to the U.S. and undergoing restoration in Caldwell, Idaho.",
+        "Opening the Mustang's upper wing gun door exposes the factory gun-loading stencil diagram riveted directly inside the access hatch."
+      ],
+      "archival": {
+        "src": "archival/p51d-mustang-1944.webp",
+        "caption": "Four USAAF 8th Air Force P-51D Mustangs of the 361st Fighter Group ('The Bottisham Four') cruising in formation over England, July 26, 1944.",
+        "year": "1944",
+        "source": "Wikimedia Commons (USAAF / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_American_P-51_Mustang.JPG"
+      }
+    },
+    {
+      "id": "gm-fm2-wildcat-buno-74512",
+      "title": "General Motors (Grumman) FM-2 Wildcat (BuNo 74512)",
+      "subtitle": "WWII Escort-Carrier Fighter Veteran of USS Petrof Bay & Okinawa",
+      "category": "Aircraft",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/fm2-wildcat-folded-wing-rear.webp",
+          "alt": "Rear-starboard three-quarter view of dark sea-blue FM-2 Wildcat BuNo 74512 with folded port wing",
+          "caption": "General Motors FM-2 Wildcat (BuNo 74512, side number 29) displaying its glossy sea-blue finish and one folded carrier wing in the Personal Courage Wing."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Builder",
+          "value": "Eastern Aircraft Division, General Motors"
+        },
+        {
+          "label": "Bureau Number",
+          "value": "BuNo 74512 (Composite Squadron VC-93, USS Petrof Bay CVE-80)"
+        },
+        {
+          "label": "Engine",
+          "value": "Wright R-1820-56 Cyclone 9-cyl radial (1,350 hp)"
+        },
+        {
+          "label": "Armament",
+          "value": "4 × .50-cal MGs + underwing rockets or bombs"
+        },
+        {
+          "label": "Origin",
+          "value": "United States (on loan from National Naval Aviation Museum)"
+        }
+      ],
+      "story": "When Grumman shifted its factories to the larger F6F Hellcat, General Motors' Eastern Aircraft Division took over Wildcat production—creating the lighter, more powerful FM-2 with a taller tail fin optimized for short escort-carrier decks. BuNo 74512 flew combat missions with Composite Squadron VC-93 aboard USS Petrof Bay (CVE-80) during the Battle of Okinawa in spring 1945. After WWII it was donated to Seattle's Edison Technical School and spent years weathering as a children's playground attraction in a local Seattle park before a dedicated 15-year restoration returned it to gleaming VC-93 markings.",
+      "funFacts": [
+        "BuNo 74512 literally survived decades as a kids' playground jungle gym in a Seattle park before restoration volunteers saved and rebuilt it.",
+        "To offset the torque of its more powerful 1,350-hp Wright Cyclone engine during short escort-carrier takeoffs, GM gave the FM-2 a noticeably taller vertical tail than earlier F4F Wildcats.",
+        "General Motors built 4,777 FM-2 Wildcats—more than Grumman built of every earlier Wildcat model combined."
+      ],
+      "archival": {
+        "src": "archival/f4f-wildcat-1942.webp",
+        "caption": "A U.S. Navy Grumman F4F Wildcat in early-war blue-gray camouflage flying over the Pacific, 1942.",
+        "year": "1942",
+        "source": "Wikimedia Commons (U.S. Navy / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:F4F-3_new_pitot_tube_of_later_model.jpg"
+      }
+    },
+    {
+      "id": "nakajima-ki43-iiia-hayabusa",
+      "title": "Nakajima Ki-43-IIIa Hayabusa (\"Oscar\")",
+      "subtitle": "WWII Imperial Japanese Army Fighter with Exposed Radial Engine",
+      "category": "Aircraft",
+      "era": "1945",
+      "photos": [
+        {
+          "src": "photos/ki43-hayabusa-exposed-radial-engine.webp",
+          "alt": "Front-quarter view of Nakajima Ki-43-IIIa Hayabusa with open cowling exposing its 14-cylinder Nakajima radial engine",
+          "caption": "Nakajima Ki-43-IIIa Hayabusa in 54th Sentai (Kashiwa Airfield, 1945) markings with cowling panels removed to reveal its 14-cylinder Nakajima Ha-115-II radial."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "14-cylinder Nakajima Ha-115-II radial (1,190 hp)"
+        },
+        {
+          "label": "Top / Cruise Speed",
+          "value": "358 mph at 21,920 ft / 275 mph cruise"
+        },
+        {
+          "label": "Range / Ceiling",
+          "value": "1,320 miles / 37,400 ft"
+        },
+        {
+          "label": "Empty / Loaded Weight",
+          "value": "4,211 lbs / 5,710 lbs"
+        },
+        {
+          "label": "Armament",
+          "value": "2 × 12.7mm (.50-cal) cowl MGs + up to 1,102 lbs bombs"
+        },
+        {
+          "label": "Provenance",
+          "value": "Incorporates original parts from 4 Kuril Islands wrecks (restored 2000)"
+        }
+      ],
+      "story": "Entering service in 1941, Nakajima's nimble Ki-43 Hayabusa ('Peregrine Falcon') became the Imperial Japanese Army Air Force's most widely produced fighter (5,919 built) and was arguably the most maneuverable fighter of World War II—even out-turning the Navy's Mitsubishi Zero, for which Allied pilots frequently mistook it. Incorporating original components from four Ki-43 wrecks recovered on the remote Kuril Islands by collector Doug Champlin in 1990 and completed by Gosshawk Unlimited in 2000, this display represents a 3rd Chutai, 54th Sentai defender of the Japanese Home Islands at Kashiwa Airfield in 1945.",
+      "funFacts": [
+        "Retired Japan Air Self-Defense Force Col. Shiro Mizuno served as technical advisor during the aircraft's restoration in Arizona.",
+        "Like the Zero, the Hayabusa traded armor protection and self-sealing fuel tanks for featherweight agility—making it lethal in dogfights yet fragile against heavy Allied fire.",
+        "Removing the forward cowling lets visitors study the compact, tightly baffled 14-cylinder twin-row radial installation up close."
+      ],
+      "archival": {
+        "src": "archival/ki43-hayabusa-wwii.webp",
+        "caption": "An Imperial Japanese Army Air Force Nakajima Ki-43-II Hayabusa (tail 71) parked on a grass airfield during World War II.",
+        "year": "1941–45",
+        "source": "Wikimedia Commons (Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wagner_Book_(16334919801)_brightened,_expanded.jpg"
+      }
+    },
+    {
+      "id": "curtiss-jn4d-jenny-skeleton",
+      "title": "Curtiss JN-4D \"Jenny\" (Uncovered Airframe)",
+      "subtitle": "WWI Biplane Trainer Revealing Authentic Wood-and-Wire Construction",
+      "category": "Aircraft",
+      "era": "1918",
+      "photos": [
+        {
+          "src": "photos/curtiss-jn4d-jenny-wooden-skeleton.webp",
+          "alt": "Starboard-front view of the uncovered wooden skeleton of a Curtiss JN-4D Jenny biplane in the WWI gallery",
+          "caption": "Uncovered Curtiss JN-4D 'Jenny' revealing every spruce rib, wing spar, steel bracing wire, and its exposed Curtiss OX-5 V-8 engine."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Role",
+          "value": "WWI Primary Military Flight Trainer"
+        },
+        {
+          "label": "Engine",
+          "value": "Curtiss OX-5 liquid-cooled V-8 (90 hp)"
+        },
+        {
+          "label": "Structure",
+          "value": "Spruce & ash wooden framework with tensioned wire bracing"
+        },
+        {
+          "label": "Gallery",
+          "value": "Personal Courage Wing (WWI Gallery)"
+        }
+      ],
+      "story": "Designed by Glenn Curtiss, the JN-4 'Jenny' taught the overwhelming majority of American and Canadian pilots to fly during World War I—and when thousands were auctioned off as dirt-cheap surplus after 1918, they launched America's barnstorming era and carried pioneering airmail pilots like Charles Lindbergh. Displayed deliberately without its doped-linen skin, The Museum of Flight's JN-4D gives visitors an extraordinary X-ray view of the fragile spruce ribs, wire turnbuckles, and craftsmanship behind early flight.",
+      "funFacts": [
+        "An estimated 95% of all U.S. military pilots trained during World War I learned their basic flying skills in a Curtiss Jenny.",
+        "After WWI, brand-new crated Jennies sold as war surplus for as little as $50 to $300—allowing young aviators to tour rural America performing wing-walking shows and $5 rides.",
+        "Displaying the bare wooden skeleton highlights the astonishing leap from 1917 wood-and-wire biplanes to the Mach 3 titanium Blackbird just two halls away."
+      ]
+    },
+    {
+      "id": "nieuport-type-28",
+      "title": "Nieuport Type 28 (Quentin Roosevelt Livery)",
+      "subtitle": "Original 1918 WWI Fighter — America's First Combat Aircraft",
+      "category": "Aircraft",
+      "era": "1918",
+      "photos": [
+        {
+          "src": "photos/nieuport-28-quentin-roosevelt.webp",
+          "alt": "Front-left view of original 1918 Nieuport Type 28 with blue-and-white striped cowling and twin Vickers machine guns",
+          "caption": "Original 1918 Nieuport Type 28 finished in Quentin Roosevelt's blue-and-white striped cowling livery, complete with its interpretive plaque."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Engine",
+          "value": "Gnome 9N 9-cylinder rotary (160 hp)"
+        },
+        {
+          "label": "Top Speed",
+          "value": "122 mph (196 km/h)"
+        },
+        {
+          "label": "Service Ceiling / Endurance",
+          "value": "17,000 ft / 1.5 hours"
+        },
+        {
+          "label": "Empty / Loaded Weight",
+          "value": "1,050 lbs / 1,540 lbs"
+        },
+        {
+          "label": "Armament",
+          "value": "2 × .303-inch Vickers machine guns"
+        },
+        {
+          "label": "Origin",
+          "value": "France (297 flown by U.S. Army Air Service)"
+        }
+      ],
+      "story": "Rejected by the French Air Service yet eagerly adopted by an aircraft-starved U.S. Army in 1918, the sleek Nieuport Type 28 became the first fighter flown into combat by American airmen—scoring the first two U.S. victories on April 14, 1918 and carrying Eddie Rickenbacker to his early kills. Yet pilots nicknamed it the 'Devilish 28' because upper-wing linen could shred during steep dives and pooling rotary-engine oil could ignite inside the cowling. This genuine 1918 original wears the paint scheme of President Theodore Roosevelt's son, Lt. Quentin Roosevelt, who was killed in action flying a Nieuport 28.",
+      "funFacts": [
+        "Pilots joked that its spinning 160-hp Gnome rotary engine radiated heat 'like a coal-burning stove in a New England country store in winter—so damned hot you're sure the ship is afire.'",
+        "Future Mutiny on the Bounty co-author James Norman Hall 'lost his laundry'—the slang for shredding upper wing fabric in a dive—in a Nieuport 28 and became a POW.",
+        "After just four months on the front lines, U.S. squadrons transitioned from the tricky Nieuport 28 to the sturdier SPAD XIII."
+      ],
+      "archival": {
+        "src": "archival/nieuport-28-rickenbacker-1918.webp",
+        "caption": "America's top WWI 'Ace of Aces' Capt. Eddie Rickenbacker standing beside his 94th Aero Squadron Nieuport 28 in France, 1918.",
+        "year": "1918",
+        "source": "Wikimedia Commons (USAF / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eddie_Rickenbacker_Nieuport_28.jpg"
+      }
+    },
+    {
+      "id": "raf-se5a-wwi-fighter",
+      "title": "Royal Aircraft Factory S.E.5a (Reproduction)",
+      "subtitle": "WWI British Scout Fighter Praised for Strength & Diving Speed",
+      "category": "Aircraft",
+      "era": "1917",
+      "photos": [
+        {
+          "src": "photos/raf-se5a-wwi-fighter-front-left.webp",
+          "alt": "Front-left three-quarter view of olive-green Royal Aircraft Factory S.E.5a biplane C 6457",
+          "caption": "Royal Aircraft Factory S.E.5a (marked C 6457) showing its boxy radiator nose, laminated wooden propeller, and long side exhaust pipe."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Role",
+          "value": "WWI Single-Seat Scout / Fighter"
+        },
+        {
+          "label": "Engine",
+          "value": "Hispano-Suiza 8 / Wolseley Viper V-8 (200 hp)"
+        },
+        {
+          "label": "Max Speed",
+          "value": "~138 mph"
+        },
+        {
+          "label": "Armament",
+          "value": "1 × .303 Vickers MG (cowl) + 1 × .303 Lewis MG (upper wing)"
+        },
+        {
+          "label": "Origin",
+          "value": "United Kingdom"
+        }
+      ],
+      "story": "Alongside the Sopwith Camel, the sturdy Royal Aircraft Factory S.E.5a helped Britain regain and hold air superiority over the Western Front from 1917 to the Armistice. Unlike twitchy rotary-engine fighters, the inline V-8 powered S.E.5a was remarkably stable—making it an ideal gunnery platform and a fast, rock-solid diver favored by legendary aces such as James McCudden, Mick Mannock, Billy Bishop, and Albert Ball.",
+      "funFacts": [
+        "British ace James McCudden (quoted on the exhibit plaque) praised the S.E.5 for 'its great strength, its diving and zooming powers, and its splendid view... a most warm, comfortable, and easy machine to fly.'",
+        "Its upper-wing Lewis machine gun rode on a curved Foster rail so the pilot could pull the gun down toward the cockpit to swap ammo drums—or fire upward into the belly of enemy aircraft.",
+        "After WWI, surplus S.E.5as pioneered commercial skywriting over London and New York in the early 1920s."
+      ],
+      "archival": {
+        "src": "archival/raf-se5a-albert-ball-1917.webp",
+        "caption": "British WWI ace Capt. Albert Ball seated in the cockpit of his Royal Aircraft Factory S.E.5 fighter in France, April 1917.",
+        "year": "1917",
+        "source": "Wikimedia Commons (Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albert_Ball_SE5a_cockpit.jpg"
+      }
+    },
+    {
+      "id": "apollo-command-module-007a",
+      "title": "Apollo Command Module 007A (CM-007A)",
+      "subtitle": "First Production-Line Apollo Capsule Delivered to NASA (1965)",
+      "category": "Spacecraft & Spaceflight",
+      "era": "1965–1968",
+      "photos": [
+        {
+          "src": "photos/apollo-cm007a-gallery-view.webp",
+          "alt": "Three-quarter view of metallic Apollo Command Module 007A with open hatch beneath a cratered lunar ceiling",
+          "caption": "Apollo Command Module 007A beneath the sculpted lunar ceiling of the Charles Simonyi Space Gallery."
+        },
+        {
+          "src": "photos/apollo-cm007a-hatch-and-plaque.webp",
+          "alt": "Straight-on close-up looking into Apollo CM-007A's open hatch, instrument panels, and foreground exhibit plaque",
+          "caption": "Looking straight into CM-007A's crew cabin and redesigned outward-opening hatch with the full exhibit plaque below."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Designation",
+          "value": "CM-007 / CM-007A (First production Apollo CM delivered to NASA)"
+        },
+        {
+          "label": "Builder",
+          "value": "North American Aviation (1965)"
+        },
+        {
+          "label": "Crew Capacity",
+          "value": "3 astronauts"
+        },
+        {
+          "label": "Test Role",
+          "value": "Post-Apollo 1 quick-release hatch & sea-survival lifeboat trials"
+        },
+        {
+          "label": "Test Crew (1968)",
+          "value": "Jim Lovell, Stuart Roosa & Charlie Duke (Gulf of Mexico)"
+        }
+      ],
+      "story": "Delivered by North American Aviation in 1965 as the very first production-line Apollo Command Module, CM-007 served as one of NASA's most important test capsules from 1966 through the 1970s Skylab era. Originally built in Earth-orbit configuration, it was upgraded to lunar standard (CM-007A) to test the lifesaving outward-opening quick-release hatch mandated after the tragic Apollo 1 fire. In 1968, future lunar astronauts Jim Lovell, Stu Roosa, and Charlie Duke floated inside CM-007A for two days in the Gulf of Mexico to prove the spacecraft could sustain its crew as an ocean lifeboat if recovery ships were delayed.",
+      "funFacts": [
+        "CM-007A literally tested 'putting the ship in spaceship' when Lovell, Roosa, and Duke lived aboard it bobbing in the Gulf of Mexico for 48 hours.",
+        "After the 1967 Apollo 1 pad fire trapped the crew behind a slow inward-opening hatch, engineers used CM-007A to validate the redesigned single-piece outward-swinging unified hatch.",
+        "The Kansas Cosmosphere and Space Center restored CM-007A for The Museum of Flight in 1988."
+      ],
+      "archival": {
+        "src": "archival/apollo-15-csm-lunar-orbit-1971.webp",
+        "caption": "Apollo 15 Command and Service Module Endeavour photographed in lunar orbit from the Lunar Module Falcon, August 2, 1971.",
+        "year": "1971",
+        "source": "Wikimedia Commons (NASA / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_CSM_lunar_orbit.jpg"
+      }
+    },
+    {
+      "id": "apollo-lunar-roving-vehicle",
+      "title": "Apollo Lunar Roving Vehicle (LRV)",
+      "subtitle": "Full-Scale Moon Buggy Display in Lunar Surface Diorama",
+      "category": "Spacecraft & Spaceflight",
+      "era": "1971–1972",
+      "photos": [
+        {
+          "src": "photos/apollo-lunar-roving-vehicle-diorama.webp",
+          "alt": "Full-scale Apollo Lunar Roving Vehicle on simulated footprint-stamped lunar surface with mesh wheels and umbrella antenna",
+          "caption": "Full-scale Apollo Lunar Roving Vehicle showing its woven wire-mesh tires, umbrella high-gain antenna, gold-foiled TV camera, and aft geology tool rack."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Prime Contractor",
+          "value": "Boeing (built right in Kent, Washington) & Delco Electronics"
+        },
+        {
+          "label": "Missions Flown",
+          "value": "Apollo 15, Apollo 16 & Apollo 17 (1971–1972)"
+        },
+        {
+          "label": "Weight (Earth / Moon)",
+          "value": "460 lbs on Earth (~77 lbs in lunar gravity)"
+        },
+        {
+          "label": "Drive System",
+          "value": "4 × 0.25-hp electric hub motors (one per wheel) + silver-zinc batteries"
+        },
+        {
+          "label": "Top Speed",
+          "value": "~11 mph (Apollo 17 set the lunar land speed record)"
+        }
+      ],
+      "story": "Designed and manufactured just miles from The Museum of Flight by Boeing in Kent, Washington, the Apollo Lunar Roving Vehicle ('Moon Buggy') folded tightly like origami into a tiny triangular bay on the side of the Lunar Module. Deployed on Apollo 15, 16, and 17, the battery-powered electric rover expanded astronauts' geological exploration range from a few hundred yards on foot to more than 22 miles across craters and rilles—carrying two suited astronauts, tools, cameras, and hundreds of pounds of Moon rocks.",
+      "funFacts": [
+        "Instead of rubber tires that would burst or stiffen in vacuum extremes, the rover rode on flexible woven zinc-coated piano-wire mesh wheels fitted with titanium chevrons.",
+        "All three flight Lunar Rovers remain parked on the Moon today, with their steerable TV cameras left pointed back to film the Lunar Modules blasting off.",
+        "During Apollo 17, astronauts famously repaired a broken dust-throwing fender using laminated lunar maps, duct tape, and spare clamps—saving themselves and their electronics from abrasive lunar dust."
+      ],
+      "archival": {
+        "src": "archival/apollo-15-lunar-rover-1971.webp",
+        "caption": "The real Apollo 15 Lunar Roving Vehicle parked at Hadley-Apennine on the Moon after EVA-3, photographed by Commander Dave Scott, August 1, 1971.",
+        "year": "1971",
+        "source": "Wikimedia Commons (NASA / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo15LunarRover.jpg"
+      }
+    },
+    {
+      "id": "nasa-space-shuttle-full-fuselage-trainer",
+      "title": "NASA Space Shuttle Full Fuselage Trainer (FFT)",
+      "subtitle": "Historic Johnson Space Center Trainer Used by Every Shuttle Astronaut",
+      "category": "Spacecraft & Spaceflight",
+      "era": "1970s–2011",
+      "photos": [
+        {
+          "src": "photos/space-shuttle-fft-aft-tail-and-engines.webp",
+          "alt": "Dramatic upward view of the Space Shuttle Full Fuselage Trainer vertical tail fin, OMS pods, and three main engine nozzles",
+          "caption": "Looking up at the towering vertical stabilizer, OMS thruster pods, and three main engine bells of NASA's Space Shuttle Full Fuselage Trainer."
+        },
+        {
+          "src": "photos/space-shuttle-fft-payload-bay-walkway.webp",
+          "alt": "Symmetrical walkthrough inside the Space Shuttle FFT's 60-foot payload bay looking toward the airlock tunnel",
+          "caption": "Walking down the 60-foot payload bay past the Canadarm mockup toward the crew bulkhead—with a SpaceShipOne replica soaring overhead."
+        },
+        {
+          "src": "photos/space-shuttle-fft-airlock-tunnel.webp",
+          "alt": "Close-up straight into the circular Space Shuttle FFT airlock and transfer tunnel hatch",
+          "caption": "Close-up of the circular external airlock and docking transfer tunnel lined with thermal blankets, hoses, and EVA handholds."
+        },
+        {
+          "src": "photos/space-shuttle-columbia-stack-model.webp",
+          "alt": "Full-stack scale model of Space Shuttle Columbia (OV-102) beside the 30 Years of Shuttle timeline display",
+          "caption": "Full-stack scale model of Space Shuttle Columbia (OV-102) next to the '30 Years of Shuttle' timeline chronicling 135 missions from 1981 to 2011."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Original Home",
+          "value": "Building 9, NASA Johnson Space Center (Houston, TX)"
+        },
+        {
+          "label": "Program Span",
+          "value": "135 Space Shuttle missions (1981–2011)"
+        },
+        {
+          "label": "Astronauts Trained",
+          "value": "Every single Space Shuttle astronaut across 30 years"
+        },
+        {
+          "label": "Payload Bay",
+          "value": "60 ft long × 15 ft diameter full-scale mockup"
+        },
+        {
+          "label": "Transport to Seattle",
+          "value": "Flown aboard NASA's Super Guppy in 2012"
+        }
+      ],
+      "story": "Housed inside the purpose-built Charles Simonyi Space Gallery, NASA's Space Shuttle Full Fuselage Trainer (FFT) is the exact full-scale wingless orbiter trainer built at Johnson Space Center in the 1970s. Every single astronaut who flew aboard Columbia, Challenger, Discovery, Atlantis, and Endeavour trained inside its crew cabin and 60-foot payload bay—rehearsing emergency evacuations, spacewalks, galley meals, and Hubble/ISS operations. Flown to Seattle in sections inside NASA's Super Guppy in 2012, it is the only Shuttle fuselage exhibit in the world where visitors can walk directly through the payload bay.",
+      "funFacts": [
+        "Because the FFT was built primarily of wood and composite materials for indoor training, NASA engineers could rapidly saw into it and test hardware upgrades before modifying real flight orbiters.",
+        "Every astronaut in the 30-year Shuttle program—355 spacefarers across 135 missions—logged hours inside this exact hull.",
+        "Transporting the giant trainer from Houston to Seattle required multiple flights aboard NASA's bulbous Super Guppy cargo plane."
+      ],
+      "archival": {
+        "src": "archival/space-shuttle-discovery-launch-2007.webp",
+        "caption": "Space Shuttle Discovery (STS-120) thundering off Launch Pad 39A at Kennedy Space Center bound for the International Space Station, October 23, 2007.",
+        "year": "2007",
+        "source": "Wikimedia Commons (NASA / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:STS120LaunchHiRes-edit1.jpg"
+      }
+    },
+    {
+      "id": "soyuz-tma14-descent-module",
+      "title": "Soyuz TMA-14 Descent Module (2009)",
+      "subtitle": "Flown Russian Reentry Capsule from ISS Expedition 19",
+      "category": "Spacecraft & Spaceflight",
+      "era": "2009",
+      "photos": [
+        {
+          "src": "photos/soyuz-tma14-descent-module-exterior.webp",
+          "alt": "Scorched exterior of the flown Soyuz TMA-14 Descent Module on display with its plaque in foreground",
+          "caption": "Heat-scarred Soyuz TMA-14 Descent Module—the only portion of the 24.5-foot spacecraft that survives atmospheric reentry—donated by Charles and Lisa Simonyi."
+        },
+        {
+          "src": "photos/soyuz-tma14-cockpit-interior-window.webp",
+          "alt": "Close-up looking through the reserve parachute port window into Soyuz TMA-14's digital glass cockpit and contoured seats",
+          "caption": "Peering through a display window installed in the reserve parachute port at TMA-14's cramped 'glass cockpit' console and custom Kazbek crew seats."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Mission / Launch",
+          "value": "ISS Expedition 19 — launched March 26, 2009 (Baikonur)"
+        },
+        {
+          "label": "Crew (Up / Down)",
+          "value": "Padalka, Barratt & Charles Simonyi (up); Guy Laliberté (down)"
+        },
+        {
+          "label": "Mass",
+          "value": "~6,503 lbs (2,950 kg)"
+        },
+        {
+          "label": "Length / Diameter",
+          "value": "~6.9 ft (2.1 m) / ~7.2 ft (2.2 m)"
+        },
+        {
+          "label": "Habitable Volume",
+          "value": "~141 cu ft (4 cu m) for 3 crew"
+        },
+        {
+          "label": "Origin",
+          "value": "Russia (RSC Energia; donated by Charles & Lisa Simonyi)"
+        }
+      ],
+      "story": "Rather than discarding proven designs, Soviet and Russian engineers continuously upgraded the 1960s Soyuz spacecraft into the longest-serving crewed spacecraft family in history. This fourth-generation TMA descent module launched from Baikonur Cosmodrome on March 26, 2009 carrying Gennady Padalka, Michael Barratt, and Seattle-area software pioneer Charles Simonyi (on his second spaceflight) to the International Space Station. Seven months later it blazed back through Earth's atmosphere—charred black by 3,000°F reentry plasma—returning Padalka, Barratt, and Cirque du Soleil founder Guy Laliberté safely to Kazakhstan.",
+      "funFacts": [
+        "Look closely through the circular glass window—in flight, that opening housed the capsule's reserve parachute, while a tiny plush zero-g indicator dangles inside the cockpit.",
+        "The TMA designation ('Transportnyi Modifitsirovannyi Antropometricheskii') expanded interior legroom and added a digital glass cockpit specifically so taller NASA astronauts could fly aboard Soyuz.",
+        "All three crew members cram into just 141 cubic feet of habitable space—roughly the interior volume of a mid-size sedan."
+      ],
+      "archival": {
+        "src": "archival/soyuz-tma14-launch-2009.webp",
+        "caption": "This exact capsule—Soyuz TMA-14—blasting off from Baikonur Cosmodrome, Kazakhstan on March 26, 2009 carrying Padalka, Barratt, and Charles Simonyi.",
+        "year": "2009",
+        "source": "Wikimedia Commons (NASA / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soyuz_TMA-14_liftoff.jpg"
+      }
+    },
+    {
+      "id": "blue-origin-be3u-rocket-engine",
+      "title": "Blue Origin BE-3U Rocket Engine (Test Unit)",
+      "subtitle": "Kent, WA Liquid-Hydrogen Upper-Stage Engine for New Glenn",
+      "category": "Spacecraft & Spaceflight",
+      "era": "2020s",
+      "photos": [
+        {
+          "src": "photos/blue-origin-be3u-rocket-engine.webp",
+          "alt": "Full-height vertical photo of the Blue Origin BE-3U rocket engine test unit beside a New Glenn scale model",
+          "caption": "Development test article of Blue Origin's BE-3U vacuum-optimized upper-stage engine beside a scale model of the New Glenn orbital rocket."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Developer",
+          "value": "Blue Origin (headquartered in Kent, Washington)"
+        },
+        {
+          "label": "Vehicle",
+          "value": "New Glenn orbital rocket upper stage (2 × BE-3U)"
+        },
+        {
+          "label": "Propellants",
+          "value": "Liquid Hydrogen (LH2) & Liquid Oxygen (LOX)"
+        },
+        {
+          "label": "Nozzle Length",
+          "value": "2.7 meters (optimized for vacuum expansion)"
+        },
+        {
+          "label": "Status",
+          "value": "Development test unit on loan from Blue Origin"
+        }
+      ],
+      "story": "Developed just down the valley in Kent, Washington from the BE-3PM engine that powers Blue Origin's reusable New Shepard suborbital rocket, the BE-3U is an upper-stage vacuum engine—two of which power the second stage of the heavy-lift New Glenn orbital rocket. Burning ultra-clean, high-efficiency liquid hydrogen and liquid oxygen, this actual development test unit showcases its towering 2.7-meter bell nozzle engineered specifically for the airless vacuum of space.",
+      "funFacts": [
+        "Because there is no atmospheric air pressure in space to constrain the exhaust plume, vacuum engines like the BE-3U use dramatically longer bell nozzles to squeeze out maximum efficiency.",
+        "Hydrogen-oxygen is the highest-efficiency chemical propellant combination used on operational orbital rockets—producing pure water vapor as exhaust.",
+        "Alongside the engine hangs a signed red Blue Origin feather medallion celebrating local Pacific Northwest commercial spaceflight."
+      ]
+    },
+    {
+      "id": "saturn-v-f1-engine-components",
+      "title": "Ocean-Recovered Saturn V Rocketdyne F-1 Engine Parts",
+      "subtitle": "Flown Apollo 12 & Apollo 16 Hardware Raised from the Atlantic Ocean",
+      "category": "Spacecraft & Spaceflight",
+      "era": "1969 & 1972",
+      "photos": [
+        {
+          "src": "photos/saturn-v-f1-engine-apollo-12-16-recovered.webp",
+          "alt": "Exploded display of twisted, ocean-recovered Saturn V F-1 engine thrust chamber and gas generator from Apollo 12 and Apollo 16",
+          "caption": "Genuine flown Moon-rocket hardware: Apollo 12 Engine #3's thrust chamber combined with Apollo 16's gas generator and heat exchanger, arranged in exploded alignment."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Thrust Chamber",
+          "value": "Engine #3 from Apollo 12 (second Moon landing, Nov 1969)"
+        },
+        {
+          "label": "Gas Generator & Heat Exchanger",
+          "value": "From Apollo 16 (penultimate Moon landing, Apr 1972)"
+        },
+        {
+          "label": "Single F-1 Thrust",
+          "value": "1,500,000 lbs thrust (5 per Saturn V first stage = 7.5M lbs)"
+        },
+        {
+          "label": "Propellants",
+          "value": "RP-1 kerosene & liquid oxygen (~3 tons burned per second each)"
+        },
+        {
+          "label": "Recovery",
+          "value": "Raised from 14,000 ft deep in the Atlantic Ocean (Bezos Expeditions, 2013)"
+        }
+      ],
+      "story": "Each Rocketdyne F-1 remains the most powerful single-combustion-chamber liquid-fueled rocket engine ever flown—five of them roaring together to lift the 363-foot Saturn V off the pad. After burning for two and a half minutes, every Saturn V first stage plummeted into the Atlantic Ocean, shattering the huge nozzle bells on impact. Raised from 14,000 feet below the ocean surface more than four decades later, these combined components—Apollo 12's Engine #3 thrust chamber and Apollo 16's gas generator and heat exchanger—represent roughly the top third of a complete F-1, with clear acrylic replicas marking the positions of the removed injector plate and turbine wheel.",
+      "funFacts": [
+        "Every single F-1 engine gulped nearly 3 tons of kerosene and liquid oxygen per second—its turbopump alone generated 55,000 horsepower, more than an ocean liner's engines.",
+        "Serial numbers stenciled in ink and stamped into the corrosion-resistant Inconel alloy survived 40+ years on the Atlantic abyssal plain, letting conservators trace each piece to its exact Apollo mission.",
+        "The iconic 12-foot-wide bell nozzles that formed two-thirds of each engine's height were completely crushed upon ocean impact."
+      ],
+      "archival": {
+        "src": "archival/rocketdyne-f1-test-firing-1962.webp",
+        "caption": "Full-power static test firing of a Rocketdyne F-1 engine (1.5 million pounds of thrust) at Edwards Air Force Base, May 26, 1962.",
+        "year": "1962",
+        "source": "Wikimedia Commons (NASA / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-1_Engine_Test_Firing.jpg"
+      }
+    },
+    {
+      "id": "space-shuttle-oms-engine-prototype",
+      "title": "Space Shuttle OMS Engine Prototype (TRW)",
+      "subtitle": "1970s White Sands Research Rocket Engine with Apollo-Era Valve",
+      "category": "Spacecraft & Spaceflight",
+      "era": "1970s",
+      "photos": [
+        {
+          "src": "photos/space-shuttle-trw-oms-engine-prototype.webp",
+          "alt": "Side view of horizontally mounted 1970s TRW Space Shuttle Orbital Maneuvering System engine prototype with plaque",
+          "caption": "1970s TRW prototype for the Space Shuttle's Orbital Maneuvering System (OMS), hot-fired at NASA's White Sands Test Facility."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Developer",
+          "value": "TRW (Thompson Ramo Wooldridge), 1970s"
+        },
+        {
+          "label": "Role",
+          "value": "Space Shuttle orbital insertion, orbit changes & de-orbit burn"
+        },
+        {
+          "label": "Test Site",
+          "value": "NASA White Sands Test Facility, New Mexico"
+        },
+        {
+          "label": "Heritage Hardware",
+          "value": "Incorporates an Apollo Lunar Module-style engine valve"
+        },
+        {
+          "label": "Propellant",
+          "value": "Hypergolic hydrazine-based fuel & oxidizer"
+        }
+      ],
+      "story": "Housed in twin pods flanking the Space Shuttle's vertical tail, the Orbital Maneuvering System (OMS) engines pushed orbiters into final orbit, adjusted altitude to rendezvous with Hubble or the ISS, and fired backward to bring crews home. During the 1970s competition among TRW, Aerojet, Bell, and Rocketdyne, TRW built this early cooling-research prototype—reusing an Apollo Lunar Module-style propellant valve—and test-fired it at White Sands before NASA ultimately selected Aerojet's design for the operational fleet.",
+      "funFacts": [
+        "The exhibit plaque shares a quirky NASA research footnote: in the 1990s, scientists discovered 'anammox' bacteria that consume ammonia (found in urine) and naturally produce hydrazine—the exact rocket fuel burned by OMS engines!",
+        "Although anammox bacteria sparked brief interest in 'urine-powered rockets,' their hydrazine output proved far too small for practical spacecraft propulsion.",
+        "Because hypergolic OMS fuels ignite instantaneously on contact without spark plugs, Shuttle crews could reliably restart the engines dozens of times in orbit."
+      ]
+    },
+    {
+      "id": "sokol-kv2-spacesuit-edward-lu",
+      "title": "Russian Sokol KV-2 Spacesuit (Dr. Edward Lu)",
+      "subtitle": "ISS Expedition 7 / Soyuz TMA-2 Pressure Suit & Living in Weightlessness",
+      "category": "Spacecraft & Spaceflight",
+      "era": "2003",
+      "photos": [
+        {
+          "src": "photos/sokol-kv2-spacesuit-edward-lu.webp",
+          "alt": "Full-length view of Dr. Edward Lu's white Russian Sokol KV-2 pressure suit in glass case with biography plaque",
+          "caption": "Russian Sokol KV-2 launch-and-entry pressure suit worn by NASA astronaut Dr. Edward Tsang Lu (EDWARD LU / ЭДВАРД ЛУ) during his six-month ISS Expedition 7 mission."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Suit Model",
+          "value": "NPP Zvezda Sokol KV-2 rescue pressure suit"
+        },
+        {
+          "label": "Astronaut",
+          "value": "Dr. Edward Tsang Lu (206 days in space over 3 flights)"
+        },
+        {
+          "label": "Mission",
+          "value": "Soyuz TMA-2 / ISS Expedition 7 (2003)"
+        },
+        {
+          "label": "Milestone",
+          "value": "First American flight engineer aboard a Russian Soyuz"
+        },
+        {
+          "label": "Awards",
+          "value": "NASA Distinguished Service Medal"
+        }
+      ],
+      "story": "Following the 2003 Space Shuttle Columbia tragedy, NASA astronaut Dr. Edward Tsang Lu and cosmonaut Yuri Malenchenko launched aboard Soyuz TMA-2 as the two-person ISS Expedition 7 crew—making Lu the first American to serve as a Soyuz flight engineer. Wearing this custom-fitted Russian Sokol ('Falcon') KV-2 pressure suit for launch and reentry, Lu spent six months in weightlessness (reaching 206 career days in space), during which he and Malenchenko radioed greetings to Yang Liwei aboard Shenzhou 5 on China's very first crewed spaceflight.",
+      "funFacts": [
+        "The nearby 'Weightlessness Weakens Bodies' board explains what astronauts like Ed Lu endure: crews exercise at least two hours daily yet still lose 15–20% of bone mass on ISS stays (and an estimated 30–50% on a two-year Mars trip).",
+        "To test how astronauts handle long-duration isolation and confined living, NASA runs underwater 'analog' missions like NEEMO aboard the Aquarius Reef Base off Florida.",
+        "After retiring from NASA, Dr. Lu co-founded the B612 Foundation dedicated to detecting and preventing dangerous asteroid impacts on Earth."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/space-gallery-weightlessness-panel.webp",
+          "alt": "Educational panel Weightlessness Weakens Bodies covering bone loss, fluid shifts, space psychology, and NEEMO analogs",
+          "caption": "Companion Charles Simonyi Space Gallery panel detailing how long-duration weightlessness affects astronauts' bones, fluids, and psychology."
+        }
+      ]
+    },
+    {
+      "id": "space-shuttle-escape-suit-and-crew-seat",
+      "title": "Space Shuttle Ejection Escape Suit & Lightweight Seat",
+      "subtitle": "Early STS-1–STS-4 Gold Pressure Suit & 1995 Folding Mission Specialist Seat",
+      "category": "Spacecraft & Spaceflight",
+      "era": "1981 & 1995",
+      "photos": [
+        {
+          "src": "photos/space-shuttle-ejection-escape-suit.webp",
+          "alt": "Gold David Clark S1030A Space Shuttle Ejection Escape Suit with dark-visored helmet in cylindrical display case",
+          "caption": "Early gold David Clark S1030A Space Shuttle Ejection Escape Suit worn during the first four orbital test flights (STS-1 through STS-4), adapted from SR-71 Blackbird pressure suits."
+        },
+        {
+          "src": "photos/space-shuttle-lightweight-crew-seat.webp",
+          "alt": "1995 NASA folding Lightweight Seat for Space Shuttle Mission Specialist in glass display case",
+          "caption": "1995 NASA Lightweight Mission Specialist Seat—designed to weigh less than half as much as the original Shuttle seat and fold cleanly away once in orbit."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Pressure Suit",
+          "value": "David Clark S1030A Ejection Escape Suit (STS-1 to STS-4, 1981–1982)"
+        },
+        {
+          "label": "Suit Lineage",
+          "value": "Derived from U.S. Air Force SR-71 Blackbird high-altitude pressure suits"
+        },
+        {
+          "label": "Crew Seat",
+          "value": "1995 NASA Lightweight Folding Mission Specialist Seat"
+        },
+        {
+          "label": "Seat Weight Reduction",
+          "value": "Less than half the weight of the original 1981 Shuttle seat"
+        }
+      ],
+      "story": "Together, these two crew-systems artifacts trace how Space Shuttle cabin safety and weight-saving evolved across three decades. On Columbia's first four test flights (STS-1 to STS-4), the two-person crew sat on SR-71-style ejection seats wearing gold David Clark S1030A high-altitude pressure suits. Once Shuttle crews expanded up to seven astronauts, NASA replaced heavy fixtures wherever possible—introducing this 1995 folding lightweight Mission Specialist seat that cut seat mass by more than 50% and stowed away once the crew reached orbit.",
+      "funFacts": [
+        "Every pound shaved from Shuttle hardware—such as cutting crew seat weight in half in 1995—translated directly into extra payload capacity for building the International Space Station.",
+        "Shuttle pilots wore the gold S1030A escape suits on only four missions (STS-1 through STS-4) before ejection seats were disabled; after Challenger, crews transitioned to the iconic bright-orange ACES 'pumpkin' suits.",
+        "Once in microgravity, middeck seats folded up and stowed away to open precious living and experiment space for the crew."
+      ]
+    },
+    {
+      "id": "apollo-saturn-v-exploded-model",
+      "title": "Integrated Apollo–Saturn V Model (George Hage)",
+      "subtitle": "1960s 1/93-Scale Desktop Rocket Model Explaining Multi-Stage Flight",
+      "category": "Spacecraft & Spaceflight",
+      "era": "1967–1969",
+      "photos": [
+        {
+          "src": "photos/apollo-saturn-v-exploded-scale-model.webp",
+          "alt": "Exploded-stage 1/93-scale Apollo-Saturn V desktop model in glass case beside rocket staging diagram",
+          "caption": "1960s 1/93-scale exploded Apollo–Saturn V desktop model owned by George Hage, Deputy Director of the Apollo Program Office (1967–1969)."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Scale / Era",
+          "value": "1/93 scale (1960s)"
+        },
+        {
+          "label": "Original Owner",
+          "value": "George Hage, Deputy Director, Apollo Program Office (1967–1969)"
+        },
+        {
+          "label": "Mass Reaching Moon",
+          "value": "1.4% of original launch mass (~97,000 lbs)"
+        },
+        {
+          "label": "Mass Returning to Earth",
+          "value": "Just 0.2% of original launch mass (~12,500 lbs)"
+        }
+      ],
+      "story": "Standing in exploded multi-stage alignment from the giant S-IC first stage through the S-II, S-IVB, Instrument Unit, and tiny Apollo Command Module at the tip, this 1960s 1/93-scale model once sat in the office of George Hage, Deputy Director of NASA's Apollo Program Office during the climactic Moon-landing years of 1967–1969. Paired with a rocket-staging diagram, it visually dramatizes the tyranny of the rocket equation: dropping empty stages along the way so the remaining engines only accelerate what is still needed.",
+      "funFacts": [
+        "Out of the Saturn V's colossal 6.5-million-pound launch weight, only 1.4% (~97,000 lbs) actually reached the Moon—and just 0.2% (~12,500 lbs, the lone Command Module) returned safely to Earth!",
+        "The thin ring labeled 'Instrument Unit' atop the S-IVB third stage housed IBM's ring-shaped digital flight computer that guided the entire 363-foot stack into orbit.",
+        "George Hage previously worked at Boeing on Lunar Orbiter before joining NASA leadership to help guide Apollo 11 to the Moon."
+      ]
+    },
+    {
+      "id": "boeing-b52-instrument-panel-and-concept",
+      "title": "Boeing B-52 Stratofortress Panel & Concept Model",
+      "subtitle": "Red Barn Cold War Exhibit on Boeing's Ageless 8-Engine Bomber",
+      "category": "Engines & Aviation History",
+      "era": "1955–Present",
+      "photos": [
+        {
+          "src": "photos/boeing-b52-instrument-panel-red-barn.webp",
+          "alt": "Boeing B-52 Stratofortress cockpit instrument panel displaying its dense eight-engine gauge cluster in the Red Barn",
+          "caption": "Authentic Boeing B-52 Stratofortress cockpit instrument panel—dominated by eight parallel columns of engine gauges—displayed inside the historic William E. Boeing Red Barn."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Entered Service",
+          "value": "July 1955 (93rd Bomb Wing, Castle AFB, CA)"
+        },
+        {
+          "label": "Original Engines",
+          "value": "8 × Pratt & Whitney J57 turbojets (>10,000 lbf thrust each)"
+        },
+        {
+          "label": "Performance",
+          "value": "650+ mph; ceiling above 50,000 ft"
+        },
+        {
+          "label": "Tail Height",
+          "value": "Nearly five stories above the tarmac"
+        },
+        {
+          "label": "Projected Service Life",
+          "value": "Forecast to fly into the 2040s–2050s (nearly a century)"
+        }
+      ],
+      "story": "Displayed inside the timber-framed William E. Boeing Red Barn—Boeing's original 1909 manufacturing building moved onto the museum campus—this cockpit instrument panel and companion 'Ageless Bomber' wall display celebrate the extraordinary longevity of the Boeing B-52 Stratofortress. First entering Strategic Air Command service in July 1955 as a high-altitude Cold War nuclear deterrent, the eight-engine giant adapted to low-level penetration, Vietnam carpet-bombing, and modern precision standoff missiles—with forecasts keeping it flying past 2040, nearly 90 years after its maiden flight.",
+      "funFacts": [
+        "Look at the center of the cockpit panel: managing eight separate jet engines required eight side-by-side columns of gauges and a bold yellow-and-black 'ENGINE FIRE / FUEL SHUT OFF' bar across the top.",
+        "During the Cold War, B-52G bombers carrying twin AGM-28 Hound Dog cruise missiles sometimes fired up the missiles' own jet engines on the runway to add extra takeoff thrust.",
+        "The nearby glass-cased silver Boeing Bomber Concept Model shows the sleek swept-wing prototype that evolved into the B-52."
+      ],
+      "infoBoards": [
+        {
+          "src": "photos/boeing-b52-ageless-bomber-display.webp",
+          "alt": "The B-52: Boeing's Ageless Bomber wall exhibit with vintage Boeing ad, 1959 Boeing Field flight line photo, and silver concept model",
+          "caption": "Red Barn wall exhibit featuring B-52 weapons-test photos, a 1959 Boeing Field flight-line panorama, a vintage SAC advertisement, and the silver Boeing Bomber Concept Model."
+        }
+      ],
+      "archival": {
+        "src": "archival/boeing-b52-stratofortress-refueling-2014.webp",
+        "caption": "A U.S. Air Force B-52H Stratofortress of the 307th Bomb Wing approaching a KC-135 Stratotanker boom for aerial refueling, May 15, 2014.",
+        "year": "2014",
+        "source": "Wikimedia Commons (U.S. Air Force / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-52_Stratofortress_assigned_to_the_307th_Bomb_Wing_(cropped).jpg"
+      }
+    },
+    {
+      "id": "packard-v1650-7-merlin-engine",
+      "title": "Packard V-1650-7 Merlin V-12 Engine",
+      "subtitle": "U.S. License-Built Rolls-Royce Merlin Powerplant for the P-51 Mustang",
+      "category": "Engines & Aviation History",
+      "era": "1944",
+      "photos": [
+        {
+          "src": "photos/packard-v1650-7-merlin-engine.webp",
+          "alt": "Glossy black Packard V-1650-7 Merlin V-12 engine on a wooden cradle beneath the P-51D Mustang",
+          "caption": "Packard V-1650-7 Merlin V-12 engine displayed on Marston steel planking right underneath the Personal Courage Wing's P-51D Mustang."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Original Design",
+          "value": "Rolls-Royce Merlin (evolved from 1931 Schneider Trophy 'R' engine)"
+        },
+        {
+          "label": "U.S. Builder",
+          "value": "Packard Motor Car Company (license-built V-1650-7)"
+        },
+        {
+          "label": "Configuration",
+          "value": "Liquid-cooled 60-degree V-12 with two-stage supercharger"
+        },
+        {
+          "label": "Power Evolution",
+          "value": "1,029 hp (1935 prototype) up to 2,500 hp (late variants)"
+        },
+        {
+          "label": "Primary Aircraft",
+          "value": "P-51D Mustang, Spitfire, Hurricane, Mosquito, Lancaster"
+        }
+      ],
+      "story": "Born in 1931 from the racing V-12 'R' engine that won the Schneider Trophy aboard Supermarine's S.6B floatplane, the Rolls-Royce Merlin first flew in the prototype Hawker Hurricane in 1935 and went on to power Britain's greatest WWII aircraft. Licensed to Detroit's Packard Motor Car Company to meet colossal Allied demand, the V-1650-7 paired with the North American P-51 Mustang gave the 8th Air Force the high-altitude range and speed needed to escort daylight bombers all the way to Berlin and back.",
+      "funFacts": [
+        "Between 1935 and the end of WWII, continuous supercharger and metallurgy refinements more than doubled the Merlin's output—from 1,029 hp to as much as 2,500 hp on late racing/combat models.",
+        "The V-1650-7 featured a two-speed, two-stage intercooled supercharger that maintained ferocious horsepower well above 25,000 feet where rival fighters gasped for air.",
+        "Displaying the uncowled engine directly beside the P-51D lets visitors see just how tightly North American Aviation wrapped the Mustang's razor-slim nose around this V-12."
+      ]
+    },
+    {
+      "id": "link-c3-blue-box-trainer",
+      "title": "Link Instrument & Radio Trainer Type C-3 (\"The Blue Box\")",
+      "subtitle": "WWII Pneumatic Flight Simulator Built with Organ Bellows",
+      "category": "Engines & Aviation History",
+      "era": "1941",
+      "photos": [
+        {
+          "src": "photos/link-c3-blue-box-flight-simulator.webp",
+          "alt": "Side-rear view of the blue and yellow Link Type C-3 flight simulator with raised hood and full foreground info board",
+          "caption": "Link Type C-3 'Blue Box' instrument flight simulator with its blind-flying hood raised and complete museum history plaque in front."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Inventor / Builder",
+          "value": "Edwin Albert 'Ed' Link — Link Aviation Devices, Binghamton, NY"
+        },
+        {
+          "label": "Model",
+          "value": "Type C-3 Instrument & Radio Trainer (introduced 1936)"
+        },
+        {
+          "label": "Motion System",
+          "value": "Electric air pump + pipe-organ pneumatic bellows (pitch, roll, yaw)"
+        },
+        {
+          "label": "WWII Production",
+          "value": "~10,000 Link Trainers delivered to Allied air forces"
+        }
+      ],
+      "story": "Before every modern airline cockpit simulator came Ed Link's ingenious 1929 'Pilot Maker'—invented in his family's Binghamton, New York pipe-organ factory using electric-pump-driven organ bellows to pitch, bank, and yaw a stubby wooden cockpit on a pedestal. Upgraded into the 1936 C-series 'Blue Box' to teach blind instrument flying with the canopy closed, roughly 10,000 Link Trainers trained hundreds of thousands of Allied WWII pilots—and began commercial airline simulator training with American Airlines in January 1937.",
+      "funFacts": [
+        "Ed Link literally built the world's first practical three-axis flight simulator out of spare pipe-organ bellows and pneumatic valves from his family's organ business.",
+        "Before the military embraced the simulator after fatal 1934 airmail weather crashes, Ed Link kept his company afloat by selling early trainers to amusement parks as carnival rides!",
+        "Link's company still survives nearly a century later as the Link Simulation & Training division of L3Harris in Arlington, Texas."
+      ],
+      "archival": {
+        "src": "archival/link-trainer-rnas-1943.webp",
+        "caption": "A wartime pilot practicing blind instrument flying inside a hooded Link Trainer while an instructor monitors from the radio desk at RNAS Lee-on-Solent, September 1943.",
+        "year": "1943",
+        "source": "Wikimedia Commons (IWM / Public Domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Activities_at_Royal_Naval_Air_Station_Lee-on-solent,_13_To_17_September_1943_A19290.jpg"
+      }
+    },
+    {
+      "id": "wwii-luftwaffe-personal-gear-case",
+      "title": "WWII German Luftwaffe & Aviation Artifacts Case",
+      "subtitle": "Flight Gear, Walter RATO Data Plate, Walther P38 & Personal Documents",
+      "category": "Engines & Aviation History",
+      "era": "1936–1945",
+      "photos": [
+        {
+          "src": "photos/wwii-luftwaffe-personal-gear-case.webp",
+          "alt": "Top-down display case view of WWII German Luftwaffe flight helmet, goggles, oxygen mask, Walther P38 pistol, Wehrpass ID books, and Walter RATO data plate",
+          "caption": "Personal Courage Wing artifact case preserving Luftwaffe summer flight gear (LKp S101 helmet, Aero 295 goggles, 10-6701 oxygen mask), a 1943 Walther P38, Wehrpaß service records, and a Walter 109-500 RATO data plate."
+        }
+      ],
+      "specs": [
+        {
+          "label": "Flight Gear",
+          "value": "LKp S101 summer helmet, Aero 295 goggles & Model 10-6701 oxygen mask"
+        },
+        {
+          "label": "Rocket Hardware",
+          "value": "Walter 109-500 A1 RATO data plate (Heinkel Jenbach, Ar 234 jet bomber)"
+        },
+        {
+          "label": "Sidearm & Blade",
+          "value": "1943 Walther P38 semi-automatic pistol & circa 1940 SA dagger"
+        },
+        {
+          "label": "Documents",
+          "value": "1936 Luftwaffe Wehrpass & Heinz Riedel's 1937–1942 military ID booklet"
+        },
+        {
+          "label": "Collection",
+          "value": "Doug Champlin, William Wiley & American Fighter Aces Assoc. Collections"
+        }
+      ],
+      "story": "Inside the Personal Courage Wing, this curated glass case brings the human and technical details of wartime Luftwaffe service down to eye level. Alongside a lightweight fabric LKp S101 summer flight helmet, Aero Model 295 Windschutzbrille goggles, and Berlin-made 10-6701 oxygen mask sit personal military identity records—including soldier Heinz Riedel's Wehrpaß tracing his 1937 enlistment through his November 1942 assignment to North Africa—and a rare factory data plate from a parachute-recoverable Walter 109-500 Rocket-Assisted Takeoff (RATO) booster used on the Arado Ar 234 jet bomber.",
+      "funFacts": [
+        "The Arado Ar 234's Walter 109-500 liquid-fuel RATO booster pods were jettisoned immediately after takeoff and floated down under parachutes to be refueled and reused.",
+        "Adopted by Germany to replace the expensive Luger P08, the 1943 Walther P38 introduced the double-action/single-action mechanism still echoed by modern military pistols.",
+        "Several pieces in this case were donated by renowned warbird collector Doug Champlin, whose fighter collection formed the nucleus of the Personal Courage Wing."
+      ]
+    }
+  ],
+  "atmosphere": [
+    {
+      "src": "photos/great-gallery-twilight-panorama.webp",
+      "alt": "Sweeping twilight panorama across the T.A. Wilson Great Gallery with the M-21 Blackbird, Gossamer Albatross II, Douglas DC-3, and Boeing 80A-1",
+      "caption": "Twilight inside the glass-and-steel T.A. Wilson Great Gallery: the Mach 3 M-21 Blackbird cuts across the center beneath the human-powered Gossamer Albatross II, an Alaska Airlines DC-3, and a 1929 Boeing 80A-1 trimotor."
+    },
+    {
+      "src": "photos/m21-blackbird-d21-rear-tail-06940.webp",
+      "alt": "High-balcony view over the rear starboard nacelle and 06940 tail fin of the M-21 Blackbird looking across the bustling Great Gallery",
+      "caption": "High-balcony perspective over the Blackbird's titanium exhaust nozzle and 06940 tail fin looking across suspended historic aircraft and the Alaska Airlines Aerospace Education Center."
+    }
+  ]
+}
