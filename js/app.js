@@ -47,6 +47,69 @@
   };
 
   /* ------------------------------------------------------------------------
+     Theme Controller (Light / Dark Archival Field Dossier)
+     ------------------------------------------------------------------------ */
+
+  const initThemeToggle = () => {
+    const STORAGE_KEY = "places-pieces-theme";
+    const toggleBtn = document.getElementById("theme-toggle");
+    const root = document.documentElement;
+    const mediaQuery = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+
+    const getStoredTheme = () => {
+      try {
+        const val = localStorage.getItem(STORAGE_KEY);
+        return val === "dark" || val === "light" ? val : null;
+      } catch {
+        return null;
+      }
+    };
+
+    const resolveInitialTheme = () => {
+      const stored = getStoredTheme();
+      if (stored) return stored;
+      return mediaQuery && mediaQuery.matches ? "dark" : "light";
+    };
+
+    const applyTheme = (theme, persist = false) => {
+      const resolved = theme === "dark" ? "dark" : "light";
+      root.setAttribute("data-theme", resolved);
+
+      if (toggleBtn) {
+        const isDark = resolved === "dark";
+        toggleBtn.setAttribute("aria-checked", String(isDark));
+        toggleBtn.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+        toggleBtn.setAttribute("title", isDark ? "Switch to light mode" : "Switch to dark mode");
+      }
+
+      if (persist) {
+        try {
+          localStorage.setItem(STORAGE_KEY, resolved);
+        } catch {
+          // Ignore storage quota or private mode restrictions
+        }
+      }
+    };
+
+    applyTheme(resolveInitialTheme(), false);
+
+    if (toggleBtn) {
+      toggleBtn.addEventListener("click", () => {
+        const current = root.getAttribute("data-theme") === "dark" ? "dark" : "light";
+        applyTheme(current === "dark" ? "light" : "dark", true);
+      });
+    }
+
+    if (mediaQuery && typeof mediaQuery.addEventListener === "function") {
+      mediaQuery.addEventListener("change", (event) => {
+        if (!getStoredTheme()) {
+          applyTheme(event.matches ? "dark" : "light", false);
+        }
+      });
+    }
+  };
+
+  /* ------------------------------------------------------------------------
      Lightbox Controller (Place Page)
      ------------------------------------------------------------------------ */
 
@@ -178,6 +241,8 @@
           const slug = encodeURIComponent(place.slug);
           const cover = resolveMediaPath(place.slug, place.coverImage);
           const categories = Array.isArray(place.categories) ? place.categories : [];
+          const catalogIndex = allPlaces.indexOf(place) + 1;
+          const catalogCode = `FILE ${String(catalogIndex).padStart(2, "0")}`;
           const counts = [];
           if (typeof place.itemCount === "number") {
             counts.push(`${place.itemCount} ${place.itemCount === 1 ? "piece" : "pieces"}`);
@@ -188,9 +253,12 @@
 
           return `
             <a class="place-card" href="place.html?slug=${slug}">
+              <div class="place-card-ledger">
+                <span class="catalog-stamp">${escapeHtml(catalogCode)}</span>
+                ${place.visitDate ? `<span class="place-card-date">${escapeHtml(formatDate(place.visitDate, place.visitDateDisplay))}</span>` : ""}
+              </div>
               <div class="place-card-media">
                 ${cover ? `<img src="${escapeHtml(cover)}" alt="${escapeHtml(place.title)}" loading="lazy">` : ""}
-                ${place.visitDate ? `<span class="place-card-date">${escapeHtml(formatDate(place.visitDate, place.visitDateDisplay))}</span>` : ""}
               </div>
               <div class="place-card-body">
                 ${place.location ? `<div class="place-card-location">${escapeHtml(place.location)}</div>` : ""}
@@ -454,6 +522,8 @@
             const firstPhoto = photos[0] || null;
             const firstPhotoSrc = firstPhoto ? resolveMediaPath(slug, firstPhoto.src) : "";
             const cardUid = `item-${cardIdx}`;
+            const itemIndex = items.indexOf(item) + 1;
+            const itemCatalogCode = `NO. ${String(itemIndex).padStart(2, "0")}`;
 
             return `
               <article class="item-card" data-card-uid="${cardUid}">
@@ -500,6 +570,7 @@
                   <div class="item-details">
                     <div>
                       <div class="item-head-meta">
+                        <span class="catalog-stamp">${escapeHtml(itemCatalogCode)}</span>
                         ${item.category ? `<span class="item-category-badge">${escapeHtml(item.category)}</span>` : ""}
                         ${item.era ? `<span class="item-era-badge">${escapeHtml(item.era)}</span>` : ""}
                       </div>
@@ -605,14 +676,19 @@
                         </div>
                         <div class="then-now-grid">
                           <figure class="then-now-card">
-                            <div class="then-now-media">
+                            <div class="then-now-plate-bar">
+                              <span class="plate-index">Plate I</span>
                               <span class="then-now-pill then">Then &middot; ${escapeHtml(archival.year || "Archival")}</span>
-                              <img
-                                src="${escapeHtml(resolveMediaPath(slug, archival.src))}"
-                                alt="${escapeHtml(archival.caption || `Archival photo of ${item.title}`)}"
-                                loading="lazy"
-                                data-compare-idx="0"
-                              >
+                            </div>
+                            <div class="then-now-plate-frame">
+                              <div class="then-now-media">
+                                <img
+                                  src="${escapeHtml(resolveMediaPath(slug, archival.src))}"
+                                  alt="${escapeHtml(archival.caption || `Archival photo of ${item.title}`)}"
+                                  loading="lazy"
+                                  data-compare-idx="0"
+                                >
+                              </div>
                             </div>
                             <figcaption class="then-now-caption">
                               ${escapeHtml(archival.caption || "")}
@@ -631,14 +707,19 @@
                             firstPhotoSrc
                               ? `
                                 <figure class="then-now-card">
-                                  <div class="then-now-media">
+                                  <div class="then-now-plate-bar">
+                                    <span class="plate-index">Plate II</span>
                                     <span class="then-now-pill">Now &middot; ${escapeHtml(visitDateText || "Visit")}</span>
-                                    <img
-                                      src="${escapeHtml(firstPhotoSrc)}"
-                                      alt="${escapeHtml(firstPhoto.alt || item.title)}"
-                                      loading="lazy"
-                                      data-compare-idx="1"
-                                    >
+                                  </div>
+                                  <div class="then-now-plate-frame">
+                                    <div class="then-now-media">
+                                      <img
+                                        src="${escapeHtml(firstPhotoSrc)}"
+                                        alt="${escapeHtml(firstPhoto.alt || item.title)}"
+                                        loading="lazy"
+                                        data-compare-idx="1"
+                                      >
+                                    </div>
                                   </div>
                                   <figcaption class="then-now-caption">
                                     ${escapeHtml(firstPhoto.caption || `Photographed at ${place.title}.`)}
@@ -771,6 +852,8 @@
   /* ------------------------------------------------------------------------
      Bootstrap
      ------------------------------------------------------------------------ */
+
+  initThemeToggle();
 
   const page = document.body.dataset.page;
   if (page === "home") {
